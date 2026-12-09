@@ -457,7 +457,7 @@ python run.py report --work work --replication work_class \
     --team "120260269 유태훈" --repo "https://github.com/Rth2608/RL_promptSelection_codeGeneration"
 ```
 
-`setup`은 공식 채점기를 본실험 commit(`bac783e`)으로 checkout합니다. 모델은 `--revision`을 따로 주지 않으면 본실험 commit(`c03e6d3`)을 씁니다. Docker 이미지를 새로 빌드하면 이미지 ID가 바뀌어 채점 캐시는 다시 만들어지고, GPU와 라이브러리 버전에 따라 생성 결과가 조금 달라질 수 있습니다. 발표 자료의 PDF는 LibreOffice로 만들고, `vendor/fonts/`의 Noto Sans KR(SIL OFL)이 있으면 그 글꼴을 씁니다.
+`setup`은 공식 채점기를 본실험 commit(`bac783e`)으로 checkout합니다. 모델은 `--revision`을 따로 주지 않으면 본실험 commit(`c03e6d3`)을 씁니다. Docker 이미지를 새로 빌드하면 이미지 ID가 바뀌어 채점 캐시는 다시 만들어지고, GPU와 라이브러리 버전에 따라 생성 결과가 조금 달라질 수 있습니다. `report` 단계는 PDF를 LibreOffice로 만들고, `vendor/fonts/`의 Noto Sans KR(SIL OFL)이 있으면 그 글꼴을 씁니다. 저장소의 발표 PPTX는 이 단계의 출력을 PowerPoint에서 손본 것이고 PDF는 그 PPTX를 PowerPoint로 내보낸 것이라, 다시 생성하면 문구와 배치가 조금 다를 수 있습니다.
 
 실험 환경: 응답 생성은 NVIDIA RTX PRO 6000 Blackwell 1대에서 BF16으로 약 25분(B2는 약 6분), Docker 채점은 약 35분 걸렸습니다. 수정 MDP의 수정본 11,409개는 생성에 약 2시간 25분(1차 30분, 2차 1시간 55분), 채점에 약 1시간이 걸렸습니다. 실행 일치도 실험의 입력 스크립트 303개는 생성에 약 2분, 초안 2,424개 실행에 약 2분이 걸렸습니다. 실제로 쓴 패키지 버전은 `published/*/cache/requirements.actual.txt`에 있습니다.
 
@@ -490,4 +490,5 @@ python run.py report --work work --replication work_class \
 - PPO: Schulman et al., *Proximal Policy Optimization Algorithms*, 2017
 - DR 추정: Dudík, Langford, Li, *Doubly robust policy evaluation and learning*, ICML 2011
 - SNIPS 추정: Swaminathan, Joachims, *The self-normalized estimator for counterfactual learning*, NeurIPS 2015
+- 저장소 라이선스: 코드는 MIT([LICENSE](LICENSE))입니다. `data/codeeval/`과 `published/` 안의 CodeEval 문제·테스트는 원저작자의 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)을 따르고, MIT는 여기에 적용되지 않습니다.
 - 코드 작성에는 AI 코딩 도구의 도움을 받았고, 핵심 갱신식과 평가 코드는 단위 테스트로 검증했습니다.
