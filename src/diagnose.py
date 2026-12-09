@@ -258,7 +258,7 @@ def feature_cv(data, arm_names, models=LINEAR, folds=10, seed=7):
 
 
 def test_count_sensitivity(work, data, rewards, arms):
-    """평가 문제를 공식 테스트 수(1–2개, 3개 이상)로 나눠 기준선 대비 차이를 다시 계산한다.
+    """평가 문제를 공식 테스트 수(1~2개, 3개 이상)로 나눠 기준선 대비 차이를 다시 계산한다.
     테스트가 적으면 틀린 코드가 우연히 통과할 수 있어서 결론이 그쪽에 기대는지 보려는 기술 통계."""
     results = work / "results"
     metrics = json.loads((results / "metrics.json").read_text(encoding="utf-8"))

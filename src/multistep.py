@@ -278,7 +278,7 @@ def run(cache, tasks_path, out):
     name = lambda seq: "".join(arm_names[a] for a in seq)
     plan = lambda seq: (lambda i, t, s: seq[t])
 
-    # --- 검증 분할로 기준선과 하이퍼파라미터를 고른다 (평가 분할은 읽지 않음)
+    # 기준선과 하이퍼파라미터는 검증 분할로 고른다 (평가 분할은 읽지 않음)
     sequences = list(itertools.product(range(n_arms), repeat=HORIZON))
     val_plan = {seq: float(evaluate(plan(seq), val, plain["val"])[0]["return"].mean()) for seq in sequences}
     train_plan = {seq: evaluate(plan(seq), train_set, plain["train"])[0] for seq in sequences}
@@ -304,7 +304,7 @@ def run(cache, tasks_path, out):
                       for seed, history in best[3].items() for e, r in enumerate(history))
     representative = max(GRID, key=val_best.get)
 
-    # --- 점검 (학습 분할만 사용): 전환으로 얻는 이득의 크기와, 더 오래 학습했을 때 실패 뒤 선택의 변화
+    # 점검 (학습 분할만 사용): 전환으로 얻는 이득, 더 오래 학습하면 실패 뒤 선택이 바뀌는지
     switch_gain = {}
     for a in range(n_arms):
         again = train_plan[(a,) * HORIZON]
@@ -344,7 +344,7 @@ def run(cache, tasks_path, out):
               for lam in CHECK_LAMBDAS)
     length_check["seeds_where_td_switches_more"] = sum(td[seed] > mc[seed] for seed in CHECK_SEEDS)
 
-    # --- 평가 분할
+    # 평가 분할
     interval = bootstrap(np.asarray(test["group"]))
     per_task, rows = {}, []
 

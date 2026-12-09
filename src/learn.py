@@ -17,8 +17,8 @@ from pathlib import Path
 
 import os
 
-# BLAS를 단일 스레드로 고정한다. 스레드가 여러 개면 합산 순서가 달라져 결과 끝자리가 바뀌고
-# 확률적 행동 선택까지 달라질 수 있다. numpy를 import하기 전에 설정해야 한다.
+# BLAS는 단일 스레드로 고정. 여러 개면 합산 순서가 바뀌어 결과 끝자리가 달라지고
+# 확률적 행동 선택까지 바뀔 수 있다. numpy import 전에 설정해야 한다.
 for _var in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
     os.environ.setdefault(_var, "1")
 import numpy as np
@@ -186,8 +186,8 @@ def ppo_update(weights, cfg, states, actions, old_prob, rewards):
 
 
 def train(method, cfg, x, partial, seed, diagnostics=None, on_epoch=None, epochs=None, on_step=None):
-    """on_epoch(epoch, w)는 에포크가 끝날 때마다, on_step(i, a)는 전략을 고를 때마다 호출한다
-    (둘 다 난수를 쓰지 않으므로 학습 결과는 같다).
+    """on_epoch(epoch, w)는 에포크가 끝날 때마다, on_step(i, a)는 전략을 고를 때마다 호출한다.
+    콜백은 난수를 쓰지 않아서 넘겨도 학습 결과가 같다.
     cfg의 ridge, c(UCB1 탐색 상수), batch(PPO 배치)는 넓힌 탐색(supplement.py)에서만 바꾸고, 본실험은 기본값을 쓴다.
     epochs와 REINFORCEBaseline(보상의 이동 평균을 baseline으로 쓰는 REINFORCE)은 추가 분석(supplement.py)에서만 쓴다."""
     n, d = x.shape

@@ -88,7 +88,7 @@ def extract_code(response, name=None):
 
 
 def atomic_write(path, contents):
-    # 같은 폴더의 임시 파일에 쓴 뒤 교체한다. 도중에 끊겨도 이전 파일은 남는다.
+    # 도중에 끊겨도 이전 파일이 남게, 같은 폴더의 임시 파일에 쓰고 교체.
     with tempfile.NamedTemporaryFile('w', encoding='utf-8', dir=path.parent, delete=False) as f:
         temporary = Path(f.name)
         try:

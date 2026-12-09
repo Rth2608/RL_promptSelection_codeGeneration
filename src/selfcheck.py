@@ -55,7 +55,7 @@ def config_sha():
     return hashlib.sha256(CONFIG_PATH.read_bytes()).hexdigest()
 
 
-# ---------- 1) 입력 스크립트
+# 1) 입력 스크립트
 
 def prompt(task, problem_text):
     name = task["raw"]["name"]
@@ -118,7 +118,7 @@ def generate_stage(main, work, batch_size, limit=None):
                                                                       device))
 
 
-# ---------- 2) 실행 (컨테이너 안)
+# 2) 실행 (컨테이너 안)
 
 def draft_runner():
     """새 Python 프로세스 안에서 실행: 초안 하나를 정의하고 단계를 차례로 실행해, 단계마다 표시 줄 하나를 쓴다."""
@@ -360,7 +360,7 @@ def execute_stage(main, work, workers, limit=None):
     print(f"{len(rows)} problems executed; {sum(1 for r in rows if r['steps'])} with steps")
 
 
-# ---------- 3) 상태와 학습
+# 3) 상태와 학습
 
 def agreement(signatures, arm_names):
     """전략별 (within, consensus, ok)와 초안별 일치도(다른 초안 7개와의 평균). 단계가 없으면 None."""

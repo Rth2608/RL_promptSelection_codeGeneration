@@ -50,7 +50,7 @@ METHOD_KO = {"UCB1": "UCB1", "EpsilonGreedy": "ε-greedy", "LinUCB": "LinUCB", "
              "QLearning": "Q-learning", "REINFORCEBaseline": "REINFORCE+baseline",
              "PrunedExpected": "단순 규칙", "UniformExpected": "무작위 선택(기댓값)"}
 MULTISTEP = ["QLearning", "REINFORCE", "ActorCritic", "PPO"]      # 다단계 추가 실험의 알고리즘
-# 발표용 전략 이름 (config.json에는 A–D로 저장)
+# 발표용 전략 이름 (config.json에는 A~D로 저장)
 ARM_KO = {"A": "바로 구현", "B": "경곗값 점검", "C": "단계별 계획", "D": "예시로 검증"}
 ARM_DESC = {"A": "설명 없이 코드만 작성",
             "B": "경곗값과 예외 상황을 먼저 정리한 뒤 구현",
@@ -61,7 +61,7 @@ SETTING_KO = {"epsilon": "ε", "alpha": "α", "lr": "η", "value_lr": "η_V", "c
 CONTEXTUAL_KO = ["UCB1", "EpsilonGreedy", "LinUCB", "REINFORCE", "ActorCritic", "PPO"]
 
 
-# ---------- 입출력
+# 입출력
 
 def records(path):
     if not path.is_file():
@@ -125,7 +125,7 @@ def label_color(fill):
     return "#ffffff" if 1.05 / bg > bg / (lum(INK) + 0.05) else "#" + INK
 
 
-# ---------- 그림
+# 그림
 
 CJK_FONT_FILES = ("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
                   "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc")
@@ -723,8 +723,8 @@ def highlight_figure(panels, figdir):
     return path
 
 
-# ---------- 슬라이드
-# 디자인 체계: 글자 크기·간격·색은 아래 값만 쓴다 (13.33 × 7.5 in 슬라이드 기준).
+# 슬라이드
+# 글자 크기·간격·색은 아래 값만 쓴다 (13.33 × 7.5 in 슬라이드 기준).
 
 SLIDE_W, SLIDE_H = 13.333, 7.5
 MX = 0.6                                     # 좌우 여백
@@ -1286,7 +1286,7 @@ def make_report(args):
     top_feat, top_feat_n = feat_pick.most_common(1)[0]
     rate = lambda m, a: float(by_method[m][f"rate_{a}"])
 
-    # 여러 장에서 쓰는 핵심 수치
+    # 여러 장에서 쓰는 수치
     pair = lambda m, ref: next(r for r in pair_main if r["method"] == m and r["reference"] == ref)
     worst_fixed = by_method[f"Fixed{worst_arm}"]
     rep_vs = (resplit_sum or {}).get("representative_vs", {})
@@ -2130,7 +2130,7 @@ def make_report(args):
                                        "검증함").format(n_tests=n_tests)),
     ], MX + ref_w + 0.4, CW - ref_w - 0.4, size=SIZE["table"], gap=0.28)
 
-    # ---------- 부록: 결과를 본 뒤 추가한 점검과 상세 자료
+    # 부록: 결과를 본 뒤 추가한 점검과 상세 자료
     s = deck.new("부록", "부록: 결과를 본 뒤 추가한 점검과 상세 자료", dark=True, key="appendix",
                  source="부록의 분석은 본실험 결과를 본 뒤 추가했고, 본실험의 선택과 결과는 바꾸지 않음")
     deck.text(s, MX, TOP, CW, 4.4, "\n".join(f"{kick[key]}. {name}" for key, name in appendix), SIZE["small"], CREAM)

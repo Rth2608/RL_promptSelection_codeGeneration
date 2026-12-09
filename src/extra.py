@@ -35,8 +35,6 @@ MODULES = ("datetime", "re", "collections", "itertools", "math", "json", "os", "
 SPLITS = ("train", "val", "test")
 
 
-# ---------- 공통
-
 def group_draws(groups, draws, seed):
     """문제 묶음 단위 복원추출의 문제 번호 목록."""
     groups = np.asarray(groups)
@@ -56,7 +54,7 @@ def compare(interval, a, b):
     return {"difference": float((a - b).mean()), "ci_low": lo, "ci_high": hi}
 
 
-# ---------- 1) 손해 전략 회피 검정
+# 1) 손해 전략 회피 검정
 
 _SHARED = {}
 
@@ -122,7 +120,7 @@ def avoidance(data, arm_names, metrics, workers):
     return rows
 
 
-# ---------- 2) 검증 선택의 안정성
+# 2) 검증 선택의 안정성
 
 def selection_stability(data, feature_sets, n_arms):
     val = data["val"]
@@ -161,7 +159,7 @@ def selection_stability(data, feature_sets, n_arms):
     return rows, {m: v / len(draws) for m, v in representative.items()}
 
 
-# ---------- 3) 초안 기반 상태 (1-step)
+# 3) 초안 기반 상태 (1-step)
 
 def draft_features(code, tokens):
     try:
@@ -307,7 +305,7 @@ def draft_experiment(data, arm_names, generations):
     return rows, cv_rows, meta
 
 
-# ---------- 4) 실패 피드백 상태 (3-step)
+# 4) 실패 피드백 상태 (3-step)
 
 def error_kinds(cache, data, arm_names):
     k = data["train"]["partial"].shape[2]

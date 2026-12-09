@@ -4,7 +4,7 @@
   A, B, C, D : 그 전략으로 새로 생성한다 (본실험 캐시에서 이번 에피소드에 아직 쓰지 않은 응답 하나).
   R          : 직전 제출 코드를 판정을 보고 고친다 (그 코드의 수정본 3개 중 하나, src/repair.py로 생성·채점).
                첫 제출에서는 고칠 코드가 없으므로 고를 수 없다.
-모든 테스트를 통과하면 보상 1을 받고 끝난다. 다음 코드가 직전 코드와 판정에 의존하므로 전이가 실제로 일어난다.
+모든 테스트를 통과하면 보상 1을 받고 끝난다. R이 내는 코드는 직전 코드와 판정에 따라 정해지므로, 행동이 다음 상태를 바꾼다.
 
 상태: 전략별 실패 수, 수정 횟수, 직전 제출의 통과 비율, 직전 제출이 수정본인지, 직전 실패의 판정 범주(4개).
 문제 특징 F1을 더할지는 검증으로 고른다. 평가는 greedy 정책이 만날 수 있는 응답 조합을 모두 따진 기댓값이다.
@@ -308,7 +308,7 @@ def run(cache, tasks_path, repair_rewards, out, workers=16):
         x[name] = {s: part["x"]["F1"][:, :None if s == "F1+history" else 1] for s in STATES}
     out.mkdir(parents=True, exist_ok=True)
 
-    # --- 규칙 기준선: 모두 검증 분할의 할인 반환으로 고른다
+    # 규칙 기준선은 모두 검증 분할의 할인 반환으로 고른다
     val_return = lambda act: float(evaluate(act, x["val"]["history"], problems["val"], k)[0]["return"].mean())
     sequences = [seq for seq in itertools.product(range(N_ACTIONS), repeat=HORIZON) if seq[0] != REPAIR]
     plan_val = {seq: val_return(plan(seq)) for seq in sequences}
@@ -318,7 +318,7 @@ def run(cache, tasks_path, repair_rewards, out, workers=16):
     timeout = (ERROR_KINDS.index("timeout_or_resource"),)
     hand_first = always[0]
 
-    # --- 하이퍼파라미터 탐색 (학습 분할로 학습, 검증 분할로 선택)
+    # 하이퍼파라미터 탐색 (학습 분할로 학습, 검증 분할로 선택)
     jobs = [(m, cfg, x["train"][cfg["state"]], problems["train"], x["val"][cfg["state"]], problems["val"], k)
             for m, configs in GRID.items() for cfg in configs]
     with ProcessPoolExecutor(workers) as pool:
@@ -329,7 +329,7 @@ def run(cache, tasks_path, repair_rewards, out, workers=16):
     selected = {m: max((f for f in fits if f["method"] == m), key=lambda f: f["val_return"]) for m in GRID}
     representative = max(GRID, key=lambda m: selected[m]["val_return"])
 
-    # --- 평가 분할 (한 번만 읽는다)
+    # 평가 분할 (한 번만 읽는다)
     interval = bootstrap(np.asarray(data["test"]["group"]))
     per_task, table, behaviour = {}, [], {}
     names = lambda seq: "".join((ARMS + ("R",))[a] for a in seq)

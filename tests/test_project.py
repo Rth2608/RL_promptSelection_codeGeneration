@@ -10,8 +10,8 @@ from pathlib import Path
 
 import os
 
-# BLAS를 단일 스레드로 고정한다. 스레드가 여러 개면 합산 순서가 달라져 결과 끝자리가 바뀌고
-# 확률적 행동 선택까지 달라질 수 있다. numpy를 import하기 전에 설정해야 한다.
+# BLAS는 단일 스레드로 고정. 여러 개면 합산 순서가 바뀌어 결과 끝자리가 달라지고
+# 확률적 행동 선택까지 바뀔 수 있다. numpy import 전에 설정해야 한다.
 for _var in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
     os.environ.setdefault(_var, "1")
 import numpy as np
@@ -298,7 +298,7 @@ class EndToEnd(unittest.TestCase):
 
     def test_reinforce_baseline_damps_drift_without_signal(self):
         # 모든 전략의 보상이 같으면 배울 것이 없다. baseline 없는 REINFORCE는 보상이 늘 양수라 정책이 한 전략으로
-        # 쏠리고, 보상의 이동 평균을 빼면 균등분포 근처에 머문다. epochs는 에포크 수를 정한다.
+        # 쏠리고, 보상의 이동 평균을 빼면 균등분포 근처에 머문다. history 길이는 epochs와 같다.
         x, partial = np.ones((40, 1)), np.ones((40, 4, 5))
         top = lambda w: float(learn.softmax(w["policy"] @ np.ones(1)).max())
         for seed in (11, 22, 33):
