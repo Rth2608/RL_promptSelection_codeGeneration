@@ -1,7 +1,7 @@
 # 코드 생성 LLM의 프롬프트 전략을 문제마다 고르는 강화학습 에이전트
 
 서강대학교 강화학습 수업 프로젝트입니다 (1인 팀).
-발표 자료: [PDF](published/report/project_report.pdf) / [PPTX](published/report/project_report.pptx) · 실행 방법: [8절](#8-실행-방법)
+발표 자료: [강화학습개론_120260269_유태훈.pptx](published/report/강화학습개론_120260269_유태훈.pptx) · 실행 방법: [8절](#8-실행-방법)
 
 코드 생성 LLM(Qwen2.5-Coder-7B-Instruct)은 같은 문제라도 어떤 지시(프롬프트 전략)를 받느냐에 따라 정답 여부가 달라집니다. 문제 설명만 보고 네 가지 전략 중 하나를 고르는 정책을 강화학습으로 학습했습니다. 행동 한 번으로 끝나는 contextual bandit이고, 보상은 생성된 코드를 Docker 안에서 [CodeEval](https://aclanthology.org/2025.findings-ijcnlp.52/) 테스트로 채점해 얻습니다. UCB1, ε-greedy, LinUCB, REINFORCE, Actor-Critic, PPO, 오프라인 RL(IPS)을 numpy로 구현해 같은 조건에서 비교했습니다. 상태 전이가 있는 문제로는, 실패 판정을 보고 코드를 고쳐 다시 낼 수 있는 3단계 MDP를 추가 실험으로 다뤘습니다.
 
@@ -350,7 +350,7 @@
 ## 7. 저장소 구조
 
 ```
-run.py                 단계 실행기: setup → pilot → freeze → run (= 생성·채점·임베딩·analyze) / analyze / report
+run.py                 단계 실행기: setup → pilot → freeze → run (= 생성·채점·임베딩·analyze) / analyze / figures
 config.json            전략 4개, 답안 형식, 샘플링, 분할 (함수형 본실험)
 config_class.json      같은 설정으로 클래스형 문제만 (추가 실험)
 config_ablation.json   B에 한 문장을 더한 B2만 (결과를 본 뒤 추가한 실험)
@@ -374,10 +374,9 @@ src/selfcheck.py       입력 스크립트 생성, 초안 실행(Docker), 실행
 src/ablation.py        B2 채점과 분석, B를 B2로 바꾼 캐시로 다시 한 본실험 절차
 src/diagnose.py        실패 유형, 신호/잡음 분해, 교차검증 특징 예측, 테스트 수 민감도
 src/resplit.py         무작위 재분할 200회
-src/report.py          그림과 발표 PPTX/PDF
-src/publish.py         published/ 폴더 생성
+src/figures.py         결과 그림 (README의 그림)
 tests/test_project.py  단위 테스트 46개 (합성 데이터)
-published/             공개 캐시(function, class, ablation, repair, selfcheck), 결과(CSV/JSON/그림), 발표 자료
+published/             공개 캐시(function, class, ablation, repair, selfcheck), 결과(CSV/JSON/그림), 발표 자료(report/)
 data/codeeval/         CodeEval 원본 (CC BY 4.0, 재배포)
 ```
 
@@ -402,7 +401,7 @@ data/codeeval/         CodeEval 원본 (CC BY 4.0, 재배포)
 ```bash
 git clone https://github.com/Rth2608/RL_promptSelection_codeGeneration && cd RL_promptSelection_codeGeneration
 python3.11 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt            # numpy==1.26.4, matplotlib, python-pptx 등 (torch 불필요)
+pip install -r requirements.txt            # numpy==1.26.4, matplotlib 등 (torch 불필요)
 python -m unittest discover -s tests       # 46개 테스트
 
 mkdir -p work work_ablation work_repair work_selfcheck
@@ -410,14 +409,13 @@ cp published/function/cache/* work/ && gunzip -f work/generations.jsonl.gz
 cp published/ablation/* work_ablation/ && gunzip -f work_ablation/generations.jsonl.gz
 cp published/repair/* work_repair/ && gunzip -f work_repair/generations.jsonl.gz
 cp published/selfcheck/* work_selfcheck/ && gunzip -f work_selfcheck/generations.jsonl.gz
-python run.py analyze --work work          # learn → offline → supplement → multistep → extra → bottleneck → ablation(+교체 재학습) → repair_mdp → selfcheck → diagnose → resplit → report
+python run.py analyze --work work          # learn → offline → supplement → multistep → extra → bottleneck → ablation(+교체 재학습) → repair_mdp → selfcheck → diagnose → resplit → figures
 diff <(python -m json.tool work/results/metrics.json) <(python -m json.tool published/function/results/metrics.json) && echo "재현 일치"
 
-# 클래스형, 그다음 클래스형 슬라이드를 넣어 발표 자료 다시 만들기
+# 클래스형, 그다음 클래스형 비교를 넣어 그림 다시 만들기
 mkdir -p work_class && cp published/class/cache/* work_class/ && gunzip -f work_class/generations.jsonl.gz
 CODEEVAL_CONFIG=config_class.json python run.py analyze --work work_class
-python run.py report --work work --replication work_class \
-    --team "120260269 유태훈" --repo "https://github.com/Rth2608/RL_promptSelection_codeGeneration"
+python run.py figures --work work --replication work_class
 ```
 
 재현에 관한 참고 사항입니다.
@@ -446,18 +444,17 @@ python src/repair.py generate --level 1 && python src/repair.py grade
 python src/repair.py generate --level 2 && python src/repair.py grade
 # 실행 일치도 상태 (결과를 본 뒤 설계, config_selfcheck.json): 문제마다 입력 스크립트 → 전략별 응답 0·1번을 Docker에서 실행
 python src/selfcheck.py generate && python src/selfcheck.py execute
-python run.py analyze --work work                                                 # 수정 MDP와 실행 일치도 상태 포함 분석과 발표 자료
+python run.py analyze --work work                                                 # 수정 MDP와 실행 일치도 상태 포함 분석과 그림
 
 # 클래스형 추가 실험
 export CODEEVAL_CONFIG=config_class.json
 python run.py setup --data data/codeeval/codeeval --work work_class
 python run.py pilot --work work_class && python run.py freeze --work work_class && python run.py run --work work_class
 unset CODEEVAL_CONFIG
-python run.py report --work work --replication work_class \
-    --team "120260269 유태훈" --repo "https://github.com/Rth2608/RL_promptSelection_codeGeneration"
+python run.py figures --work work --replication work_class
 ```
 
-`setup`은 공식 채점기를 본실험 commit(`bac783e`)으로 checkout합니다. 모델은 `--revision`을 따로 주지 않으면 본실험 commit(`c03e6d3`)을 씁니다. Docker 이미지를 새로 빌드하면 이미지 ID가 바뀌어 채점 캐시는 다시 만들어지고, GPU와 라이브러리 버전에 따라 생성 결과가 조금 달라질 수 있습니다. `report` 단계는 PDF를 LibreOffice로 만들고, `vendor/fonts/`의 Noto Sans KR(SIL OFL)이 있으면 그 글꼴을 씁니다. 저장소의 발표 PPTX는 이 단계의 출력을 PowerPoint에서 손본 것이고 PDF는 그 PPTX를 PowerPoint로 내보낸 것이라, 다시 생성하면 문구와 배치가 조금 다를 수 있습니다.
+`setup`은 공식 채점기를 본실험 commit(`bac783e`)으로 checkout합니다. 모델은 `--revision`을 따로 주지 않으면 본실험 commit(`c03e6d3`)을 씁니다. Docker 이미지를 새로 빌드하면 이미지 ID가 바뀌어 채점 캐시는 다시 만들어지고, GPU와 라이브러리 버전에 따라 생성 결과가 조금 달라질 수 있습니다. `figures` 단계는 결과 파일에서 그림(`work/results/figures/`)만 다시 만듭니다. 발표 자료는 저장소의 PPTX가 최종본입니다.
 
 실험 환경: 응답 생성은 NVIDIA RTX PRO 6000 Blackwell 1대에서 BF16으로 약 25분(B2는 약 6분), Docker 채점은 약 35분 걸렸습니다. 수정 MDP의 수정본 11,409개는 생성에 약 2시간 25분(1차 30분, 2차 1시간 55분), 채점에 약 1시간이 걸렸습니다. 실행 일치도 실험의 입력 스크립트 303개는 생성에 약 2분, 초안 2,424개 실행에 약 2분이 걸렸습니다. 실제로 쓴 패키지 버전은 `published/*/cache/requirements.actual.txt`에 있습니다.
 

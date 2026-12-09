@@ -1,4 +1,4 @@
-"""실험 단계 실행기 (setup → pilot → freeze → run / analyze / report). Linux 기준."""
+"""실험 단계 실행기 (setup → pilot → freeze → run / analyze / figures). Linux 기준."""
 
 import argparse
 import collections
@@ -264,20 +264,19 @@ def analyze(args):
         tool("selfcheck", "analyze", "--main", work, "--work", args.selfcheck, "--out", out)
     tool("diagnose", "--work", work)
     tool("resplit", "--work", work, "--workers", str(min(args.workers, 16)))
-    report(args)
+    figures(args)
 
 
-def report(args):
+def figures(args):
     cmd = ["--work", args.work]
-    for key in ("team", "repo", "contributions", "replication"):
-        if getattr(args, key):
-            cmd += ["--" + key, getattr(args, key)]
-    tool("report", *cmd)
+    if args.replication:
+        cmd += ["--replication", args.replication]
+    tool("figures", *cmd)
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("stage", choices=["setup", "pilot", "freeze", "run", "analyze", "report"])
+    p.add_argument("stage", choices=["setup", "pilot", "freeze", "run", "analyze", "figures"])
     p.add_argument("--work", type=Path, default=ROOT / "work")
     p.add_argument("--ablation", type=Path, default=ROOT / "work_ablation",
                    help="B2 응답과 채점 결과 (결과를 본 뒤 추가한 실험, 있으면 함수형 analyze에서 비교)")
@@ -293,9 +292,7 @@ def main():
     p.add_argument("--image", default="codeeval-course-grader:local")
     p.add_argument("--batch-size", type=int, default=16, help="prompts per generation batch")
     p.add_argument("--workers", type=int, default=min(32, len(os.sched_getaffinity(0))))
-    for key in ("team", "repo", "contributions"):
-        p.add_argument("--" + key)
-    p.add_argument("--replication", type=Path, help="replication work directory shown in the report")
+    p.add_argument("--replication", type=Path, help="replication work directory shown in the replication figure")
     args = p.parse_args()
     if min(args.workers, args.batch_size) < 1:
         p.error("--workers and --batch-size must be positive")
@@ -308,8 +305,8 @@ def main():
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         if args.stage == "setup":
             setup(args)
-        elif args.stage == "report":
-            report(args)
+        elif args.stage == "figures":
+            figures(args)
         elif args.stage == "pilot":
             hardware(args.work)
             pilot(args)
