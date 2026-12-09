@@ -1,0 +1,1591 @@
+task_id,topic,complexity,method,seed,arm,success,partial,tokens
+composition_12,composition,2,UCB1,11,C,1.0,1.0,221.8
+composition_15,composition,2,UCB1,11,C,1.0,1.0,230.4
+composition_19,composition,3,UCB1,11,C,0.6,0.6,166.0
+composition_2,composition,2,UCB1,11,C,1.0,1.0,301.8
+composition_3,composition,2,UCB1,11,C,1.0,1.0,282.6
+composition_5,composition,2,UCB1,11,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,UCB1,11,C,0.0,0.0,138.2
+dataclass_17,dataclass,3,UCB1,11,C,1.0,1.0,141.8
+dataclass_18,dataclass,3,UCB1,11,C,1.0,1.0,173.6
+dataclass_19,dataclass,2,UCB1,11,C,0.6,0.6,251.6
+dataclass_2,dataclass,1,UCB1,11,C,1.0,1.0,166.4
+dataclass_20,dataclass,2,UCB1,11,C,0.2,0.4,244.6
+datetime_module_20,datetime_module,3,UCB1,11,C,0.2,0.7,629.4
+design_pattern_1,design_pattern,2,UCB1,11,C,1.0,1.0,222.6
+design_pattern_17,design_pattern,3,UCB1,11,C,1.0,1.0,203.8
+design_pattern_19,design_pattern,3,UCB1,11,C,0.0,0.4,183.4
+design_pattern_27,design_pattern,3,UCB1,11,C,1.0,1.0,186.2
+design_pattern_32,design_pattern,3,UCB1,11,C,0.2,0.2,253.2
+error_handling_15,error handling,2,UCB1,11,C,1.0,1.0,224.6
+error_handling_18,error handling,2,UCB1,11,C,1.0,1.0,243.2
+file_formats_16,file_formats,3,UCB1,11,C,1.0,1.0,386.4
+generators_and_iterators_24,generators_and_iterators,3,UCB1,11,C,1.0,1.0,215.8
+generators_and_iterators_32,generators_and_iterators,2,UCB1,11,C,1.0,1.0,230.8
+http_web_26,http_web,3,UCB1,11,C,0.2,0.64,358.0
+inheritance_1,inheritance,2,UCB1,11,C,1.0,1.0,122.0
+inheritance_3,inheritance,2,UCB1,11,C,1.0,1.0,169.6
+inheritance_7,inheritance,2,UCB1,11,C,1.0,1.0,154.8
+inheritance_8,inheritance,2,UCB1,11,C,0.8,0.9,181.6
+logging_module_10,logging_module,3,UCB1,11,C,0.0,0.6666666666666666,243.2
+logging_module_5,logging_module,2,UCB1,11,C,1.0,1.0,188.8
+object_identity_13,object identity,3,UCB1,11,C,1.0,1.0,204.2
+object_identity_28,object identity,1,UCB1,11,C,1.0,1.0,153.8
+operator_overloading_11,operator overloading,2,UCB1,11,C,1.0,1.0,209.2
+operator_overloading_25,operator overloading,2,UCB1,11,C,1.0,1.0,179.8
+operator_overloading_30,operator overloading,3,UCB1,11,C,0.6,0.6,213.8
+operator_overloading_31,operator overloading,3,UCB1,11,C,1.0,1.0,140.8
+operator_overloading_32,operator overloading,2,UCB1,11,C,0.4,0.4,143.4
+operator_overloading_39,operator overloading,2,UCB1,11,C,0.6,0.6,391.8
+operator_overloading_43,operator overloading,2,UCB1,11,C,0.0,0.6666666666666666,259.4
+pathlib_module_10,pathlib_module,2,UCB1,11,C,1.0,1.0,291.0
+pathlib_module_8,pathlib_module,2,UCB1,11,C,0.0,0.06666666666666667,240.2
+primitive_data_types_20,primitive data types,1,UCB1,11,C,1.0,1.0,160.6
+pythonic_classes_13,pythonic classes,2,UCB1,11,C,1.0,1.0,156.4
+pythonic_classes_14,pythonic classes,3,UCB1,11,C,1.0,1.0,403.4
+pythonic_classes_16,pythonic classes,2,UCB1,11,C,1.0,1.0,150.0
+pythonic_classes_2,pythonic classes,3,UCB1,11,C,1.0,1.0,245.0
+pythonic_classes_20,pythonic classes,2,UCB1,11,C,1.0,1.0,140.2
+pythonic_classes_21,pythonic classes,2,UCB1,11,C,1.0,1.0,149.6
+pythonic_classes_22,pythonic classes,3,UCB1,11,C,1.0,1.0,156.4
+pythonic_classes_28,pythonic classes,3,UCB1,11,C,0.8,0.8,240.8
+pythonic_classes_4,pythonic classes,2,UCB1,11,C,0.6,0.9199999999999999,205.0
+pythonic_classes_5,pythonic classes,2,UCB1,11,C,1.0,1.0,214.4
+pythonic_classes_7,pythonic classes,2,UCB1,11,C,0.8,0.8,244.8
+composition_12,composition,2,UCB1,22,A,1.0,1.0,100.0
+composition_15,composition,2,UCB1,22,A,1.0,1.0,82.0
+composition_19,composition,3,UCB1,22,A,1.0,1.0,57.0
+composition_2,composition,2,UCB1,22,A,1.0,1.0,137.6
+composition_3,composition,2,UCB1,22,A,1.0,1.0,156.0
+composition_5,composition,2,UCB1,22,A,1.0,1.0,90.4
+dataclass_14,dataclass,2,UCB1,22,A,0.0,0.0,31.0
+dataclass_17,dataclass,3,UCB1,22,A,1.0,1.0,49.0
+dataclass_18,dataclass,3,UCB1,22,A,1.0,1.0,49.6
+dataclass_19,dataclass,2,UCB1,22,A,1.0,1.0,55.0
+dataclass_2,dataclass,1,UCB1,22,A,1.0,1.0,30.0
+dataclass_20,dataclass,2,UCB1,22,A,1.0,1.0,60.0
+datetime_module_20,datetime_module,3,UCB1,22,A,0.4,0.86,472.2
+design_pattern_1,design_pattern,2,UCB1,22,A,1.0,1.0,80.0
+design_pattern_17,design_pattern,3,UCB1,22,A,0.8,0.8,137.6
+design_pattern_19,design_pattern,3,UCB1,22,A,0.0,0.5,70.6
+design_pattern_27,design_pattern,3,UCB1,22,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,UCB1,22,A,1.0,1.0,93.6
+error_handling_15,error handling,2,UCB1,22,A,1.0,1.0,84.0
+error_handling_18,error handling,2,UCB1,22,A,1.0,1.0,84.0
+file_formats_16,file_formats,3,UCB1,22,A,1.0,1.0,182.0
+generators_and_iterators_24,generators_and_iterators,3,UCB1,22,A,1.0,1.0,83.2
+generators_and_iterators_32,generators_and_iterators,2,UCB1,22,A,1.0,1.0,91.6
+http_web_26,http_web,3,UCB1,22,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,UCB1,22,A,1.0,1.0,33.0
+inheritance_3,inheritance,2,UCB1,22,A,1.0,1.0,56.0
+inheritance_7,inheritance,2,UCB1,22,A,1.0,1.0,37.0
+inheritance_8,inheritance,2,UCB1,22,A,0.6,0.8,41.0
+logging_module_10,logging_module,3,UCB1,22,A,0.0,0.6666666666666666,123.4
+logging_module_5,logging_module,2,UCB1,22,A,1.0,1.0,63.0
+object_identity_13,object identity,3,UCB1,22,A,1.0,1.0,79.6
+object_identity_28,object identity,1,UCB1,22,A,1.0,1.0,38.0
+operator_overloading_11,operator overloading,2,UCB1,22,A,1.0,1.0,85.8
+operator_overloading_25,operator overloading,2,UCB1,22,A,1.0,1.0,41.0
+operator_overloading_30,operator overloading,3,UCB1,22,A,1.0,1.0,50.4
+operator_overloading_31,operator overloading,3,UCB1,22,A,1.0,1.0,40.6
+operator_overloading_32,operator overloading,2,UCB1,22,A,1.0,1.0,37.0
+operator_overloading_39,operator overloading,2,UCB1,22,A,1.0,1.0,272.4
+operator_overloading_43,operator overloading,2,UCB1,22,A,0.6,0.8666666666666666,140.6
+pathlib_module_10,pathlib_module,2,UCB1,22,A,1.0,1.0,115.0
+pathlib_module_8,pathlib_module,2,UCB1,22,A,0.0,0.2,120.6
+primitive_data_types_20,primitive data types,1,UCB1,22,A,1.0,1.0,50.0
+pythonic_classes_13,pythonic classes,2,UCB1,22,A,1.0,1.0,53.0
+pythonic_classes_14,pythonic classes,3,UCB1,22,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,UCB1,22,A,1.0,1.0,38.8
+pythonic_classes_2,pythonic classes,3,UCB1,22,A,1.0,1.0,70.0
+pythonic_classes_20,pythonic classes,2,UCB1,22,A,1.0,1.0,50.4
+pythonic_classes_21,pythonic classes,2,UCB1,22,A,1.0,1.0,40.2
+pythonic_classes_22,pythonic classes,3,UCB1,22,A,0.6,0.6,59.2
+pythonic_classes_28,pythonic classes,3,UCB1,22,A,1.0,1.0,64.0
+pythonic_classes_4,pythonic classes,2,UCB1,22,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,UCB1,22,A,1.0,1.0,68.2
+pythonic_classes_7,pythonic classes,2,UCB1,22,A,1.0,1.0,84.0
+composition_12,composition,2,UCB1,33,C,1.0,1.0,221.8
+composition_15,composition,2,UCB1,33,C,1.0,1.0,230.4
+composition_19,composition,3,UCB1,33,C,0.6,0.6,166.0
+composition_2,composition,2,UCB1,33,C,1.0,1.0,301.8
+composition_3,composition,2,UCB1,33,C,1.0,1.0,282.6
+composition_5,composition,2,UCB1,33,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,UCB1,33,C,0.0,0.0,138.2
+dataclass_17,dataclass,3,UCB1,33,C,1.0,1.0,141.8
+dataclass_18,dataclass,3,UCB1,33,C,1.0,1.0,173.6
+dataclass_19,dataclass,2,UCB1,33,C,0.6,0.6,251.6
+dataclass_2,dataclass,1,UCB1,33,C,1.0,1.0,166.4
+dataclass_20,dataclass,2,UCB1,33,C,0.2,0.4,244.6
+datetime_module_20,datetime_module,3,UCB1,33,C,0.2,0.7,629.4
+design_pattern_1,design_pattern,2,UCB1,33,C,1.0,1.0,222.6
+design_pattern_17,design_pattern,3,UCB1,33,C,1.0,1.0,203.8
+design_pattern_19,design_pattern,3,UCB1,33,C,0.0,0.4,183.4
+design_pattern_27,design_pattern,3,UCB1,33,C,1.0,1.0,186.2
+design_pattern_32,design_pattern,3,UCB1,33,C,0.2,0.2,253.2
+error_handling_15,error handling,2,UCB1,33,C,1.0,1.0,224.6
+error_handling_18,error handling,2,UCB1,33,C,1.0,1.0,243.2
+file_formats_16,file_formats,3,UCB1,33,C,1.0,1.0,386.4
+generators_and_iterators_24,generators_and_iterators,3,UCB1,33,C,1.0,1.0,215.8
+generators_and_iterators_32,generators_and_iterators,2,UCB1,33,C,1.0,1.0,230.8
+http_web_26,http_web,3,UCB1,33,C,0.2,0.64,358.0
+inheritance_1,inheritance,2,UCB1,33,C,1.0,1.0,122.0
+inheritance_3,inheritance,2,UCB1,33,C,1.0,1.0,169.6
+inheritance_7,inheritance,2,UCB1,33,C,1.0,1.0,154.8
+inheritance_8,inheritance,2,UCB1,33,C,0.8,0.9,181.6
+logging_module_10,logging_module,3,UCB1,33,C,0.0,0.6666666666666666,243.2
+logging_module_5,logging_module,2,UCB1,33,C,1.0,1.0,188.8
+object_identity_13,object identity,3,UCB1,33,C,1.0,1.0,204.2
+object_identity_28,object identity,1,UCB1,33,C,1.0,1.0,153.8
+operator_overloading_11,operator overloading,2,UCB1,33,C,1.0,1.0,209.2
+operator_overloading_25,operator overloading,2,UCB1,33,C,1.0,1.0,179.8
+operator_overloading_30,operator overloading,3,UCB1,33,C,0.6,0.6,213.8
+operator_overloading_31,operator overloading,3,UCB1,33,C,1.0,1.0,140.8
+operator_overloading_32,operator overloading,2,UCB1,33,C,0.4,0.4,143.4
+operator_overloading_39,operator overloading,2,UCB1,33,C,0.6,0.6,391.8
+operator_overloading_43,operator overloading,2,UCB1,33,C,0.0,0.6666666666666666,259.4
+pathlib_module_10,pathlib_module,2,UCB1,33,C,1.0,1.0,291.0
+pathlib_module_8,pathlib_module,2,UCB1,33,C,0.0,0.06666666666666667,240.2
+primitive_data_types_20,primitive data types,1,UCB1,33,C,1.0,1.0,160.6
+pythonic_classes_13,pythonic classes,2,UCB1,33,C,1.0,1.0,156.4
+pythonic_classes_14,pythonic classes,3,UCB1,33,C,1.0,1.0,403.4
+pythonic_classes_16,pythonic classes,2,UCB1,33,C,1.0,1.0,150.0
+pythonic_classes_2,pythonic classes,3,UCB1,33,C,1.0,1.0,245.0
+pythonic_classes_20,pythonic classes,2,UCB1,33,C,1.0,1.0,140.2
+pythonic_classes_21,pythonic classes,2,UCB1,33,C,1.0,1.0,149.6
+pythonic_classes_22,pythonic classes,3,UCB1,33,C,1.0,1.0,156.4
+pythonic_classes_28,pythonic classes,3,UCB1,33,C,0.8,0.8,240.8
+pythonic_classes_4,pythonic classes,2,UCB1,33,C,0.6,0.9199999999999999,205.0
+pythonic_classes_5,pythonic classes,2,UCB1,33,C,1.0,1.0,214.4
+pythonic_classes_7,pythonic classes,2,UCB1,33,C,0.8,0.8,244.8
+composition_12,composition,2,UCB1,44,A,1.0,1.0,100.0
+composition_15,composition,2,UCB1,44,A,1.0,1.0,82.0
+composition_19,composition,3,UCB1,44,A,1.0,1.0,57.0
+composition_2,composition,2,UCB1,44,A,1.0,1.0,137.6
+composition_3,composition,2,UCB1,44,A,1.0,1.0,156.0
+composition_5,composition,2,UCB1,44,A,1.0,1.0,90.4
+dataclass_14,dataclass,2,UCB1,44,A,0.0,0.0,31.0
+dataclass_17,dataclass,3,UCB1,44,A,1.0,1.0,49.0
+dataclass_18,dataclass,3,UCB1,44,A,1.0,1.0,49.6
+dataclass_19,dataclass,2,UCB1,44,A,1.0,1.0,55.0
+dataclass_2,dataclass,1,UCB1,44,A,1.0,1.0,30.0
+dataclass_20,dataclass,2,UCB1,44,A,1.0,1.0,60.0
+datetime_module_20,datetime_module,3,UCB1,44,A,0.4,0.86,472.2
+design_pattern_1,design_pattern,2,UCB1,44,A,1.0,1.0,80.0
+design_pattern_17,design_pattern,3,UCB1,44,A,0.8,0.8,137.6
+design_pattern_19,design_pattern,3,UCB1,44,A,0.0,0.5,70.6
+design_pattern_27,design_pattern,3,UCB1,44,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,UCB1,44,A,1.0,1.0,93.6
+error_handling_15,error handling,2,UCB1,44,A,1.0,1.0,84.0
+error_handling_18,error handling,2,UCB1,44,A,1.0,1.0,84.0
+file_formats_16,file_formats,3,UCB1,44,A,1.0,1.0,182.0
+generators_and_iterators_24,generators_and_iterators,3,UCB1,44,A,1.0,1.0,83.2
+generators_and_iterators_32,generators_and_iterators,2,UCB1,44,A,1.0,1.0,91.6
+http_web_26,http_web,3,UCB1,44,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,UCB1,44,A,1.0,1.0,33.0
+inheritance_3,inheritance,2,UCB1,44,A,1.0,1.0,56.0
+inheritance_7,inheritance,2,UCB1,44,A,1.0,1.0,37.0
+inheritance_8,inheritance,2,UCB1,44,A,0.6,0.8,41.0
+logging_module_10,logging_module,3,UCB1,44,A,0.0,0.6666666666666666,123.4
+logging_module_5,logging_module,2,UCB1,44,A,1.0,1.0,63.0
+object_identity_13,object identity,3,UCB1,44,A,1.0,1.0,79.6
+object_identity_28,object identity,1,UCB1,44,A,1.0,1.0,38.0
+operator_overloading_11,operator overloading,2,UCB1,44,A,1.0,1.0,85.8
+operator_overloading_25,operator overloading,2,UCB1,44,A,1.0,1.0,41.0
+operator_overloading_30,operator overloading,3,UCB1,44,A,1.0,1.0,50.4
+operator_overloading_31,operator overloading,3,UCB1,44,A,1.0,1.0,40.6
+operator_overloading_32,operator overloading,2,UCB1,44,A,1.0,1.0,37.0
+operator_overloading_39,operator overloading,2,UCB1,44,A,1.0,1.0,272.4
+operator_overloading_43,operator overloading,2,UCB1,44,A,0.6,0.8666666666666666,140.6
+pathlib_module_10,pathlib_module,2,UCB1,44,A,1.0,1.0,115.0
+pathlib_module_8,pathlib_module,2,UCB1,44,A,0.0,0.2,120.6
+primitive_data_types_20,primitive data types,1,UCB1,44,A,1.0,1.0,50.0
+pythonic_classes_13,pythonic classes,2,UCB1,44,A,1.0,1.0,53.0
+pythonic_classes_14,pythonic classes,3,UCB1,44,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,UCB1,44,A,1.0,1.0,38.8
+pythonic_classes_2,pythonic classes,3,UCB1,44,A,1.0,1.0,70.0
+pythonic_classes_20,pythonic classes,2,UCB1,44,A,1.0,1.0,50.4
+pythonic_classes_21,pythonic classes,2,UCB1,44,A,1.0,1.0,40.2
+pythonic_classes_22,pythonic classes,3,UCB1,44,A,0.6,0.6,59.2
+pythonic_classes_28,pythonic classes,3,UCB1,44,A,1.0,1.0,64.0
+pythonic_classes_4,pythonic classes,2,UCB1,44,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,UCB1,44,A,1.0,1.0,68.2
+pythonic_classes_7,pythonic classes,2,UCB1,44,A,1.0,1.0,84.0
+composition_12,composition,2,UCB1,55,A,1.0,1.0,100.0
+composition_15,composition,2,UCB1,55,A,1.0,1.0,82.0
+composition_19,composition,3,UCB1,55,A,1.0,1.0,57.0
+composition_2,composition,2,UCB1,55,A,1.0,1.0,137.6
+composition_3,composition,2,UCB1,55,A,1.0,1.0,156.0
+composition_5,composition,2,UCB1,55,A,1.0,1.0,90.4
+dataclass_14,dataclass,2,UCB1,55,A,0.0,0.0,31.0
+dataclass_17,dataclass,3,UCB1,55,A,1.0,1.0,49.0
+dataclass_18,dataclass,3,UCB1,55,A,1.0,1.0,49.6
+dataclass_19,dataclass,2,UCB1,55,A,1.0,1.0,55.0
+dataclass_2,dataclass,1,UCB1,55,A,1.0,1.0,30.0
+dataclass_20,dataclass,2,UCB1,55,A,1.0,1.0,60.0
+datetime_module_20,datetime_module,3,UCB1,55,A,0.4,0.86,472.2
+design_pattern_1,design_pattern,2,UCB1,55,A,1.0,1.0,80.0
+design_pattern_17,design_pattern,3,UCB1,55,A,0.8,0.8,137.6
+design_pattern_19,design_pattern,3,UCB1,55,A,0.0,0.5,70.6
+design_pattern_27,design_pattern,3,UCB1,55,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,UCB1,55,A,1.0,1.0,93.6
+error_handling_15,error handling,2,UCB1,55,A,1.0,1.0,84.0
+error_handling_18,error handling,2,UCB1,55,A,1.0,1.0,84.0
+file_formats_16,file_formats,3,UCB1,55,A,1.0,1.0,182.0
+generators_and_iterators_24,generators_and_iterators,3,UCB1,55,A,1.0,1.0,83.2
+generators_and_iterators_32,generators_and_iterators,2,UCB1,55,A,1.0,1.0,91.6
+http_web_26,http_web,3,UCB1,55,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,UCB1,55,A,1.0,1.0,33.0
+inheritance_3,inheritance,2,UCB1,55,A,1.0,1.0,56.0
+inheritance_7,inheritance,2,UCB1,55,A,1.0,1.0,37.0
+inheritance_8,inheritance,2,UCB1,55,A,0.6,0.8,41.0
+logging_module_10,logging_module,3,UCB1,55,A,0.0,0.6666666666666666,123.4
+logging_module_5,logging_module,2,UCB1,55,A,1.0,1.0,63.0
+object_identity_13,object identity,3,UCB1,55,A,1.0,1.0,79.6
+object_identity_28,object identity,1,UCB1,55,A,1.0,1.0,38.0
+operator_overloading_11,operator overloading,2,UCB1,55,A,1.0,1.0,85.8
+operator_overloading_25,operator overloading,2,UCB1,55,A,1.0,1.0,41.0
+operator_overloading_30,operator overloading,3,UCB1,55,A,1.0,1.0,50.4
+operator_overloading_31,operator overloading,3,UCB1,55,A,1.0,1.0,40.6
+operator_overloading_32,operator overloading,2,UCB1,55,A,1.0,1.0,37.0
+operator_overloading_39,operator overloading,2,UCB1,55,A,1.0,1.0,272.4
+operator_overloading_43,operator overloading,2,UCB1,55,A,0.6,0.8666666666666666,140.6
+pathlib_module_10,pathlib_module,2,UCB1,55,A,1.0,1.0,115.0
+pathlib_module_8,pathlib_module,2,UCB1,55,A,0.0,0.2,120.6
+primitive_data_types_20,primitive data types,1,UCB1,55,A,1.0,1.0,50.0
+pythonic_classes_13,pythonic classes,2,UCB1,55,A,1.0,1.0,53.0
+pythonic_classes_14,pythonic classes,3,UCB1,55,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,UCB1,55,A,1.0,1.0,38.8
+pythonic_classes_2,pythonic classes,3,UCB1,55,A,1.0,1.0,70.0
+pythonic_classes_20,pythonic classes,2,UCB1,55,A,1.0,1.0,50.4
+pythonic_classes_21,pythonic classes,2,UCB1,55,A,1.0,1.0,40.2
+pythonic_classes_22,pythonic classes,3,UCB1,55,A,0.6,0.6,59.2
+pythonic_classes_28,pythonic classes,3,UCB1,55,A,1.0,1.0,64.0
+pythonic_classes_4,pythonic classes,2,UCB1,55,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,UCB1,55,A,1.0,1.0,68.2
+pythonic_classes_7,pythonic classes,2,UCB1,55,A,1.0,1.0,84.0
+composition_12,composition,2,EpsilonGreedy,11,C,1.0,1.0,221.8
+composition_15,composition,2,EpsilonGreedy,11,C,1.0,1.0,230.4
+composition_19,composition,3,EpsilonGreedy,11,D,0.8,0.8,158.6
+composition_2,composition,2,EpsilonGreedy,11,C,1.0,1.0,301.8
+composition_3,composition,2,EpsilonGreedy,11,C,1.0,1.0,282.6
+composition_5,composition,2,EpsilonGreedy,11,A,1.0,1.0,90.4
+dataclass_14,dataclass,2,EpsilonGreedy,11,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,EpsilonGreedy,11,D,1.0,1.0,146.8
+dataclass_18,dataclass,3,EpsilonGreedy,11,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,EpsilonGreedy,11,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,EpsilonGreedy,11,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,EpsilonGreedy,11,D,1.0,1.0,251.4
+datetime_module_20,datetime_module,3,EpsilonGreedy,11,B,0.0,0.5800000000000001,646.4
+design_pattern_1,design_pattern,2,EpsilonGreedy,11,A,1.0,1.0,80.0
+design_pattern_17,design_pattern,3,EpsilonGreedy,11,A,0.8,0.8,137.6
+design_pattern_19,design_pattern,3,EpsilonGreedy,11,D,0.0,0.5,178.0
+design_pattern_27,design_pattern,3,EpsilonGreedy,11,B,1.0,1.0,232.2
+design_pattern_32,design_pattern,3,EpsilonGreedy,11,A,1.0,1.0,93.6
+error_handling_15,error handling,2,EpsilonGreedy,11,A,1.0,1.0,84.0
+error_handling_18,error handling,2,EpsilonGreedy,11,D,1.0,1.0,232.6
+file_formats_16,file_formats,3,EpsilonGreedy,11,C,1.0,1.0,386.4
+generators_and_iterators_24,generators_and_iterators,3,EpsilonGreedy,11,C,1.0,1.0,215.8
+generators_and_iterators_32,generators_and_iterators,2,EpsilonGreedy,11,C,1.0,1.0,230.8
+http_web_26,http_web,3,EpsilonGreedy,11,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,EpsilonGreedy,11,A,1.0,1.0,33.0
+inheritance_3,inheritance,2,EpsilonGreedy,11,C,1.0,1.0,169.6
+inheritance_7,inheritance,2,EpsilonGreedy,11,B,1.0,1.0,143.6
+inheritance_8,inheritance,2,EpsilonGreedy,11,A,0.6,0.8,41.0
+logging_module_10,logging_module,3,EpsilonGreedy,11,C,0.0,0.6666666666666666,243.2
+logging_module_5,logging_module,2,EpsilonGreedy,11,C,1.0,1.0,188.8
+object_identity_13,object identity,3,EpsilonGreedy,11,C,1.0,1.0,204.2
+object_identity_28,object identity,1,EpsilonGreedy,11,B,1.0,1.0,219.0
+operator_overloading_11,operator overloading,2,EpsilonGreedy,11,D,1.0,1.0,163.6
+operator_overloading_25,operator overloading,2,EpsilonGreedy,11,D,1.0,1.0,145.4
+operator_overloading_30,operator overloading,3,EpsilonGreedy,11,A,1.0,1.0,50.4
+operator_overloading_31,operator overloading,3,EpsilonGreedy,11,A,1.0,1.0,40.6
+operator_overloading_32,operator overloading,2,EpsilonGreedy,11,A,1.0,1.0,37.0
+operator_overloading_39,operator overloading,2,EpsilonGreedy,11,A,1.0,1.0,272.4
+operator_overloading_43,operator overloading,2,EpsilonGreedy,11,A,0.6,0.8666666666666666,140.6
+pathlib_module_10,pathlib_module,2,EpsilonGreedy,11,D,1.0,1.0,236.6
+pathlib_module_8,pathlib_module,2,EpsilonGreedy,11,D,0.4,0.4666666666666667,203.6
+primitive_data_types_20,primitive data types,1,EpsilonGreedy,11,C,1.0,1.0,160.6
+pythonic_classes_13,pythonic classes,2,EpsilonGreedy,11,B,1.0,1.0,208.4
+pythonic_classes_14,pythonic classes,3,EpsilonGreedy,11,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,EpsilonGreedy,11,A,1.0,1.0,38.8
+pythonic_classes_2,pythonic classes,3,EpsilonGreedy,11,A,1.0,1.0,70.0
+pythonic_classes_20,pythonic classes,2,EpsilonGreedy,11,B,0.8,0.8,226.0
+pythonic_classes_21,pythonic classes,2,EpsilonGreedy,11,C,1.0,1.0,149.6
+pythonic_classes_22,pythonic classes,3,EpsilonGreedy,11,A,0.6,0.6,59.2
+pythonic_classes_28,pythonic classes,3,EpsilonGreedy,11,A,1.0,1.0,64.0
+pythonic_classes_4,pythonic classes,2,EpsilonGreedy,11,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,EpsilonGreedy,11,A,1.0,1.0,68.2
+pythonic_classes_7,pythonic classes,2,EpsilonGreedy,11,A,1.0,1.0,84.0
+composition_12,composition,2,EpsilonGreedy,22,A,1.0,1.0,100.0
+composition_15,composition,2,EpsilonGreedy,22,A,1.0,1.0,82.0
+composition_19,composition,3,EpsilonGreedy,22,C,0.6,0.6,166.0
+composition_2,composition,2,EpsilonGreedy,22,C,1.0,1.0,301.8
+composition_3,composition,2,EpsilonGreedy,22,A,1.0,1.0,156.0
+composition_5,composition,2,EpsilonGreedy,22,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,EpsilonGreedy,22,A,0.0,0.0,31.0
+dataclass_17,dataclass,3,EpsilonGreedy,22,C,1.0,1.0,141.8
+dataclass_18,dataclass,3,EpsilonGreedy,22,A,1.0,1.0,49.6
+dataclass_19,dataclass,2,EpsilonGreedy,22,B,0.4,0.4,264.8
+dataclass_2,dataclass,1,EpsilonGreedy,22,A,1.0,1.0,30.0
+dataclass_20,dataclass,2,EpsilonGreedy,22,B,1.0,1.0,246.0
+datetime_module_20,datetime_module,3,EpsilonGreedy,22,B,0.0,0.5800000000000001,646.4
+design_pattern_1,design_pattern,2,EpsilonGreedy,22,C,1.0,1.0,222.6
+design_pattern_17,design_pattern,3,EpsilonGreedy,22,B,0.8,0.8,369.0
+design_pattern_19,design_pattern,3,EpsilonGreedy,22,B,0.0,0.5,223.2
+design_pattern_27,design_pattern,3,EpsilonGreedy,22,D,0.8,0.8,233.4
+design_pattern_32,design_pattern,3,EpsilonGreedy,22,B,0.4,0.4,182.0
+error_handling_15,error handling,2,EpsilonGreedy,22,D,1.0,1.0,235.4
+error_handling_18,error handling,2,EpsilonGreedy,22,B,1.0,1.0,294.6
+file_formats_16,file_formats,3,EpsilonGreedy,22,D,1.0,1.0,320.6
+generators_and_iterators_24,generators_and_iterators,3,EpsilonGreedy,22,D,1.0,1.0,233.6
+generators_and_iterators_32,generators_and_iterators,2,EpsilonGreedy,22,D,1.0,1.0,205.6
+http_web_26,http_web,3,EpsilonGreedy,22,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,EpsilonGreedy,22,D,1.0,1.0,160.8
+inheritance_3,inheritance,2,EpsilonGreedy,22,D,1.0,1.0,206.2
+inheritance_7,inheritance,2,EpsilonGreedy,22,C,1.0,1.0,154.8
+inheritance_8,inheritance,2,EpsilonGreedy,22,C,0.8,0.9,181.6
+logging_module_10,logging_module,3,EpsilonGreedy,22,D,0.2,0.7333333333333333,254.8
+logging_module_5,logging_module,2,EpsilonGreedy,22,D,0.6,0.8666666666666666,177.2
+object_identity_13,object identity,3,EpsilonGreedy,22,D,1.0,1.0,278.4
+object_identity_28,object identity,1,EpsilonGreedy,22,B,1.0,1.0,219.0
+operator_overloading_11,operator overloading,2,EpsilonGreedy,22,A,1.0,1.0,85.8
+operator_overloading_25,operator overloading,2,EpsilonGreedy,22,B,0.6,0.7,201.8
+operator_overloading_30,operator overloading,3,EpsilonGreedy,22,B,0.8,0.8,328.0
+operator_overloading_31,operator overloading,3,EpsilonGreedy,22,B,1.0,1.0,200.4
+operator_overloading_32,operator overloading,2,EpsilonGreedy,22,A,1.0,1.0,37.0
+operator_overloading_39,operator overloading,2,EpsilonGreedy,22,A,1.0,1.0,272.4
+operator_overloading_43,operator overloading,2,EpsilonGreedy,22,A,0.6,0.8666666666666666,140.6
+pathlib_module_10,pathlib_module,2,EpsilonGreedy,22,D,1.0,1.0,236.6
+pathlib_module_8,pathlib_module,2,EpsilonGreedy,22,D,0.4,0.4666666666666667,203.6
+primitive_data_types_20,primitive data types,1,EpsilonGreedy,22,B,1.0,1.0,176.6
+pythonic_classes_13,pythonic classes,2,EpsilonGreedy,22,C,1.0,1.0,156.4
+pythonic_classes_14,pythonic classes,3,EpsilonGreedy,22,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,EpsilonGreedy,22,A,1.0,1.0,38.8
+pythonic_classes_2,pythonic classes,3,EpsilonGreedy,22,D,1.0,1.0,144.8
+pythonic_classes_20,pythonic classes,2,EpsilonGreedy,22,C,1.0,1.0,140.2
+pythonic_classes_21,pythonic classes,2,EpsilonGreedy,22,D,0.8,0.8,220.2
+pythonic_classes_22,pythonic classes,3,EpsilonGreedy,22,B,0.8,0.8,224.4
+pythonic_classes_28,pythonic classes,3,EpsilonGreedy,22,D,1.0,1.0,187.2
+pythonic_classes_4,pythonic classes,2,EpsilonGreedy,22,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,EpsilonGreedy,22,A,1.0,1.0,68.2
+pythonic_classes_7,pythonic classes,2,EpsilonGreedy,22,A,1.0,1.0,84.0
+composition_12,composition,2,EpsilonGreedy,33,B,1.0,1.0,264.0
+composition_15,composition,2,EpsilonGreedy,33,D,1.0,1.0,169.4
+composition_19,composition,3,EpsilonGreedy,33,B,1.0,1.0,198.8
+composition_2,composition,2,EpsilonGreedy,33,B,0.6,0.6,302.8
+composition_3,composition,2,EpsilonGreedy,33,B,0.6,0.7,354.2
+composition_5,composition,2,EpsilonGreedy,33,B,0.8,0.8,246.6
+dataclass_14,dataclass,2,EpsilonGreedy,33,C,0.0,0.0,138.2
+dataclass_17,dataclass,3,EpsilonGreedy,33,D,1.0,1.0,146.8
+dataclass_18,dataclass,3,EpsilonGreedy,33,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,EpsilonGreedy,33,C,0.6,0.6,251.6
+dataclass_2,dataclass,1,EpsilonGreedy,33,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,EpsilonGreedy,33,C,0.2,0.4,244.6
+datetime_module_20,datetime_module,3,EpsilonGreedy,33,A,0.4,0.86,472.2
+design_pattern_1,design_pattern,2,EpsilonGreedy,33,A,1.0,1.0,80.0
+design_pattern_17,design_pattern,3,EpsilonGreedy,33,D,1.0,1.0,211.0
+design_pattern_19,design_pattern,3,EpsilonGreedy,33,A,0.0,0.5,70.6
+design_pattern_27,design_pattern,3,EpsilonGreedy,33,C,1.0,1.0,186.2
+design_pattern_32,design_pattern,3,EpsilonGreedy,33,A,1.0,1.0,93.6
+error_handling_15,error handling,2,EpsilonGreedy,33,C,1.0,1.0,224.6
+error_handling_18,error handling,2,EpsilonGreedy,33,C,1.0,1.0,243.2
+file_formats_16,file_formats,3,EpsilonGreedy,33,B,1.0,1.0,433.2
+generators_and_iterators_24,generators_and_iterators,3,EpsilonGreedy,33,D,1.0,1.0,233.6
+generators_and_iterators_32,generators_and_iterators,2,EpsilonGreedy,33,D,1.0,1.0,205.6
+http_web_26,http_web,3,EpsilonGreedy,33,D,0.8,0.9199999999999999,241.6
+inheritance_1,inheritance,2,EpsilonGreedy,33,D,1.0,1.0,160.8
+inheritance_3,inheritance,2,EpsilonGreedy,33,D,1.0,1.0,206.2
+inheritance_7,inheritance,2,EpsilonGreedy,33,C,1.0,1.0,154.8
+inheritance_8,inheritance,2,EpsilonGreedy,33,C,0.8,0.9,181.6
+logging_module_10,logging_module,3,EpsilonGreedy,33,C,0.0,0.6666666666666666,243.2
+logging_module_5,logging_module,2,EpsilonGreedy,33,A,1.0,1.0,63.0
+object_identity_13,object identity,3,EpsilonGreedy,33,D,1.0,1.0,278.4
+object_identity_28,object identity,1,EpsilonGreedy,33,A,1.0,1.0,38.0
+operator_overloading_11,operator overloading,2,EpsilonGreedy,33,A,1.0,1.0,85.8
+operator_overloading_25,operator overloading,2,EpsilonGreedy,33,C,1.0,1.0,179.8
+operator_overloading_30,operator overloading,3,EpsilonGreedy,33,A,1.0,1.0,50.4
+operator_overloading_31,operator overloading,3,EpsilonGreedy,33,B,1.0,1.0,200.4
+operator_overloading_32,operator overloading,2,EpsilonGreedy,33,A,1.0,1.0,37.0
+operator_overloading_39,operator overloading,2,EpsilonGreedy,33,D,1.0,1.0,400.4
+operator_overloading_43,operator overloading,2,EpsilonGreedy,33,D,0.0,0.6666666666666666,235.8
+pathlib_module_10,pathlib_module,2,EpsilonGreedy,33,C,1.0,1.0,291.0
+pathlib_module_8,pathlib_module,2,EpsilonGreedy,33,D,0.4,0.4666666666666667,203.6
+primitive_data_types_20,primitive data types,1,EpsilonGreedy,33,B,1.0,1.0,176.6
+pythonic_classes_13,pythonic classes,2,EpsilonGreedy,33,A,1.0,1.0,53.0
+pythonic_classes_14,pythonic classes,3,EpsilonGreedy,33,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,EpsilonGreedy,33,D,1.0,1.0,141.6
+pythonic_classes_2,pythonic classes,3,EpsilonGreedy,33,A,1.0,1.0,70.0
+pythonic_classes_20,pythonic classes,2,EpsilonGreedy,33,A,1.0,1.0,50.4
+pythonic_classes_21,pythonic classes,2,EpsilonGreedy,33,D,0.8,0.8,220.2
+pythonic_classes_22,pythonic classes,3,EpsilonGreedy,33,D,0.8,0.8,277.2
+pythonic_classes_28,pythonic classes,3,EpsilonGreedy,33,D,1.0,1.0,187.2
+pythonic_classes_4,pythonic classes,2,EpsilonGreedy,33,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,EpsilonGreedy,33,C,1.0,1.0,214.4
+pythonic_classes_7,pythonic classes,2,EpsilonGreedy,33,A,1.0,1.0,84.0
+composition_12,composition,2,EpsilonGreedy,44,C,1.0,1.0,221.8
+composition_15,composition,2,EpsilonGreedy,44,C,1.0,1.0,230.4
+composition_19,composition,3,EpsilonGreedy,44,B,1.0,1.0,198.8
+composition_2,composition,2,EpsilonGreedy,44,A,1.0,1.0,137.6
+composition_3,composition,2,EpsilonGreedy,44,C,1.0,1.0,282.6
+composition_5,composition,2,EpsilonGreedy,44,A,1.0,1.0,90.4
+dataclass_14,dataclass,2,EpsilonGreedy,44,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,EpsilonGreedy,44,C,1.0,1.0,141.8
+dataclass_18,dataclass,3,EpsilonGreedy,44,C,1.0,1.0,173.6
+dataclass_19,dataclass,2,EpsilonGreedy,44,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,EpsilonGreedy,44,C,1.0,1.0,166.4
+dataclass_20,dataclass,2,EpsilonGreedy,44,D,1.0,1.0,251.4
+datetime_module_20,datetime_module,3,EpsilonGreedy,44,B,0.0,0.5800000000000001,646.4
+design_pattern_1,design_pattern,2,EpsilonGreedy,44,B,1.0,1.0,349.6
+design_pattern_17,design_pattern,3,EpsilonGreedy,44,A,0.8,0.8,137.6
+design_pattern_19,design_pattern,3,EpsilonGreedy,44,D,0.0,0.5,178.0
+design_pattern_27,design_pattern,3,EpsilonGreedy,44,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,EpsilonGreedy,44,A,1.0,1.0,93.6
+error_handling_15,error handling,2,EpsilonGreedy,44,D,1.0,1.0,235.4
+error_handling_18,error handling,2,EpsilonGreedy,44,A,1.0,1.0,84.0
+file_formats_16,file_formats,3,EpsilonGreedy,44,A,1.0,1.0,182.0
+generators_and_iterators_24,generators_and_iterators,3,EpsilonGreedy,44,D,1.0,1.0,233.6
+generators_and_iterators_32,generators_and_iterators,2,EpsilonGreedy,44,A,1.0,1.0,91.6
+http_web_26,http_web,3,EpsilonGreedy,44,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,EpsilonGreedy,44,D,1.0,1.0,160.8
+inheritance_3,inheritance,2,EpsilonGreedy,44,D,1.0,1.0,206.2
+inheritance_7,inheritance,2,EpsilonGreedy,44,B,1.0,1.0,143.6
+inheritance_8,inheritance,2,EpsilonGreedy,44,D,1.0,1.0,88.4
+logging_module_10,logging_module,3,EpsilonGreedy,44,A,0.0,0.6666666666666666,123.4
+logging_module_5,logging_module,2,EpsilonGreedy,44,C,1.0,1.0,188.8
+object_identity_13,object identity,3,EpsilonGreedy,44,A,1.0,1.0,79.6
+object_identity_28,object identity,1,EpsilonGreedy,44,C,1.0,1.0,153.8
+operator_overloading_11,operator overloading,2,EpsilonGreedy,44,A,1.0,1.0,85.8
+operator_overloading_25,operator overloading,2,EpsilonGreedy,44,D,1.0,1.0,145.4
+operator_overloading_30,operator overloading,3,EpsilonGreedy,44,D,0.8,0.8,189.6
+operator_overloading_31,operator overloading,3,EpsilonGreedy,44,D,1.0,1.0,147.4
+operator_overloading_32,operator overloading,2,EpsilonGreedy,44,A,1.0,1.0,37.0
+operator_overloading_39,operator overloading,2,EpsilonGreedy,44,C,0.6,0.6,391.8
+operator_overloading_43,operator overloading,2,EpsilonGreedy,44,A,0.6,0.8666666666666666,140.6
+pathlib_module_10,pathlib_module,2,EpsilonGreedy,44,D,1.0,1.0,236.6
+pathlib_module_8,pathlib_module,2,EpsilonGreedy,44,D,0.4,0.4666666666666667,203.6
+primitive_data_types_20,primitive data types,1,EpsilonGreedy,44,B,1.0,1.0,176.6
+pythonic_classes_13,pythonic classes,2,EpsilonGreedy,44,B,1.0,1.0,208.4
+pythonic_classes_14,pythonic classes,3,EpsilonGreedy,44,B,0.8,0.9111111111111111,405.0
+pythonic_classes_16,pythonic classes,2,EpsilonGreedy,44,C,1.0,1.0,150.0
+pythonic_classes_2,pythonic classes,3,EpsilonGreedy,44,A,1.0,1.0,70.0
+pythonic_classes_20,pythonic classes,2,EpsilonGreedy,44,B,0.8,0.8,226.0
+pythonic_classes_21,pythonic classes,2,EpsilonGreedy,44,D,0.8,0.8,220.2
+pythonic_classes_22,pythonic classes,3,EpsilonGreedy,44,C,1.0,1.0,156.4
+pythonic_classes_28,pythonic classes,3,EpsilonGreedy,44,A,1.0,1.0,64.0
+pythonic_classes_4,pythonic classes,2,EpsilonGreedy,44,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,EpsilonGreedy,44,A,1.0,1.0,68.2
+pythonic_classes_7,pythonic classes,2,EpsilonGreedy,44,A,1.0,1.0,84.0
+composition_12,composition,2,EpsilonGreedy,55,C,1.0,1.0,221.8
+composition_15,composition,2,EpsilonGreedy,55,D,1.0,1.0,169.4
+composition_19,composition,3,EpsilonGreedy,55,A,1.0,1.0,57.0
+composition_2,composition,2,EpsilonGreedy,55,A,1.0,1.0,137.6
+composition_3,composition,2,EpsilonGreedy,55,D,1.0,1.0,274.8
+composition_5,composition,2,EpsilonGreedy,55,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,EpsilonGreedy,55,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,EpsilonGreedy,55,A,1.0,1.0,49.0
+dataclass_18,dataclass,3,EpsilonGreedy,55,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,EpsilonGreedy,55,A,1.0,1.0,55.0
+dataclass_2,dataclass,1,EpsilonGreedy,55,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,EpsilonGreedy,55,D,1.0,1.0,251.4
+datetime_module_20,datetime_module,3,EpsilonGreedy,55,A,0.4,0.86,472.2
+design_pattern_1,design_pattern,2,EpsilonGreedy,55,A,1.0,1.0,80.0
+design_pattern_17,design_pattern,3,EpsilonGreedy,55,D,1.0,1.0,211.0
+design_pattern_19,design_pattern,3,EpsilonGreedy,55,A,0.0,0.5,70.6
+design_pattern_27,design_pattern,3,EpsilonGreedy,55,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,EpsilonGreedy,55,B,0.4,0.4,182.0
+error_handling_15,error handling,2,EpsilonGreedy,55,B,1.0,1.0,267.8
+error_handling_18,error handling,2,EpsilonGreedy,55,C,1.0,1.0,243.2
+file_formats_16,file_formats,3,EpsilonGreedy,55,C,1.0,1.0,386.4
+generators_and_iterators_24,generators_and_iterators,3,EpsilonGreedy,55,C,1.0,1.0,215.8
+generators_and_iterators_32,generators_and_iterators,2,EpsilonGreedy,55,C,1.0,1.0,230.8
+http_web_26,http_web,3,EpsilonGreedy,55,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,EpsilonGreedy,55,C,1.0,1.0,122.0
+inheritance_3,inheritance,2,EpsilonGreedy,55,C,1.0,1.0,169.6
+inheritance_7,inheritance,2,EpsilonGreedy,55,C,1.0,1.0,154.8
+inheritance_8,inheritance,2,EpsilonGreedy,55,C,0.8,0.9,181.6
+logging_module_10,logging_module,3,EpsilonGreedy,55,A,0.0,0.6666666666666666,123.4
+logging_module_5,logging_module,2,EpsilonGreedy,55,A,1.0,1.0,63.0
+object_identity_13,object identity,3,EpsilonGreedy,55,D,1.0,1.0,278.4
+object_identity_28,object identity,1,EpsilonGreedy,55,A,1.0,1.0,38.0
+operator_overloading_11,operator overloading,2,EpsilonGreedy,55,B,1.0,1.0,187.4
+operator_overloading_25,operator overloading,2,EpsilonGreedy,55,B,0.6,0.7,201.8
+operator_overloading_30,operator overloading,3,EpsilonGreedy,55,B,0.8,0.8,328.0
+operator_overloading_31,operator overloading,3,EpsilonGreedy,55,C,1.0,1.0,140.8
+operator_overloading_32,operator overloading,2,EpsilonGreedy,55,B,0.6,0.6,142.6
+operator_overloading_39,operator overloading,2,EpsilonGreedy,55,B,1.0,1.0,389.4
+operator_overloading_43,operator overloading,2,EpsilonGreedy,55,D,0.0,0.6666666666666666,235.8
+pathlib_module_10,pathlib_module,2,EpsilonGreedy,55,D,1.0,1.0,236.6
+pathlib_module_8,pathlib_module,2,EpsilonGreedy,55,D,0.4,0.4666666666666667,203.6
+primitive_data_types_20,primitive data types,1,EpsilonGreedy,55,C,1.0,1.0,160.6
+pythonic_classes_13,pythonic classes,2,EpsilonGreedy,55,A,1.0,1.0,53.0
+pythonic_classes_14,pythonic classes,3,EpsilonGreedy,55,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,EpsilonGreedy,55,B,1.0,1.0,198.6
+pythonic_classes_2,pythonic classes,3,EpsilonGreedy,55,C,1.0,1.0,245.0
+pythonic_classes_20,pythonic classes,2,EpsilonGreedy,55,A,1.0,1.0,50.4
+pythonic_classes_21,pythonic classes,2,EpsilonGreedy,55,C,1.0,1.0,149.6
+pythonic_classes_22,pythonic classes,3,EpsilonGreedy,55,D,0.8,0.8,277.2
+pythonic_classes_28,pythonic classes,3,EpsilonGreedy,55,A,1.0,1.0,64.0
+pythonic_classes_4,pythonic classes,2,EpsilonGreedy,55,D,1.0,1.0,190.0
+pythonic_classes_5,pythonic classes,2,EpsilonGreedy,55,C,1.0,1.0,214.4
+pythonic_classes_7,pythonic classes,2,EpsilonGreedy,55,A,1.0,1.0,84.0
+composition_12,composition,2,LinUCB,11,A,1.0,1.0,100.0
+composition_15,composition,2,LinUCB,11,A,1.0,1.0,82.0
+composition_19,composition,3,LinUCB,11,A,1.0,1.0,57.0
+composition_2,composition,2,LinUCB,11,A,1.0,1.0,137.6
+composition_3,composition,2,LinUCB,11,A,1.0,1.0,156.0
+composition_5,composition,2,LinUCB,11,A,1.0,1.0,90.4
+dataclass_14,dataclass,2,LinUCB,11,C,0.0,0.0,138.2
+dataclass_17,dataclass,3,LinUCB,11,C,1.0,1.0,141.8
+dataclass_18,dataclass,3,LinUCB,11,C,1.0,1.0,173.6
+dataclass_19,dataclass,2,LinUCB,11,B,0.4,0.4,264.8
+dataclass_2,dataclass,1,LinUCB,11,C,1.0,1.0,166.4
+dataclass_20,dataclass,2,LinUCB,11,B,1.0,1.0,246.0
+datetime_module_20,datetime_module,3,LinUCB,11,D,0.0,0.24,634.2
+design_pattern_1,design_pattern,2,LinUCB,11,A,1.0,1.0,80.0
+design_pattern_17,design_pattern,3,LinUCB,11,A,0.8,0.8,137.6
+design_pattern_19,design_pattern,3,LinUCB,11,B,0.0,0.5,223.2
+design_pattern_27,design_pattern,3,LinUCB,11,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,LinUCB,11,D,1.0,1.0,187.8
+error_handling_15,error handling,2,LinUCB,11,B,1.0,1.0,267.8
+error_handling_18,error handling,2,LinUCB,11,D,1.0,1.0,232.6
+file_formats_16,file_formats,3,LinUCB,11,A,1.0,1.0,182.0
+generators_and_iterators_24,generators_and_iterators,3,LinUCB,11,C,1.0,1.0,215.8
+generators_and_iterators_32,generators_and_iterators,2,LinUCB,11,C,1.0,1.0,230.8
+http_web_26,http_web,3,LinUCB,11,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,LinUCB,11,C,1.0,1.0,122.0
+inheritance_3,inheritance,2,LinUCB,11,C,1.0,1.0,169.6
+inheritance_7,inheritance,2,LinUCB,11,A,1.0,1.0,37.0
+inheritance_8,inheritance,2,LinUCB,11,A,0.6,0.8,41.0
+logging_module_10,logging_module,3,LinUCB,11,B,0.0,0.6666666666666666,302.0
+logging_module_5,logging_module,2,LinUCB,11,A,1.0,1.0,63.0
+object_identity_13,object identity,3,LinUCB,11,B,1.0,1.0,252.4
+object_identity_28,object identity,1,LinUCB,11,A,1.0,1.0,38.0
+operator_overloading_11,operator overloading,2,LinUCB,11,A,1.0,1.0,85.8
+operator_overloading_25,operator overloading,2,LinUCB,11,A,1.0,1.0,41.0
+operator_overloading_30,operator overloading,3,LinUCB,11,C,0.6,0.6,213.8
+operator_overloading_31,operator overloading,3,LinUCB,11,A,1.0,1.0,40.6
+operator_overloading_32,operator overloading,2,LinUCB,11,C,0.4,0.4,143.4
+operator_overloading_39,operator overloading,2,LinUCB,11,A,1.0,1.0,272.4
+operator_overloading_43,operator overloading,2,LinUCB,11,A,0.6,0.8666666666666666,140.6
+pathlib_module_10,pathlib_module,2,LinUCB,11,B,0.2,0.2,342.2
+pathlib_module_8,pathlib_module,2,LinUCB,11,A,0.0,0.2,120.6
+primitive_data_types_20,primitive data types,1,LinUCB,11,A,1.0,1.0,50.0
+pythonic_classes_13,pythonic classes,2,LinUCB,11,C,1.0,1.0,156.4
+pythonic_classes_14,pythonic classes,3,LinUCB,11,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,LinUCB,11,C,1.0,1.0,150.0
+pythonic_classes_2,pythonic classes,3,LinUCB,11,C,1.0,1.0,245.0
+pythonic_classes_20,pythonic classes,2,LinUCB,11,A,1.0,1.0,50.4
+pythonic_classes_21,pythonic classes,2,LinUCB,11,A,1.0,1.0,40.2
+pythonic_classes_22,pythonic classes,3,LinUCB,11,A,0.6,0.6,59.2
+pythonic_classes_28,pythonic classes,3,LinUCB,11,A,1.0,1.0,64.0
+pythonic_classes_4,pythonic classes,2,LinUCB,11,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,LinUCB,11,C,1.0,1.0,214.4
+pythonic_classes_7,pythonic classes,2,LinUCB,11,C,0.8,0.8,244.8
+composition_12,composition,2,LinUCB,22,A,1.0,1.0,100.0
+composition_15,composition,2,LinUCB,22,A,1.0,1.0,82.0
+composition_19,composition,3,LinUCB,22,A,1.0,1.0,57.0
+composition_2,composition,2,LinUCB,22,A,1.0,1.0,137.6
+composition_3,composition,2,LinUCB,22,A,1.0,1.0,156.0
+composition_5,composition,2,LinUCB,22,A,1.0,1.0,90.4
+dataclass_14,dataclass,2,LinUCB,22,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,LinUCB,22,D,1.0,1.0,146.8
+dataclass_18,dataclass,3,LinUCB,22,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,LinUCB,22,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,LinUCB,22,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,LinUCB,22,D,1.0,1.0,251.4
+datetime_module_20,datetime_module,3,LinUCB,22,A,0.4,0.86,472.2
+design_pattern_1,design_pattern,2,LinUCB,22,A,1.0,1.0,80.0
+design_pattern_17,design_pattern,3,LinUCB,22,D,1.0,1.0,211.0
+design_pattern_19,design_pattern,3,LinUCB,22,D,0.0,0.5,178.0
+design_pattern_27,design_pattern,3,LinUCB,22,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,LinUCB,22,A,1.0,1.0,93.6
+error_handling_15,error handling,2,LinUCB,22,D,1.0,1.0,235.4
+error_handling_18,error handling,2,LinUCB,22,C,1.0,1.0,243.2
+file_formats_16,file_formats,3,LinUCB,22,A,1.0,1.0,182.0
+generators_and_iterators_24,generators_and_iterators,3,LinUCB,22,D,1.0,1.0,233.6
+generators_and_iterators_32,generators_and_iterators,2,LinUCB,22,D,1.0,1.0,205.6
+http_web_26,http_web,3,LinUCB,22,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,LinUCB,22,D,1.0,1.0,160.8
+inheritance_3,inheritance,2,LinUCB,22,D,1.0,1.0,206.2
+inheritance_7,inheritance,2,LinUCB,22,D,1.0,1.0,94.4
+inheritance_8,inheritance,2,LinUCB,22,D,1.0,1.0,88.4
+logging_module_10,logging_module,3,LinUCB,22,A,0.0,0.6666666666666666,123.4
+logging_module_5,logging_module,2,LinUCB,22,A,1.0,1.0,63.0
+object_identity_13,object identity,3,LinUCB,22,D,1.0,1.0,278.4
+object_identity_28,object identity,1,LinUCB,22,A,1.0,1.0,38.0
+operator_overloading_11,operator overloading,2,LinUCB,22,D,1.0,1.0,163.6
+operator_overloading_25,operator overloading,2,LinUCB,22,A,1.0,1.0,41.0
+operator_overloading_30,operator overloading,3,LinUCB,22,D,0.8,0.8,189.6
+operator_overloading_31,operator overloading,3,LinUCB,22,D,1.0,1.0,147.4
+operator_overloading_32,operator overloading,2,LinUCB,22,D,0.8,0.8,155.6
+operator_overloading_39,operator overloading,2,LinUCB,22,A,1.0,1.0,272.4
+operator_overloading_43,operator overloading,2,LinUCB,22,A,0.6,0.8666666666666666,140.6
+pathlib_module_10,pathlib_module,2,LinUCB,22,A,1.0,1.0,115.0
+pathlib_module_8,pathlib_module,2,LinUCB,22,A,0.0,0.2,120.6
+primitive_data_types_20,primitive data types,1,LinUCB,22,A,1.0,1.0,50.0
+pythonic_classes_13,pythonic classes,2,LinUCB,22,D,1.0,1.0,134.0
+pythonic_classes_14,pythonic classes,3,LinUCB,22,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,LinUCB,22,D,1.0,1.0,141.6
+pythonic_classes_2,pythonic classes,3,LinUCB,22,D,1.0,1.0,144.8
+pythonic_classes_20,pythonic classes,2,LinUCB,22,D,1.0,1.0,151.2
+pythonic_classes_21,pythonic classes,2,LinUCB,22,D,0.8,0.8,220.2
+pythonic_classes_22,pythonic classes,3,LinUCB,22,A,0.6,0.6,59.2
+pythonic_classes_28,pythonic classes,3,LinUCB,22,D,1.0,1.0,187.2
+pythonic_classes_4,pythonic classes,2,LinUCB,22,D,1.0,1.0,190.0
+pythonic_classes_5,pythonic classes,2,LinUCB,22,D,1.0,1.0,253.4
+pythonic_classes_7,pythonic classes,2,LinUCB,22,D,1.0,1.0,224.2
+composition_12,composition,2,LinUCB,33,C,1.0,1.0,221.8
+composition_15,composition,2,LinUCB,33,C,1.0,1.0,230.4
+composition_19,composition,3,LinUCB,33,C,0.6,0.6,166.0
+composition_2,composition,2,LinUCB,33,C,1.0,1.0,301.8
+composition_3,composition,2,LinUCB,33,C,1.0,1.0,282.6
+composition_5,composition,2,LinUCB,33,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,LinUCB,33,C,0.0,0.0,138.2
+dataclass_17,dataclass,3,LinUCB,33,C,1.0,1.0,141.8
+dataclass_18,dataclass,3,LinUCB,33,C,1.0,1.0,173.6
+dataclass_19,dataclass,2,LinUCB,33,B,0.4,0.4,264.8
+dataclass_2,dataclass,1,LinUCB,33,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,LinUCB,33,B,1.0,1.0,246.0
+datetime_module_20,datetime_module,3,LinUCB,33,C,0.2,0.7,629.4
+design_pattern_1,design_pattern,2,LinUCB,33,C,1.0,1.0,222.6
+design_pattern_17,design_pattern,3,LinUCB,33,C,1.0,1.0,203.8
+design_pattern_19,design_pattern,3,LinUCB,33,B,0.0,0.5,223.2
+design_pattern_27,design_pattern,3,LinUCB,33,C,1.0,1.0,186.2
+design_pattern_32,design_pattern,3,LinUCB,33,C,0.2,0.2,253.2
+error_handling_15,error handling,2,LinUCB,33,B,1.0,1.0,267.8
+error_handling_18,error handling,2,LinUCB,33,A,1.0,1.0,84.0
+file_formats_16,file_formats,3,LinUCB,33,C,1.0,1.0,386.4
+generators_and_iterators_24,generators_and_iterators,3,LinUCB,33,D,1.0,1.0,233.6
+generators_and_iterators_32,generators_and_iterators,2,LinUCB,33,C,1.0,1.0,230.8
+http_web_26,http_web,3,LinUCB,33,C,0.2,0.64,358.0
+inheritance_1,inheritance,2,LinUCB,33,D,1.0,1.0,160.8
+inheritance_3,inheritance,2,LinUCB,33,D,1.0,1.0,206.2
+inheritance_7,inheritance,2,LinUCB,33,C,1.0,1.0,154.8
+inheritance_8,inheritance,2,LinUCB,33,C,0.8,0.9,181.6
+logging_module_10,logging_module,3,LinUCB,33,C,0.0,0.6666666666666666,243.2
+logging_module_5,logging_module,2,LinUCB,33,C,1.0,1.0,188.8
+object_identity_13,object identity,3,LinUCB,33,D,1.0,1.0,278.4
+object_identity_28,object identity,1,LinUCB,33,C,1.0,1.0,153.8
+operator_overloading_11,operator overloading,2,LinUCB,33,C,1.0,1.0,209.2
+operator_overloading_25,operator overloading,2,LinUCB,33,C,1.0,1.0,179.8
+operator_overloading_30,operator overloading,3,LinUCB,33,C,0.6,0.6,213.8
+operator_overloading_31,operator overloading,3,LinUCB,33,C,1.0,1.0,140.8
+operator_overloading_32,operator overloading,2,LinUCB,33,C,0.4,0.4,143.4
+operator_overloading_39,operator overloading,2,LinUCB,33,C,0.6,0.6,391.8
+operator_overloading_43,operator overloading,2,LinUCB,33,C,0.0,0.6666666666666666,259.4
+pathlib_module_10,pathlib_module,2,LinUCB,33,C,1.0,1.0,291.0
+pathlib_module_8,pathlib_module,2,LinUCB,33,C,0.0,0.06666666666666667,240.2
+primitive_data_types_20,primitive data types,1,LinUCB,33,C,1.0,1.0,160.6
+pythonic_classes_13,pythonic classes,2,LinUCB,33,C,1.0,1.0,156.4
+pythonic_classes_14,pythonic classes,3,LinUCB,33,C,1.0,1.0,403.4
+pythonic_classes_16,pythonic classes,2,LinUCB,33,C,1.0,1.0,150.0
+pythonic_classes_2,pythonic classes,3,LinUCB,33,C,1.0,1.0,245.0
+pythonic_classes_20,pythonic classes,2,LinUCB,33,C,1.0,1.0,140.2
+pythonic_classes_21,pythonic classes,2,LinUCB,33,C,1.0,1.0,149.6
+pythonic_classes_22,pythonic classes,3,LinUCB,33,C,1.0,1.0,156.4
+pythonic_classes_28,pythonic classes,3,LinUCB,33,C,0.8,0.8,240.8
+pythonic_classes_4,pythonic classes,2,LinUCB,33,C,0.6,0.9199999999999999,205.0
+pythonic_classes_5,pythonic classes,2,LinUCB,33,C,1.0,1.0,214.4
+pythonic_classes_7,pythonic classes,2,LinUCB,33,C,0.8,0.8,244.8
+composition_12,composition,2,LinUCB,44,A,1.0,1.0,100.0
+composition_15,composition,2,LinUCB,44,A,1.0,1.0,82.0
+composition_19,composition,3,LinUCB,44,D,0.8,0.8,158.6
+composition_2,composition,2,LinUCB,44,A,1.0,1.0,137.6
+composition_3,composition,2,LinUCB,44,A,1.0,1.0,156.0
+composition_5,composition,2,LinUCB,44,A,1.0,1.0,90.4
+dataclass_14,dataclass,2,LinUCB,44,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,LinUCB,44,D,1.0,1.0,146.8
+dataclass_18,dataclass,3,LinUCB,44,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,LinUCB,44,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,LinUCB,44,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,LinUCB,44,D,1.0,1.0,251.4
+datetime_module_20,datetime_module,3,LinUCB,44,A,0.4,0.86,472.2
+design_pattern_1,design_pattern,2,LinUCB,44,A,1.0,1.0,80.0
+design_pattern_17,design_pattern,3,LinUCB,44,D,1.0,1.0,211.0
+design_pattern_19,design_pattern,3,LinUCB,44,D,0.0,0.5,178.0
+design_pattern_27,design_pattern,3,LinUCB,44,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,LinUCB,44,D,1.0,1.0,187.8
+error_handling_15,error handling,2,LinUCB,44,D,1.0,1.0,235.4
+error_handling_18,error handling,2,LinUCB,44,A,1.0,1.0,84.0
+file_formats_16,file_formats,3,LinUCB,44,A,1.0,1.0,182.0
+generators_and_iterators_24,generators_and_iterators,3,LinUCB,44,D,1.0,1.0,233.6
+generators_and_iterators_32,generators_and_iterators,2,LinUCB,44,D,1.0,1.0,205.6
+http_web_26,http_web,3,LinUCB,44,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,LinUCB,44,D,1.0,1.0,160.8
+inheritance_3,inheritance,2,LinUCB,44,D,1.0,1.0,206.2
+inheritance_7,inheritance,2,LinUCB,44,D,1.0,1.0,94.4
+inheritance_8,inheritance,2,LinUCB,44,D,1.0,1.0,88.4
+logging_module_10,logging_module,3,LinUCB,44,A,0.0,0.6666666666666666,123.4
+logging_module_5,logging_module,2,LinUCB,44,A,1.0,1.0,63.0
+object_identity_13,object identity,3,LinUCB,44,C,1.0,1.0,204.2
+object_identity_28,object identity,1,LinUCB,44,D,1.0,1.0,106.8
+operator_overloading_11,operator overloading,2,LinUCB,44,D,1.0,1.0,163.6
+operator_overloading_25,operator overloading,2,LinUCB,44,D,1.0,1.0,145.4
+operator_overloading_30,operator overloading,3,LinUCB,44,D,0.8,0.8,189.6
+operator_overloading_31,operator overloading,3,LinUCB,44,D,1.0,1.0,147.4
+operator_overloading_32,operator overloading,2,LinUCB,44,D,0.8,0.8,155.6
+operator_overloading_39,operator overloading,2,LinUCB,44,A,1.0,1.0,272.4
+operator_overloading_43,operator overloading,2,LinUCB,44,D,0.0,0.6666666666666666,235.8
+pathlib_module_10,pathlib_module,2,LinUCB,44,A,1.0,1.0,115.0
+pathlib_module_8,pathlib_module,2,LinUCB,44,A,0.0,0.2,120.6
+primitive_data_types_20,primitive data types,1,LinUCB,44,D,1.0,1.0,172.2
+pythonic_classes_13,pythonic classes,2,LinUCB,44,D,1.0,1.0,134.0
+pythonic_classes_14,pythonic classes,3,LinUCB,44,D,0.8,0.8,378.4
+pythonic_classes_16,pythonic classes,2,LinUCB,44,D,1.0,1.0,141.6
+pythonic_classes_2,pythonic classes,3,LinUCB,44,D,1.0,1.0,144.8
+pythonic_classes_20,pythonic classes,2,LinUCB,44,D,1.0,1.0,151.2
+pythonic_classes_21,pythonic classes,2,LinUCB,44,D,0.8,0.8,220.2
+pythonic_classes_22,pythonic classes,3,LinUCB,44,D,0.8,0.8,277.2
+pythonic_classes_28,pythonic classes,3,LinUCB,44,D,1.0,1.0,187.2
+pythonic_classes_4,pythonic classes,2,LinUCB,44,D,1.0,1.0,190.0
+pythonic_classes_5,pythonic classes,2,LinUCB,44,D,1.0,1.0,253.4
+pythonic_classes_7,pythonic classes,2,LinUCB,44,D,1.0,1.0,224.2
+composition_12,composition,2,LinUCB,55,D,1.0,1.0,177.6
+composition_15,composition,2,LinUCB,55,D,1.0,1.0,169.4
+composition_19,composition,3,LinUCB,55,D,0.8,0.8,158.6
+composition_2,composition,2,LinUCB,55,D,1.0,1.0,232.6
+composition_3,composition,2,LinUCB,55,D,1.0,1.0,274.8
+composition_5,composition,2,LinUCB,55,D,1.0,1.0,179.0
+dataclass_14,dataclass,2,LinUCB,55,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,LinUCB,55,D,1.0,1.0,146.8
+dataclass_18,dataclass,3,LinUCB,55,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,LinUCB,55,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,LinUCB,55,C,1.0,1.0,166.4
+dataclass_20,dataclass,2,LinUCB,55,D,1.0,1.0,251.4
+datetime_module_20,datetime_module,3,LinUCB,55,B,0.0,0.5800000000000001,646.4
+design_pattern_1,design_pattern,2,LinUCB,55,D,0.6,0.8,274.2
+design_pattern_17,design_pattern,3,LinUCB,55,D,1.0,1.0,211.0
+design_pattern_19,design_pattern,3,LinUCB,55,D,0.0,0.5,178.0
+design_pattern_27,design_pattern,3,LinUCB,55,D,0.8,0.8,233.4
+design_pattern_32,design_pattern,3,LinUCB,55,B,0.4,0.4,182.0
+error_handling_15,error handling,2,LinUCB,55,D,1.0,1.0,235.4
+error_handling_18,error handling,2,LinUCB,55,D,1.0,1.0,232.6
+file_formats_16,file_formats,3,LinUCB,55,D,1.0,1.0,320.6
+generators_and_iterators_24,generators_and_iterators,3,LinUCB,55,C,1.0,1.0,215.8
+generators_and_iterators_32,generators_and_iterators,2,LinUCB,55,D,1.0,1.0,205.6
+http_web_26,http_web,3,LinUCB,55,D,0.8,0.9199999999999999,241.6
+inheritance_1,inheritance,2,LinUCB,55,C,1.0,1.0,122.0
+inheritance_3,inheritance,2,LinUCB,55,C,1.0,1.0,169.6
+inheritance_7,inheritance,2,LinUCB,55,D,1.0,1.0,94.4
+inheritance_8,inheritance,2,LinUCB,55,D,1.0,1.0,88.4
+logging_module_10,logging_module,3,LinUCB,55,B,0.0,0.6666666666666666,302.0
+logging_module_5,logging_module,2,LinUCB,55,D,0.6,0.8666666666666666,177.2
+object_identity_13,object identity,3,LinUCB,55,B,1.0,1.0,252.4
+object_identity_28,object identity,1,LinUCB,55,D,1.0,1.0,106.8
+operator_overloading_11,operator overloading,2,LinUCB,55,D,1.0,1.0,163.6
+operator_overloading_25,operator overloading,2,LinUCB,55,D,1.0,1.0,145.4
+operator_overloading_30,operator overloading,3,LinUCB,55,D,0.8,0.8,189.6
+operator_overloading_31,operator overloading,3,LinUCB,55,D,1.0,1.0,147.4
+operator_overloading_32,operator overloading,2,LinUCB,55,D,0.8,0.8,155.6
+operator_overloading_39,operator overloading,2,LinUCB,55,D,1.0,1.0,400.4
+operator_overloading_43,operator overloading,2,LinUCB,55,D,0.0,0.6666666666666666,235.8
+pathlib_module_10,pathlib_module,2,LinUCB,55,B,0.2,0.2,342.2
+pathlib_module_8,pathlib_module,2,LinUCB,55,D,0.4,0.4666666666666667,203.6
+primitive_data_types_20,primitive data types,1,LinUCB,55,D,1.0,1.0,172.2
+pythonic_classes_13,pythonic classes,2,LinUCB,55,D,1.0,1.0,134.0
+pythonic_classes_14,pythonic classes,3,LinUCB,55,D,0.8,0.8,378.4
+pythonic_classes_16,pythonic classes,2,LinUCB,55,D,1.0,1.0,141.6
+pythonic_classes_2,pythonic classes,3,LinUCB,55,D,1.0,1.0,144.8
+pythonic_classes_20,pythonic classes,2,LinUCB,55,D,1.0,1.0,151.2
+pythonic_classes_21,pythonic classes,2,LinUCB,55,D,0.8,0.8,220.2
+pythonic_classes_22,pythonic classes,3,LinUCB,55,D,0.8,0.8,277.2
+pythonic_classes_28,pythonic classes,3,LinUCB,55,D,1.0,1.0,187.2
+pythonic_classes_4,pythonic classes,2,LinUCB,55,D,1.0,1.0,190.0
+pythonic_classes_5,pythonic classes,2,LinUCB,55,D,1.0,1.0,253.4
+pythonic_classes_7,pythonic classes,2,LinUCB,55,D,1.0,1.0,224.2
+composition_12,composition,2,REINFORCE,11,C,1.0,1.0,221.8
+composition_15,composition,2,REINFORCE,11,C,1.0,1.0,230.4
+composition_19,composition,3,REINFORCE,11,C,0.6,0.6,166.0
+composition_2,composition,2,REINFORCE,11,C,1.0,1.0,301.8
+composition_3,composition,2,REINFORCE,11,C,1.0,1.0,282.6
+composition_5,composition,2,REINFORCE,11,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,REINFORCE,11,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,REINFORCE,11,D,1.0,1.0,146.8
+dataclass_18,dataclass,3,REINFORCE,11,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,REINFORCE,11,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,REINFORCE,11,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,REINFORCE,11,D,1.0,1.0,251.4
+datetime_module_20,datetime_module,3,REINFORCE,11,C,0.2,0.7,629.4
+design_pattern_1,design_pattern,2,REINFORCE,11,C,1.0,1.0,222.6
+design_pattern_17,design_pattern,3,REINFORCE,11,D,1.0,1.0,211.0
+design_pattern_19,design_pattern,3,REINFORCE,11,C,0.0,0.4,183.4
+design_pattern_27,design_pattern,3,REINFORCE,11,C,1.0,1.0,186.2
+design_pattern_32,design_pattern,3,REINFORCE,11,D,1.0,1.0,187.8
+error_handling_15,error handling,2,REINFORCE,11,C,1.0,1.0,224.6
+error_handling_18,error handling,2,REINFORCE,11,C,1.0,1.0,243.2
+file_formats_16,file_formats,3,REINFORCE,11,C,1.0,1.0,386.4
+generators_and_iterators_24,generators_and_iterators,3,REINFORCE,11,A,1.0,1.0,83.2
+generators_and_iterators_32,generators_and_iterators,2,REINFORCE,11,A,1.0,1.0,91.6
+http_web_26,http_web,3,REINFORCE,11,D,0.8,0.9199999999999999,241.6
+inheritance_1,inheritance,2,REINFORCE,11,B,1.0,1.0,310.8
+inheritance_3,inheritance,2,REINFORCE,11,B,1.0,1.0,233.6
+inheritance_7,inheritance,2,REINFORCE,11,B,1.0,1.0,143.6
+inheritance_8,inheritance,2,REINFORCE,11,B,1.0,1.0,202.2
+logging_module_10,logging_module,3,REINFORCE,11,C,0.0,0.6666666666666666,243.2
+logging_module_5,logging_module,2,REINFORCE,11,C,1.0,1.0,188.8
+object_identity_13,object identity,3,REINFORCE,11,D,1.0,1.0,278.4
+object_identity_28,object identity,1,REINFORCE,11,D,1.0,1.0,106.8
+operator_overloading_11,operator overloading,2,REINFORCE,11,B,1.0,1.0,187.4
+operator_overloading_25,operator overloading,2,REINFORCE,11,B,0.6,0.7,201.8
+operator_overloading_30,operator overloading,3,REINFORCE,11,B,0.8,0.8,328.0
+operator_overloading_31,operator overloading,3,REINFORCE,11,B,1.0,1.0,200.4
+operator_overloading_32,operator overloading,2,REINFORCE,11,B,0.6,0.6,142.6
+operator_overloading_39,operator overloading,2,REINFORCE,11,B,1.0,1.0,389.4
+operator_overloading_43,operator overloading,2,REINFORCE,11,B,0.6,0.8666666666666666,329.2
+pathlib_module_10,pathlib_module,2,REINFORCE,11,C,1.0,1.0,291.0
+pathlib_module_8,pathlib_module,2,REINFORCE,11,C,0.0,0.06666666666666667,240.2
+primitive_data_types_20,primitive data types,1,REINFORCE,11,C,1.0,1.0,160.6
+pythonic_classes_13,pythonic classes,2,REINFORCE,11,A,1.0,1.0,53.0
+pythonic_classes_14,pythonic classes,3,REINFORCE,11,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,REINFORCE,11,B,1.0,1.0,198.6
+pythonic_classes_2,pythonic classes,3,REINFORCE,11,B,0.2,0.2,287.2
+pythonic_classes_20,pythonic classes,2,REINFORCE,11,A,1.0,1.0,50.4
+pythonic_classes_21,pythonic classes,2,REINFORCE,11,A,1.0,1.0,40.2
+pythonic_classes_22,pythonic classes,3,REINFORCE,11,B,0.8,0.8,224.4
+pythonic_classes_28,pythonic classes,3,REINFORCE,11,B,1.0,1.0,178.0
+pythonic_classes_4,pythonic classes,2,REINFORCE,11,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,REINFORCE,11,B,1.0,1.0,289.0
+pythonic_classes_7,pythonic classes,2,REINFORCE,11,B,0.8,0.8,248.4
+composition_12,composition,2,REINFORCE,22,C,1.0,1.0,221.8
+composition_15,composition,2,REINFORCE,22,C,1.0,1.0,230.4
+composition_19,composition,3,REINFORCE,22,C,0.6,0.6,166.0
+composition_2,composition,2,REINFORCE,22,C,1.0,1.0,301.8
+composition_3,composition,2,REINFORCE,22,C,1.0,1.0,282.6
+composition_5,composition,2,REINFORCE,22,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,REINFORCE,22,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,REINFORCE,22,A,1.0,1.0,49.0
+dataclass_18,dataclass,3,REINFORCE,22,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,REINFORCE,22,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,REINFORCE,22,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,REINFORCE,22,D,1.0,1.0,251.4
+datetime_module_20,datetime_module,3,REINFORCE,22,B,0.0,0.5800000000000001,646.4
+design_pattern_1,design_pattern,2,REINFORCE,22,B,1.0,1.0,349.6
+design_pattern_17,design_pattern,3,REINFORCE,22,C,1.0,1.0,203.8
+design_pattern_19,design_pattern,3,REINFORCE,22,C,0.0,0.4,183.4
+design_pattern_27,design_pattern,3,REINFORCE,22,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,REINFORCE,22,A,1.0,1.0,93.6
+error_handling_15,error handling,2,REINFORCE,22,C,1.0,1.0,224.6
+error_handling_18,error handling,2,REINFORCE,22,C,1.0,1.0,243.2
+file_formats_16,file_formats,3,REINFORCE,22,B,1.0,1.0,433.2
+generators_and_iterators_24,generators_and_iterators,3,REINFORCE,22,A,1.0,1.0,83.2
+generators_and_iterators_32,generators_and_iterators,2,REINFORCE,22,A,1.0,1.0,91.6
+http_web_26,http_web,3,REINFORCE,22,C,0.2,0.64,358.0
+inheritance_1,inheritance,2,REINFORCE,22,D,1.0,1.0,160.8
+inheritance_3,inheritance,2,REINFORCE,22,D,1.0,1.0,206.2
+inheritance_7,inheritance,2,REINFORCE,22,D,1.0,1.0,94.4
+inheritance_8,inheritance,2,REINFORCE,22,D,1.0,1.0,88.4
+logging_module_10,logging_module,3,REINFORCE,22,A,0.0,0.6666666666666666,123.4
+logging_module_5,logging_module,2,REINFORCE,22,A,1.0,1.0,63.0
+object_identity_13,object identity,3,REINFORCE,22,C,1.0,1.0,204.2
+object_identity_28,object identity,1,REINFORCE,22,C,1.0,1.0,153.8
+operator_overloading_11,operator overloading,2,REINFORCE,22,C,1.0,1.0,209.2
+operator_overloading_25,operator overloading,2,REINFORCE,22,C,1.0,1.0,179.8
+operator_overloading_30,operator overloading,3,REINFORCE,22,C,0.6,0.6,213.8
+operator_overloading_31,operator overloading,3,REINFORCE,22,C,1.0,1.0,140.8
+operator_overloading_32,operator overloading,2,REINFORCE,22,C,0.4,0.4,143.4
+operator_overloading_39,operator overloading,2,REINFORCE,22,C,0.6,0.6,391.8
+operator_overloading_43,operator overloading,2,REINFORCE,22,C,0.0,0.6666666666666666,259.4
+pathlib_module_10,pathlib_module,2,REINFORCE,22,B,0.2,0.2,342.2
+pathlib_module_8,pathlib_module,2,REINFORCE,22,A,0.0,0.2,120.6
+primitive_data_types_20,primitive data types,1,REINFORCE,22,A,1.0,1.0,50.0
+pythonic_classes_13,pythonic classes,2,REINFORCE,22,D,1.0,1.0,134.0
+pythonic_classes_14,pythonic classes,3,REINFORCE,22,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,REINFORCE,22,D,1.0,1.0,141.6
+pythonic_classes_2,pythonic classes,3,REINFORCE,22,D,1.0,1.0,144.8
+pythonic_classes_20,pythonic classes,2,REINFORCE,22,D,1.0,1.0,151.2
+pythonic_classes_21,pythonic classes,2,REINFORCE,22,A,1.0,1.0,40.2
+pythonic_classes_22,pythonic classes,3,REINFORCE,22,D,0.8,0.8,277.2
+pythonic_classes_28,pythonic classes,3,REINFORCE,22,D,1.0,1.0,187.2
+pythonic_classes_4,pythonic classes,2,REINFORCE,22,D,1.0,1.0,190.0
+pythonic_classes_5,pythonic classes,2,REINFORCE,22,D,1.0,1.0,253.4
+pythonic_classes_7,pythonic classes,2,REINFORCE,22,D,1.0,1.0,224.2
+composition_12,composition,2,REINFORCE,33,B,1.0,1.0,264.0
+composition_15,composition,2,REINFORCE,33,B,1.0,1.0,230.2
+composition_19,composition,3,REINFORCE,33,B,1.0,1.0,198.8
+composition_2,composition,2,REINFORCE,33,B,0.6,0.6,302.8
+composition_3,composition,2,REINFORCE,33,B,0.6,0.7,354.2
+composition_5,composition,2,REINFORCE,33,B,0.8,0.8,246.6
+dataclass_14,dataclass,2,REINFORCE,33,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,REINFORCE,33,D,1.0,1.0,146.8
+dataclass_18,dataclass,3,REINFORCE,33,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,REINFORCE,33,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,REINFORCE,33,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,REINFORCE,33,B,1.0,1.0,246.0
+datetime_module_20,datetime_module,3,REINFORCE,33,B,0.0,0.5800000000000001,646.4
+design_pattern_1,design_pattern,2,REINFORCE,33,B,1.0,1.0,349.6
+design_pattern_17,design_pattern,3,REINFORCE,33,A,0.8,0.8,137.6
+design_pattern_19,design_pattern,3,REINFORCE,33,A,0.0,0.5,70.6
+design_pattern_27,design_pattern,3,REINFORCE,33,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,REINFORCE,33,A,1.0,1.0,93.6
+error_handling_15,error handling,2,REINFORCE,33,B,1.0,1.0,267.8
+error_handling_18,error handling,2,REINFORCE,33,B,1.0,1.0,294.6
+file_formats_16,file_formats,3,REINFORCE,33,B,1.0,1.0,433.2
+generators_and_iterators_24,generators_and_iterators,3,REINFORCE,33,B,1.0,1.0,250.6
+generators_and_iterators_32,generators_and_iterators,2,REINFORCE,33,B,1.0,1.0,245.4
+http_web_26,http_web,3,REINFORCE,33,D,0.8,0.9199999999999999,241.6
+inheritance_1,inheritance,2,REINFORCE,33,C,1.0,1.0,122.0
+inheritance_3,inheritance,2,REINFORCE,33,C,1.0,1.0,169.6
+inheritance_7,inheritance,2,REINFORCE,33,C,1.0,1.0,154.8
+inheritance_8,inheritance,2,REINFORCE,33,C,0.8,0.9,181.6
+logging_module_10,logging_module,3,REINFORCE,33,C,0.0,0.6666666666666666,243.2
+logging_module_5,logging_module,2,REINFORCE,33,C,1.0,1.0,188.8
+object_identity_13,object identity,3,REINFORCE,33,A,1.0,1.0,79.6
+object_identity_28,object identity,1,REINFORCE,33,A,1.0,1.0,38.0
+operator_overloading_11,operator overloading,2,REINFORCE,33,D,1.0,1.0,163.6
+operator_overloading_25,operator overloading,2,REINFORCE,33,A,1.0,1.0,41.0
+operator_overloading_30,operator overloading,3,REINFORCE,33,A,1.0,1.0,50.4
+operator_overloading_31,operator overloading,3,REINFORCE,33,D,1.0,1.0,147.4
+operator_overloading_32,operator overloading,2,REINFORCE,33,D,0.8,0.8,155.6
+operator_overloading_39,operator overloading,2,REINFORCE,33,D,1.0,1.0,400.4
+operator_overloading_43,operator overloading,2,REINFORCE,33,D,0.0,0.6666666666666666,235.8
+pathlib_module_10,pathlib_module,2,REINFORCE,33,A,1.0,1.0,115.0
+pathlib_module_8,pathlib_module,2,REINFORCE,33,A,0.0,0.2,120.6
+primitive_data_types_20,primitive data types,1,REINFORCE,33,D,1.0,1.0,172.2
+pythonic_classes_13,pythonic classes,2,REINFORCE,33,D,1.0,1.0,134.0
+pythonic_classes_14,pythonic classes,3,REINFORCE,33,B,0.8,0.9111111111111111,405.0
+pythonic_classes_16,pythonic classes,2,REINFORCE,33,D,1.0,1.0,141.6
+pythonic_classes_2,pythonic classes,3,REINFORCE,33,D,1.0,1.0,144.8
+pythonic_classes_20,pythonic classes,2,REINFORCE,33,D,1.0,1.0,151.2
+pythonic_classes_21,pythonic classes,2,REINFORCE,33,B,1.0,1.0,220.2
+pythonic_classes_22,pythonic classes,3,REINFORCE,33,D,0.8,0.8,277.2
+pythonic_classes_28,pythonic classes,3,REINFORCE,33,D,1.0,1.0,187.2
+pythonic_classes_4,pythonic classes,2,REINFORCE,33,B,1.0,1.0,283.8
+pythonic_classes_5,pythonic classes,2,REINFORCE,33,D,1.0,1.0,253.4
+pythonic_classes_7,pythonic classes,2,REINFORCE,33,B,0.8,0.8,248.4
+composition_12,composition,2,REINFORCE,44,D,1.0,1.0,177.6
+composition_15,composition,2,REINFORCE,44,D,1.0,1.0,169.4
+composition_19,composition,3,REINFORCE,44,D,0.8,0.8,158.6
+composition_2,composition,2,REINFORCE,44,D,1.0,1.0,232.6
+composition_3,composition,2,REINFORCE,44,D,1.0,1.0,274.8
+composition_5,composition,2,REINFORCE,44,D,1.0,1.0,179.0
+dataclass_14,dataclass,2,REINFORCE,44,C,0.0,0.0,138.2
+dataclass_17,dataclass,3,REINFORCE,44,A,1.0,1.0,49.0
+dataclass_18,dataclass,3,REINFORCE,44,A,1.0,1.0,49.6
+dataclass_19,dataclass,2,REINFORCE,44,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,REINFORCE,44,C,1.0,1.0,166.4
+dataclass_20,dataclass,2,REINFORCE,44,D,1.0,1.0,251.4
+datetime_module_20,datetime_module,3,REINFORCE,44,A,0.4,0.86,472.2
+design_pattern_1,design_pattern,2,REINFORCE,44,B,1.0,1.0,349.6
+design_pattern_17,design_pattern,3,REINFORCE,44,A,0.8,0.8,137.6
+design_pattern_19,design_pattern,3,REINFORCE,44,D,0.0,0.5,178.0
+design_pattern_27,design_pattern,3,REINFORCE,44,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,REINFORCE,44,D,1.0,1.0,187.8
+error_handling_15,error handling,2,REINFORCE,44,D,1.0,1.0,235.4
+error_handling_18,error handling,2,REINFORCE,44,D,1.0,1.0,232.6
+file_formats_16,file_formats,3,REINFORCE,44,A,1.0,1.0,182.0
+generators_and_iterators_24,generators_and_iterators,3,REINFORCE,44,D,1.0,1.0,233.6
+generators_and_iterators_32,generators_and_iterators,2,REINFORCE,44,D,1.0,1.0,205.6
+http_web_26,http_web,3,REINFORCE,44,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,REINFORCE,44,C,1.0,1.0,122.0
+inheritance_3,inheritance,2,REINFORCE,44,C,1.0,1.0,169.6
+inheritance_7,inheritance,2,REINFORCE,44,C,1.0,1.0,154.8
+inheritance_8,inheritance,2,REINFORCE,44,C,0.8,0.9,181.6
+logging_module_10,logging_module,3,REINFORCE,44,A,0.0,0.6666666666666666,123.4
+logging_module_5,logging_module,2,REINFORCE,44,A,1.0,1.0,63.0
+object_identity_13,object identity,3,REINFORCE,44,C,1.0,1.0,204.2
+object_identity_28,object identity,1,REINFORCE,44,C,1.0,1.0,153.8
+operator_overloading_11,operator overloading,2,REINFORCE,44,C,1.0,1.0,209.2
+operator_overloading_25,operator overloading,2,REINFORCE,44,C,1.0,1.0,179.8
+operator_overloading_30,operator overloading,3,REINFORCE,44,D,0.8,0.8,189.6
+operator_overloading_31,operator overloading,3,REINFORCE,44,A,1.0,1.0,40.6
+operator_overloading_32,operator overloading,2,REINFORCE,44,C,0.4,0.4,143.4
+operator_overloading_39,operator overloading,2,REINFORCE,44,D,1.0,1.0,400.4
+operator_overloading_43,operator overloading,2,REINFORCE,44,C,0.0,0.6666666666666666,259.4
+pathlib_module_10,pathlib_module,2,REINFORCE,44,A,1.0,1.0,115.0
+pathlib_module_8,pathlib_module,2,REINFORCE,44,A,0.0,0.2,120.6
+primitive_data_types_20,primitive data types,1,REINFORCE,44,A,1.0,1.0,50.0
+pythonic_classes_13,pythonic classes,2,REINFORCE,44,C,1.0,1.0,156.4
+pythonic_classes_14,pythonic classes,3,REINFORCE,44,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,REINFORCE,44,C,1.0,1.0,150.0
+pythonic_classes_2,pythonic classes,3,REINFORCE,44,A,1.0,1.0,70.0
+pythonic_classes_20,pythonic classes,2,REINFORCE,44,C,1.0,1.0,140.2
+pythonic_classes_21,pythonic classes,2,REINFORCE,44,C,1.0,1.0,149.6
+pythonic_classes_22,pythonic classes,3,REINFORCE,44,A,0.6,0.6,59.2
+pythonic_classes_28,pythonic classes,3,REINFORCE,44,A,1.0,1.0,64.0
+pythonic_classes_4,pythonic classes,2,REINFORCE,44,B,1.0,1.0,283.8
+pythonic_classes_5,pythonic classes,2,REINFORCE,44,C,1.0,1.0,214.4
+pythonic_classes_7,pythonic classes,2,REINFORCE,44,C,0.8,0.8,244.8
+composition_12,composition,2,REINFORCE,55,C,1.0,1.0,221.8
+composition_15,composition,2,REINFORCE,55,C,1.0,1.0,230.4
+composition_19,composition,3,REINFORCE,55,C,0.6,0.6,166.0
+composition_2,composition,2,REINFORCE,55,C,1.0,1.0,301.8
+composition_3,composition,2,REINFORCE,55,C,1.0,1.0,282.6
+composition_5,composition,2,REINFORCE,55,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,REINFORCE,55,C,0.0,0.0,138.2
+dataclass_17,dataclass,3,REINFORCE,55,C,1.0,1.0,141.8
+dataclass_18,dataclass,3,REINFORCE,55,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,REINFORCE,55,C,0.6,0.6,251.6
+dataclass_2,dataclass,1,REINFORCE,55,C,1.0,1.0,166.4
+dataclass_20,dataclass,2,REINFORCE,55,C,0.2,0.4,244.6
+datetime_module_20,datetime_module,3,REINFORCE,55,C,0.2,0.7,629.4
+design_pattern_1,design_pattern,2,REINFORCE,55,C,1.0,1.0,222.6
+design_pattern_17,design_pattern,3,REINFORCE,55,B,0.8,0.8,369.0
+design_pattern_19,design_pattern,3,REINFORCE,55,A,0.0,0.5,70.6
+design_pattern_27,design_pattern,3,REINFORCE,55,D,0.8,0.8,233.4
+design_pattern_32,design_pattern,3,REINFORCE,55,A,1.0,1.0,93.6
+error_handling_15,error handling,2,REINFORCE,55,B,1.0,1.0,267.8
+error_handling_18,error handling,2,REINFORCE,55,B,1.0,1.0,294.6
+file_formats_16,file_formats,3,REINFORCE,55,D,1.0,1.0,320.6
+generators_and_iterators_24,generators_and_iterators,3,REINFORCE,55,D,1.0,1.0,233.6
+generators_and_iterators_32,generators_and_iterators,2,REINFORCE,55,D,1.0,1.0,205.6
+http_web_26,http_web,3,REINFORCE,55,D,0.8,0.9199999999999999,241.6
+inheritance_1,inheritance,2,REINFORCE,55,B,1.0,1.0,310.8
+inheritance_3,inheritance,2,REINFORCE,55,B,1.0,1.0,233.6
+inheritance_7,inheritance,2,REINFORCE,55,C,1.0,1.0,154.8
+inheritance_8,inheritance,2,REINFORCE,55,C,0.8,0.9,181.6
+logging_module_10,logging_module,3,REINFORCE,55,D,0.2,0.7333333333333333,254.8
+logging_module_5,logging_module,2,REINFORCE,55,B,1.0,1.0,225.4
+object_identity_13,object identity,3,REINFORCE,55,D,1.0,1.0,278.4
+object_identity_28,object identity,1,REINFORCE,55,A,1.0,1.0,38.0
+operator_overloading_11,operator overloading,2,REINFORCE,55,B,1.0,1.0,187.4
+operator_overloading_25,operator overloading,2,REINFORCE,55,A,1.0,1.0,41.0
+operator_overloading_30,operator overloading,3,REINFORCE,55,A,1.0,1.0,50.4
+operator_overloading_31,operator overloading,3,REINFORCE,55,D,1.0,1.0,147.4
+operator_overloading_32,operator overloading,2,REINFORCE,55,B,0.6,0.6,142.6
+operator_overloading_39,operator overloading,2,REINFORCE,55,D,1.0,1.0,400.4
+operator_overloading_43,operator overloading,2,REINFORCE,55,D,0.0,0.6666666666666666,235.8
+pathlib_module_10,pathlib_module,2,REINFORCE,55,D,1.0,1.0,236.6
+pathlib_module_8,pathlib_module,2,REINFORCE,55,D,0.4,0.4666666666666667,203.6
+primitive_data_types_20,primitive data types,1,REINFORCE,55,C,1.0,1.0,160.6
+pythonic_classes_13,pythonic classes,2,REINFORCE,55,B,1.0,1.0,208.4
+pythonic_classes_14,pythonic classes,3,REINFORCE,55,B,0.8,0.9111111111111111,405.0
+pythonic_classes_16,pythonic classes,2,REINFORCE,55,B,1.0,1.0,198.6
+pythonic_classes_2,pythonic classes,3,REINFORCE,55,B,0.2,0.2,287.2
+pythonic_classes_20,pythonic classes,2,REINFORCE,55,B,0.8,0.8,226.0
+pythonic_classes_21,pythonic classes,2,REINFORCE,55,B,1.0,1.0,220.2
+pythonic_classes_22,pythonic classes,3,REINFORCE,55,D,0.8,0.8,277.2
+pythonic_classes_28,pythonic classes,3,REINFORCE,55,D,1.0,1.0,187.2
+pythonic_classes_4,pythonic classes,2,REINFORCE,55,B,1.0,1.0,283.8
+pythonic_classes_5,pythonic classes,2,REINFORCE,55,B,1.0,1.0,289.0
+pythonic_classes_7,pythonic classes,2,REINFORCE,55,B,0.8,0.8,248.4
+composition_12,composition,2,ActorCritic,11,B,1.0,1.0,264.0
+composition_15,composition,2,ActorCritic,11,B,1.0,1.0,230.2
+composition_19,composition,3,ActorCritic,11,B,1.0,1.0,198.8
+composition_2,composition,2,ActorCritic,11,B,0.6,0.6,302.8
+composition_3,composition,2,ActorCritic,11,B,0.6,0.7,354.2
+composition_5,composition,2,ActorCritic,11,B,0.8,0.8,246.6
+dataclass_14,dataclass,2,ActorCritic,11,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,ActorCritic,11,D,1.0,1.0,146.8
+dataclass_18,dataclass,3,ActorCritic,11,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,ActorCritic,11,B,0.4,0.4,264.8
+dataclass_2,dataclass,1,ActorCritic,11,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,ActorCritic,11,B,1.0,1.0,246.0
+datetime_module_20,datetime_module,3,ActorCritic,11,B,0.0,0.5800000000000001,646.4
+design_pattern_1,design_pattern,2,ActorCritic,11,B,1.0,1.0,349.6
+design_pattern_17,design_pattern,3,ActorCritic,11,D,1.0,1.0,211.0
+design_pattern_19,design_pattern,3,ActorCritic,11,D,0.0,0.5,178.0
+design_pattern_27,design_pattern,3,ActorCritic,11,B,1.0,1.0,232.2
+design_pattern_32,design_pattern,3,ActorCritic,11,C,0.2,0.2,253.2
+error_handling_15,error handling,2,ActorCritic,11,B,1.0,1.0,267.8
+error_handling_18,error handling,2,ActorCritic,11,B,1.0,1.0,294.6
+file_formats_16,file_formats,3,ActorCritic,11,D,1.0,1.0,320.6
+generators_and_iterators_24,generators_and_iterators,3,ActorCritic,11,D,1.0,1.0,233.6
+generators_and_iterators_32,generators_and_iterators,2,ActorCritic,11,D,1.0,1.0,205.6
+http_web_26,http_web,3,ActorCritic,11,C,0.2,0.64,358.0
+inheritance_1,inheritance,2,ActorCritic,11,D,1.0,1.0,160.8
+inheritance_3,inheritance,2,ActorCritic,11,D,1.0,1.0,206.2
+inheritance_7,inheritance,2,ActorCritic,11,B,1.0,1.0,143.6
+inheritance_8,inheritance,2,ActorCritic,11,B,1.0,1.0,202.2
+logging_module_10,logging_module,3,ActorCritic,11,B,0.0,0.6666666666666666,302.0
+logging_module_5,logging_module,2,ActorCritic,11,B,1.0,1.0,225.4
+object_identity_13,object identity,3,ActorCritic,11,C,1.0,1.0,204.2
+object_identity_28,object identity,1,ActorCritic,11,C,1.0,1.0,153.8
+operator_overloading_11,operator overloading,2,ActorCritic,11,D,1.0,1.0,163.6
+operator_overloading_25,operator overloading,2,ActorCritic,11,C,1.0,1.0,179.8
+operator_overloading_30,operator overloading,3,ActorCritic,11,C,0.6,0.6,213.8
+operator_overloading_31,operator overloading,3,ActorCritic,11,D,1.0,1.0,147.4
+operator_overloading_32,operator overloading,2,ActorCritic,11,D,0.8,0.8,155.6
+operator_overloading_39,operator overloading,2,ActorCritic,11,B,1.0,1.0,389.4
+operator_overloading_43,operator overloading,2,ActorCritic,11,B,0.6,0.8666666666666666,329.2
+pathlib_module_10,pathlib_module,2,ActorCritic,11,B,0.2,0.2,342.2
+pathlib_module_8,pathlib_module,2,ActorCritic,11,B,0.4,0.6,292.6
+primitive_data_types_20,primitive data types,1,ActorCritic,11,B,1.0,1.0,176.6
+pythonic_classes_13,pythonic classes,2,ActorCritic,11,D,1.0,1.0,134.0
+pythonic_classes_14,pythonic classes,3,ActorCritic,11,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,ActorCritic,11,D,1.0,1.0,141.6
+pythonic_classes_2,pythonic classes,3,ActorCritic,11,D,1.0,1.0,144.8
+pythonic_classes_20,pythonic classes,2,ActorCritic,11,D,1.0,1.0,151.2
+pythonic_classes_21,pythonic classes,2,ActorCritic,11,D,0.8,0.8,220.2
+pythonic_classes_22,pythonic classes,3,ActorCritic,11,A,0.6,0.6,59.2
+pythonic_classes_28,pythonic classes,3,ActorCritic,11,D,1.0,1.0,187.2
+pythonic_classes_4,pythonic classes,2,ActorCritic,11,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,ActorCritic,11,D,1.0,1.0,253.4
+pythonic_classes_7,pythonic classes,2,ActorCritic,11,D,1.0,1.0,224.2
+composition_12,composition,2,ActorCritic,22,B,1.0,1.0,264.0
+composition_15,composition,2,ActorCritic,22,B,1.0,1.0,230.2
+composition_19,composition,3,ActorCritic,22,B,1.0,1.0,198.8
+composition_2,composition,2,ActorCritic,22,B,0.6,0.6,302.8
+composition_3,composition,2,ActorCritic,22,B,0.6,0.7,354.2
+composition_5,composition,2,ActorCritic,22,B,0.8,0.8,246.6
+dataclass_14,dataclass,2,ActorCritic,22,A,0.0,0.0,31.0
+dataclass_17,dataclass,3,ActorCritic,22,A,1.0,1.0,49.0
+dataclass_18,dataclass,3,ActorCritic,22,A,1.0,1.0,49.6
+dataclass_19,dataclass,2,ActorCritic,22,A,1.0,1.0,55.0
+dataclass_2,dataclass,1,ActorCritic,22,A,1.0,1.0,30.0
+dataclass_20,dataclass,2,ActorCritic,22,A,1.0,1.0,60.0
+datetime_module_20,datetime_module,3,ActorCritic,22,B,0.0,0.5800000000000001,646.4
+design_pattern_1,design_pattern,2,ActorCritic,22,B,1.0,1.0,349.6
+design_pattern_17,design_pattern,3,ActorCritic,22,C,1.0,1.0,203.8
+design_pattern_19,design_pattern,3,ActorCritic,22,C,0.0,0.4,183.4
+design_pattern_27,design_pattern,3,ActorCritic,22,C,1.0,1.0,186.2
+design_pattern_32,design_pattern,3,ActorCritic,22,C,0.2,0.2,253.2
+error_handling_15,error handling,2,ActorCritic,22,C,1.0,1.0,224.6
+error_handling_18,error handling,2,ActorCritic,22,D,1.0,1.0,232.6
+file_formats_16,file_formats,3,ActorCritic,22,B,1.0,1.0,433.2
+generators_and_iterators_24,generators_and_iterators,3,ActorCritic,22,A,1.0,1.0,83.2
+generators_and_iterators_32,generators_and_iterators,2,ActorCritic,22,A,1.0,1.0,91.6
+http_web_26,http_web,3,ActorCritic,22,B,0.4,0.76,338.6
+inheritance_1,inheritance,2,ActorCritic,22,D,1.0,1.0,160.8
+inheritance_3,inheritance,2,ActorCritic,22,D,1.0,1.0,206.2
+inheritance_7,inheritance,2,ActorCritic,22,D,1.0,1.0,94.4
+inheritance_8,inheritance,2,ActorCritic,22,D,1.0,1.0,88.4
+logging_module_10,logging_module,3,ActorCritic,22,D,0.2,0.7333333333333333,254.8
+logging_module_5,logging_module,2,ActorCritic,22,D,0.6,0.8666666666666666,177.2
+object_identity_13,object identity,3,ActorCritic,22,B,1.0,1.0,252.4
+object_identity_28,object identity,1,ActorCritic,22,A,1.0,1.0,38.0
+operator_overloading_11,operator overloading,2,ActorCritic,22,A,1.0,1.0,85.8
+operator_overloading_25,operator overloading,2,ActorCritic,22,D,1.0,1.0,145.4
+operator_overloading_30,operator overloading,3,ActorCritic,22,D,0.8,0.8,189.6
+operator_overloading_31,operator overloading,3,ActorCritic,22,D,1.0,1.0,147.4
+operator_overloading_32,operator overloading,2,ActorCritic,22,A,1.0,1.0,37.0
+operator_overloading_39,operator overloading,2,ActorCritic,22,A,1.0,1.0,272.4
+operator_overloading_43,operator overloading,2,ActorCritic,22,A,0.6,0.8666666666666666,140.6
+pathlib_module_10,pathlib_module,2,ActorCritic,22,C,1.0,1.0,291.0
+pathlib_module_8,pathlib_module,2,ActorCritic,22,C,0.0,0.06666666666666667,240.2
+primitive_data_types_20,primitive data types,1,ActorCritic,22,B,1.0,1.0,176.6
+pythonic_classes_13,pythonic classes,2,ActorCritic,22,D,1.0,1.0,134.0
+pythonic_classes_14,pythonic classes,3,ActorCritic,22,C,1.0,1.0,403.4
+pythonic_classes_16,pythonic classes,2,ActorCritic,22,A,1.0,1.0,38.8
+pythonic_classes_2,pythonic classes,3,ActorCritic,22,C,1.0,1.0,245.0
+pythonic_classes_20,pythonic classes,2,ActorCritic,22,D,1.0,1.0,151.2
+pythonic_classes_21,pythonic classes,2,ActorCritic,22,A,1.0,1.0,40.2
+pythonic_classes_22,pythonic classes,3,ActorCritic,22,A,0.6,0.6,59.2
+pythonic_classes_28,pythonic classes,3,ActorCritic,22,A,1.0,1.0,64.0
+pythonic_classes_4,pythonic classes,2,ActorCritic,22,D,1.0,1.0,190.0
+pythonic_classes_5,pythonic classes,2,ActorCritic,22,D,1.0,1.0,253.4
+pythonic_classes_7,pythonic classes,2,ActorCritic,22,D,1.0,1.0,224.2
+composition_12,composition,2,ActorCritic,33,C,1.0,1.0,221.8
+composition_15,composition,2,ActorCritic,33,C,1.0,1.0,230.4
+composition_19,composition,3,ActorCritic,33,C,0.6,0.6,166.0
+composition_2,composition,2,ActorCritic,33,C,1.0,1.0,301.8
+composition_3,composition,2,ActorCritic,33,C,1.0,1.0,282.6
+composition_5,composition,2,ActorCritic,33,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,ActorCritic,33,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,ActorCritic,33,A,1.0,1.0,49.0
+dataclass_18,dataclass,3,ActorCritic,33,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,ActorCritic,33,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,ActorCritic,33,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,ActorCritic,33,A,1.0,1.0,60.0
+datetime_module_20,datetime_module,3,ActorCritic,33,A,0.4,0.86,472.2
+design_pattern_1,design_pattern,2,ActorCritic,33,A,1.0,1.0,80.0
+design_pattern_17,design_pattern,3,ActorCritic,33,A,0.8,0.8,137.6
+design_pattern_19,design_pattern,3,ActorCritic,33,A,0.0,0.5,70.6
+design_pattern_27,design_pattern,3,ActorCritic,33,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,ActorCritic,33,A,1.0,1.0,93.6
+error_handling_15,error handling,2,ActorCritic,33,B,1.0,1.0,267.8
+error_handling_18,error handling,2,ActorCritic,33,B,1.0,1.0,294.6
+file_formats_16,file_formats,3,ActorCritic,33,C,1.0,1.0,386.4
+generators_and_iterators_24,generators_and_iterators,3,ActorCritic,33,C,1.0,1.0,215.8
+generators_and_iterators_32,generators_and_iterators,2,ActorCritic,33,C,1.0,1.0,230.8
+http_web_26,http_web,3,ActorCritic,33,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,ActorCritic,33,D,1.0,1.0,160.8
+inheritance_3,inheritance,2,ActorCritic,33,D,1.0,1.0,206.2
+inheritance_7,inheritance,2,ActorCritic,33,B,1.0,1.0,143.6
+inheritance_8,inheritance,2,ActorCritic,33,B,1.0,1.0,202.2
+logging_module_10,logging_module,3,ActorCritic,33,B,0.0,0.6666666666666666,302.0
+logging_module_5,logging_module,2,ActorCritic,33,A,1.0,1.0,63.0
+object_identity_13,object identity,3,ActorCritic,33,B,1.0,1.0,252.4
+object_identity_28,object identity,1,ActorCritic,33,D,1.0,1.0,106.8
+operator_overloading_11,operator overloading,2,ActorCritic,33,D,1.0,1.0,163.6
+operator_overloading_25,operator overloading,2,ActorCritic,33,D,1.0,1.0,145.4
+operator_overloading_30,operator overloading,3,ActorCritic,33,D,0.8,0.8,189.6
+operator_overloading_31,operator overloading,3,ActorCritic,33,D,1.0,1.0,147.4
+operator_overloading_32,operator overloading,2,ActorCritic,33,D,0.8,0.8,155.6
+operator_overloading_39,operator overloading,2,ActorCritic,33,D,1.0,1.0,400.4
+operator_overloading_43,operator overloading,2,ActorCritic,33,D,0.0,0.6666666666666666,235.8
+pathlib_module_10,pathlib_module,2,ActorCritic,33,B,0.2,0.2,342.2
+pathlib_module_8,pathlib_module,2,ActorCritic,33,B,0.4,0.6,292.6
+primitive_data_types_20,primitive data types,1,ActorCritic,33,A,1.0,1.0,50.0
+pythonic_classes_13,pythonic classes,2,ActorCritic,33,D,1.0,1.0,134.0
+pythonic_classes_14,pythonic classes,3,ActorCritic,33,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,ActorCritic,33,D,1.0,1.0,141.6
+pythonic_classes_2,pythonic classes,3,ActorCritic,33,D,1.0,1.0,144.8
+pythonic_classes_20,pythonic classes,2,ActorCritic,33,D,1.0,1.0,151.2
+pythonic_classes_21,pythonic classes,2,ActorCritic,33,C,1.0,1.0,149.6
+pythonic_classes_22,pythonic classes,3,ActorCritic,33,D,0.8,0.8,277.2
+pythonic_classes_28,pythonic classes,3,ActorCritic,33,D,1.0,1.0,187.2
+pythonic_classes_4,pythonic classes,2,ActorCritic,33,D,1.0,1.0,190.0
+pythonic_classes_5,pythonic classes,2,ActorCritic,33,D,1.0,1.0,253.4
+pythonic_classes_7,pythonic classes,2,ActorCritic,33,D,1.0,1.0,224.2
+composition_12,composition,2,ActorCritic,44,C,1.0,1.0,221.8
+composition_15,composition,2,ActorCritic,44,C,1.0,1.0,230.4
+composition_19,composition,3,ActorCritic,44,C,0.6,0.6,166.0
+composition_2,composition,2,ActorCritic,44,C,1.0,1.0,301.8
+composition_3,composition,2,ActorCritic,44,C,1.0,1.0,282.6
+composition_5,composition,2,ActorCritic,44,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,ActorCritic,44,C,0.0,0.0,138.2
+dataclass_17,dataclass,3,ActorCritic,44,C,1.0,1.0,141.8
+dataclass_18,dataclass,3,ActorCritic,44,B,1.0,1.0,224.2
+dataclass_19,dataclass,2,ActorCritic,44,C,0.6,0.6,251.6
+dataclass_2,dataclass,1,ActorCritic,44,A,1.0,1.0,30.0
+dataclass_20,dataclass,2,ActorCritic,44,C,0.2,0.4,244.6
+datetime_module_20,datetime_module,3,ActorCritic,44,B,0.0,0.5800000000000001,646.4
+design_pattern_1,design_pattern,2,ActorCritic,44,C,1.0,1.0,222.6
+design_pattern_17,design_pattern,3,ActorCritic,44,B,0.8,0.8,369.0
+design_pattern_19,design_pattern,3,ActorCritic,44,B,0.0,0.5,223.2
+design_pattern_27,design_pattern,3,ActorCritic,44,B,1.0,1.0,232.2
+design_pattern_32,design_pattern,3,ActorCritic,44,A,1.0,1.0,93.6
+error_handling_15,error handling,2,ActorCritic,44,D,1.0,1.0,235.4
+error_handling_18,error handling,2,ActorCritic,44,B,1.0,1.0,294.6
+file_formats_16,file_formats,3,ActorCritic,44,B,1.0,1.0,433.2
+generators_and_iterators_24,generators_and_iterators,3,ActorCritic,44,A,1.0,1.0,83.2
+generators_and_iterators_32,generators_and_iterators,2,ActorCritic,44,A,1.0,1.0,91.6
+http_web_26,http_web,3,ActorCritic,44,C,0.2,0.64,358.0
+inheritance_1,inheritance,2,ActorCritic,44,D,1.0,1.0,160.8
+inheritance_3,inheritance,2,ActorCritic,44,D,1.0,1.0,206.2
+inheritance_7,inheritance,2,ActorCritic,44,D,1.0,1.0,94.4
+inheritance_8,inheritance,2,ActorCritic,44,D,1.0,1.0,88.4
+logging_module_10,logging_module,3,ActorCritic,44,B,0.0,0.6666666666666666,302.0
+logging_module_5,logging_module,2,ActorCritic,44,C,1.0,1.0,188.8
+object_identity_13,object identity,3,ActorCritic,44,D,1.0,1.0,278.4
+object_identity_28,object identity,1,ActorCritic,44,A,1.0,1.0,38.0
+operator_overloading_11,operator overloading,2,ActorCritic,44,A,1.0,1.0,85.8
+operator_overloading_25,operator overloading,2,ActorCritic,44,A,1.0,1.0,41.0
+operator_overloading_30,operator overloading,3,ActorCritic,44,B,0.8,0.8,328.0
+operator_overloading_31,operator overloading,3,ActorCritic,44,B,1.0,1.0,200.4
+operator_overloading_32,operator overloading,2,ActorCritic,44,A,1.0,1.0,37.0
+operator_overloading_39,operator overloading,2,ActorCritic,44,A,1.0,1.0,272.4
+operator_overloading_43,operator overloading,2,ActorCritic,44,A,0.6,0.8666666666666666,140.6
+pathlib_module_10,pathlib_module,2,ActorCritic,44,D,1.0,1.0,236.6
+pathlib_module_8,pathlib_module,2,ActorCritic,44,D,0.4,0.4666666666666667,203.6
+primitive_data_types_20,primitive data types,1,ActorCritic,44,C,1.0,1.0,160.6
+pythonic_classes_13,pythonic classes,2,ActorCritic,44,A,1.0,1.0,53.0
+pythonic_classes_14,pythonic classes,3,ActorCritic,44,B,0.8,0.9111111111111111,405.0
+pythonic_classes_16,pythonic classes,2,ActorCritic,44,A,1.0,1.0,38.8
+pythonic_classes_2,pythonic classes,3,ActorCritic,44,A,1.0,1.0,70.0
+pythonic_classes_20,pythonic classes,2,ActorCritic,44,A,1.0,1.0,50.4
+pythonic_classes_21,pythonic classes,2,ActorCritic,44,A,1.0,1.0,40.2
+pythonic_classes_22,pythonic classes,3,ActorCritic,44,B,0.8,0.8,224.4
+pythonic_classes_28,pythonic classes,3,ActorCritic,44,B,1.0,1.0,178.0
+pythonic_classes_4,pythonic classes,2,ActorCritic,44,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,ActorCritic,44,A,1.0,1.0,68.2
+pythonic_classes_7,pythonic classes,2,ActorCritic,44,A,1.0,1.0,84.0
+composition_12,composition,2,ActorCritic,55,C,1.0,1.0,221.8
+composition_15,composition,2,ActorCritic,55,C,1.0,1.0,230.4
+composition_19,composition,3,ActorCritic,55,D,0.8,0.8,158.6
+composition_2,composition,2,ActorCritic,55,C,1.0,1.0,301.8
+composition_3,composition,2,ActorCritic,55,C,1.0,1.0,282.6
+composition_5,composition,2,ActorCritic,55,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,ActorCritic,55,A,0.0,0.0,31.0
+dataclass_17,dataclass,3,ActorCritic,55,D,1.0,1.0,146.8
+dataclass_18,dataclass,3,ActorCritic,55,C,1.0,1.0,173.6
+dataclass_19,dataclass,2,ActorCritic,55,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,ActorCritic,55,C,1.0,1.0,166.4
+dataclass_20,dataclass,2,ActorCritic,55,D,1.0,1.0,251.4
+datetime_module_20,datetime_module,3,ActorCritic,55,D,0.0,0.24,634.2
+design_pattern_1,design_pattern,2,ActorCritic,55,D,0.6,0.8,274.2
+design_pattern_17,design_pattern,3,ActorCritic,55,B,0.8,0.8,369.0
+design_pattern_19,design_pattern,3,ActorCritic,55,D,0.0,0.5,178.0
+design_pattern_27,design_pattern,3,ActorCritic,55,D,0.8,0.8,233.4
+design_pattern_32,design_pattern,3,ActorCritic,55,A,1.0,1.0,93.6
+error_handling_15,error handling,2,ActorCritic,55,D,1.0,1.0,235.4
+error_handling_18,error handling,2,ActorCritic,55,D,1.0,1.0,232.6
+file_formats_16,file_formats,3,ActorCritic,55,B,1.0,1.0,433.2
+generators_and_iterators_24,generators_and_iterators,3,ActorCritic,55,B,1.0,1.0,250.6
+generators_and_iterators_32,generators_and_iterators,2,ActorCritic,55,B,1.0,1.0,245.4
+http_web_26,http_web,3,ActorCritic,55,B,0.4,0.76,338.6
+inheritance_1,inheritance,2,ActorCritic,55,A,1.0,1.0,33.0
+inheritance_3,inheritance,2,ActorCritic,55,A,1.0,1.0,56.0
+inheritance_7,inheritance,2,ActorCritic,55,A,1.0,1.0,37.0
+inheritance_8,inheritance,2,ActorCritic,55,A,0.6,0.8,41.0
+logging_module_10,logging_module,3,ActorCritic,55,D,0.2,0.7333333333333333,254.8
+logging_module_5,logging_module,2,ActorCritic,55,D,0.6,0.8666666666666666,177.2
+object_identity_13,object identity,3,ActorCritic,55,B,1.0,1.0,252.4
+object_identity_28,object identity,1,ActorCritic,55,C,1.0,1.0,153.8
+operator_overloading_11,operator overloading,2,ActorCritic,55,C,1.0,1.0,209.2
+operator_overloading_25,operator overloading,2,ActorCritic,55,C,1.0,1.0,179.8
+operator_overloading_30,operator overloading,3,ActorCritic,55,C,0.6,0.6,213.8
+operator_overloading_31,operator overloading,3,ActorCritic,55,C,1.0,1.0,140.8
+operator_overloading_32,operator overloading,2,ActorCritic,55,C,0.4,0.4,143.4
+operator_overloading_39,operator overloading,2,ActorCritic,55,C,0.6,0.6,391.8
+operator_overloading_43,operator overloading,2,ActorCritic,55,C,0.0,0.6666666666666666,259.4
+pathlib_module_10,pathlib_module,2,ActorCritic,55,D,1.0,1.0,236.6
+pathlib_module_8,pathlib_module,2,ActorCritic,55,D,0.4,0.4666666666666667,203.6
+primitive_data_types_20,primitive data types,1,ActorCritic,55,D,1.0,1.0,172.2
+pythonic_classes_13,pythonic classes,2,ActorCritic,55,C,1.0,1.0,156.4
+pythonic_classes_14,pythonic classes,3,ActorCritic,55,D,0.8,0.8,378.4
+pythonic_classes_16,pythonic classes,2,ActorCritic,55,C,1.0,1.0,150.0
+pythonic_classes_2,pythonic classes,3,ActorCritic,55,D,1.0,1.0,144.8
+pythonic_classes_20,pythonic classes,2,ActorCritic,55,D,1.0,1.0,151.2
+pythonic_classes_21,pythonic classes,2,ActorCritic,55,B,1.0,1.0,220.2
+pythonic_classes_22,pythonic classes,3,ActorCritic,55,C,1.0,1.0,156.4
+pythonic_classes_28,pythonic classes,3,ActorCritic,55,C,0.8,0.8,240.8
+pythonic_classes_4,pythonic classes,2,ActorCritic,55,C,0.6,0.9199999999999999,205.0
+pythonic_classes_5,pythonic classes,2,ActorCritic,55,C,1.0,1.0,214.4
+pythonic_classes_7,pythonic classes,2,ActorCritic,55,C,0.8,0.8,244.8
+composition_12,composition,2,PPO,11,C,1.0,1.0,221.8
+composition_15,composition,2,PPO,11,C,1.0,1.0,230.4
+composition_19,composition,3,PPO,11,C,0.6,0.6,166.0
+composition_2,composition,2,PPO,11,C,1.0,1.0,301.8
+composition_3,composition,2,PPO,11,C,1.0,1.0,282.6
+composition_5,composition,2,PPO,11,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,PPO,11,C,0.0,0.0,138.2
+dataclass_17,dataclass,3,PPO,11,C,1.0,1.0,141.8
+dataclass_18,dataclass,3,PPO,11,C,1.0,1.0,173.6
+dataclass_19,dataclass,2,PPO,11,B,0.4,0.4,264.8
+dataclass_2,dataclass,1,PPO,11,C,1.0,1.0,166.4
+dataclass_20,dataclass,2,PPO,11,B,1.0,1.0,246.0
+datetime_module_20,datetime_module,3,PPO,11,C,0.2,0.7,629.4
+design_pattern_1,design_pattern,2,PPO,11,B,1.0,1.0,349.6
+design_pattern_17,design_pattern,3,PPO,11,D,1.0,1.0,211.0
+design_pattern_19,design_pattern,3,PPO,11,B,0.0,0.5,223.2
+design_pattern_27,design_pattern,3,PPO,11,C,1.0,1.0,186.2
+design_pattern_32,design_pattern,3,PPO,11,C,0.2,0.2,253.2
+error_handling_15,error handling,2,PPO,11,C,1.0,1.0,224.6
+error_handling_18,error handling,2,PPO,11,B,1.0,1.0,294.6
+file_formats_16,file_formats,3,PPO,11,C,1.0,1.0,386.4
+generators_and_iterators_24,generators_and_iterators,3,PPO,11,A,1.0,1.0,83.2
+generators_and_iterators_32,generators_and_iterators,2,PPO,11,A,1.0,1.0,91.6
+http_web_26,http_web,3,PPO,11,D,0.8,0.9199999999999999,241.6
+inheritance_1,inheritance,2,PPO,11,C,1.0,1.0,122.0
+inheritance_3,inheritance,2,PPO,11,C,1.0,1.0,169.6
+inheritance_7,inheritance,2,PPO,11,B,1.0,1.0,143.6
+inheritance_8,inheritance,2,PPO,11,B,1.0,1.0,202.2
+logging_module_10,logging_module,3,PPO,11,C,0.0,0.6666666666666666,243.2
+logging_module_5,logging_module,2,PPO,11,D,0.6,0.8666666666666666,177.2
+object_identity_13,object identity,3,PPO,11,C,1.0,1.0,204.2
+object_identity_28,object identity,1,PPO,11,C,1.0,1.0,153.8
+operator_overloading_11,operator overloading,2,PPO,11,D,1.0,1.0,163.6
+operator_overloading_25,operator overloading,2,PPO,11,D,1.0,1.0,145.4
+operator_overloading_30,operator overloading,3,PPO,11,D,0.8,0.8,189.6
+operator_overloading_31,operator overloading,3,PPO,11,D,1.0,1.0,147.4
+operator_overloading_32,operator overloading,2,PPO,11,D,0.8,0.8,155.6
+operator_overloading_39,operator overloading,2,PPO,11,D,1.0,1.0,400.4
+operator_overloading_43,operator overloading,2,PPO,11,D,0.0,0.6666666666666666,235.8
+pathlib_module_10,pathlib_module,2,PPO,11,C,1.0,1.0,291.0
+pathlib_module_8,pathlib_module,2,PPO,11,C,0.0,0.06666666666666667,240.2
+primitive_data_types_20,primitive data types,1,PPO,11,B,1.0,1.0,176.6
+pythonic_classes_13,pythonic classes,2,PPO,11,B,1.0,1.0,208.4
+pythonic_classes_14,pythonic classes,3,PPO,11,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,PPO,11,A,1.0,1.0,38.8
+pythonic_classes_2,pythonic classes,3,PPO,11,A,1.0,1.0,70.0
+pythonic_classes_20,pythonic classes,2,PPO,11,A,1.0,1.0,50.4
+pythonic_classes_21,pythonic classes,2,PPO,11,A,1.0,1.0,40.2
+pythonic_classes_22,pythonic classes,3,PPO,11,A,0.6,0.6,59.2
+pythonic_classes_28,pythonic classes,3,PPO,11,A,1.0,1.0,64.0
+pythonic_classes_4,pythonic classes,2,PPO,11,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,PPO,11,A,1.0,1.0,68.2
+pythonic_classes_7,pythonic classes,2,PPO,11,A,1.0,1.0,84.0
+composition_12,composition,2,PPO,22,C,1.0,1.0,221.8
+composition_15,composition,2,PPO,22,C,1.0,1.0,230.4
+composition_19,composition,3,PPO,22,D,0.8,0.8,158.6
+composition_2,composition,2,PPO,22,C,1.0,1.0,301.8
+composition_3,composition,2,PPO,22,C,1.0,1.0,282.6
+composition_5,composition,2,PPO,22,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,PPO,22,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,PPO,22,D,1.0,1.0,146.8
+dataclass_18,dataclass,3,PPO,22,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,PPO,22,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,PPO,22,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,PPO,22,D,1.0,1.0,251.4
+datetime_module_20,datetime_module,3,PPO,22,A,0.4,0.86,472.2
+design_pattern_1,design_pattern,2,PPO,22,B,1.0,1.0,349.6
+design_pattern_17,design_pattern,3,PPO,22,B,0.8,0.8,369.0
+design_pattern_19,design_pattern,3,PPO,22,B,0.0,0.5,223.2
+design_pattern_27,design_pattern,3,PPO,22,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,PPO,22,A,1.0,1.0,93.6
+error_handling_15,error handling,2,PPO,22,B,1.0,1.0,267.8
+error_handling_18,error handling,2,PPO,22,B,1.0,1.0,294.6
+file_formats_16,file_formats,3,PPO,22,A,1.0,1.0,182.0
+generators_and_iterators_24,generators_and_iterators,3,PPO,22,A,1.0,1.0,83.2
+generators_and_iterators_32,generators_and_iterators,2,PPO,22,A,1.0,1.0,91.6
+http_web_26,http_web,3,PPO,22,B,0.4,0.76,338.6
+inheritance_1,inheritance,2,PPO,22,D,1.0,1.0,160.8
+inheritance_3,inheritance,2,PPO,22,D,1.0,1.0,206.2
+inheritance_7,inheritance,2,PPO,22,D,1.0,1.0,94.4
+inheritance_8,inheritance,2,PPO,22,D,1.0,1.0,88.4
+logging_module_10,logging_module,3,PPO,22,A,0.0,0.6666666666666666,123.4
+logging_module_5,logging_module,2,PPO,22,C,1.0,1.0,188.8
+object_identity_13,object identity,3,PPO,22,C,1.0,1.0,204.2
+object_identity_28,object identity,1,PPO,22,C,1.0,1.0,153.8
+operator_overloading_11,operator overloading,2,PPO,22,D,1.0,1.0,163.6
+operator_overloading_25,operator overloading,2,PPO,22,A,1.0,1.0,41.0
+operator_overloading_30,operator overloading,3,PPO,22,A,1.0,1.0,50.4
+operator_overloading_31,operator overloading,3,PPO,22,A,1.0,1.0,40.6
+operator_overloading_32,operator overloading,2,PPO,22,D,0.8,0.8,155.6
+operator_overloading_39,operator overloading,2,PPO,22,B,1.0,1.0,389.4
+operator_overloading_43,operator overloading,2,PPO,22,B,0.6,0.8666666666666666,329.2
+pathlib_module_10,pathlib_module,2,PPO,22,A,1.0,1.0,115.0
+pathlib_module_8,pathlib_module,2,PPO,22,A,0.0,0.2,120.6
+primitive_data_types_20,primitive data types,1,PPO,22,B,1.0,1.0,176.6
+pythonic_classes_13,pythonic classes,2,PPO,22,D,1.0,1.0,134.0
+pythonic_classes_14,pythonic classes,3,PPO,22,B,0.8,0.9111111111111111,405.0
+pythonic_classes_16,pythonic classes,2,PPO,22,D,1.0,1.0,141.6
+pythonic_classes_2,pythonic classes,3,PPO,22,D,1.0,1.0,144.8
+pythonic_classes_20,pythonic classes,2,PPO,22,D,1.0,1.0,151.2
+pythonic_classes_21,pythonic classes,2,PPO,22,A,1.0,1.0,40.2
+pythonic_classes_22,pythonic classes,3,PPO,22,A,0.6,0.6,59.2
+pythonic_classes_28,pythonic classes,3,PPO,22,D,1.0,1.0,187.2
+pythonic_classes_4,pythonic classes,2,PPO,22,D,1.0,1.0,190.0
+pythonic_classes_5,pythonic classes,2,PPO,22,D,1.0,1.0,253.4
+pythonic_classes_7,pythonic classes,2,PPO,22,D,1.0,1.0,224.2
+composition_12,composition,2,PPO,33,D,1.0,1.0,177.6
+composition_15,composition,2,PPO,33,A,1.0,1.0,82.0
+composition_19,composition,3,PPO,33,A,1.0,1.0,57.0
+composition_2,composition,2,PPO,33,A,1.0,1.0,137.6
+composition_3,composition,2,PPO,33,A,1.0,1.0,156.0
+composition_5,composition,2,PPO,33,A,1.0,1.0,90.4
+dataclass_14,dataclass,2,PPO,33,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,PPO,33,D,1.0,1.0,146.8
+dataclass_18,dataclass,3,PPO,33,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,PPO,33,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,PPO,33,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,PPO,33,D,1.0,1.0,251.4
+datetime_module_20,datetime_module,3,PPO,33,B,0.0,0.5800000000000001,646.4
+design_pattern_1,design_pattern,2,PPO,33,B,1.0,1.0,349.6
+design_pattern_17,design_pattern,3,PPO,33,A,0.8,0.8,137.6
+design_pattern_19,design_pattern,3,PPO,33,B,0.0,0.5,223.2
+design_pattern_27,design_pattern,3,PPO,33,B,1.0,1.0,232.2
+design_pattern_32,design_pattern,3,PPO,33,B,0.4,0.4,182.0
+error_handling_15,error handling,2,PPO,33,B,1.0,1.0,267.8
+error_handling_18,error handling,2,PPO,33,B,1.0,1.0,294.6
+file_formats_16,file_formats,3,PPO,33,B,1.0,1.0,433.2
+generators_and_iterators_24,generators_and_iterators,3,PPO,33,D,1.0,1.0,233.6
+generators_and_iterators_32,generators_and_iterators,2,PPO,33,B,1.0,1.0,245.4
+http_web_26,http_web,3,PPO,33,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,PPO,33,C,1.0,1.0,122.0
+inheritance_3,inheritance,2,PPO,33,C,1.0,1.0,169.6
+inheritance_7,inheritance,2,PPO,33,C,1.0,1.0,154.8
+inheritance_8,inheritance,2,PPO,33,C,0.8,0.9,181.6
+logging_module_10,logging_module,3,PPO,33,C,0.0,0.6666666666666666,243.2
+logging_module_5,logging_module,2,PPO,33,D,0.6,0.8666666666666666,177.2
+object_identity_13,object identity,3,PPO,33,C,1.0,1.0,204.2
+object_identity_28,object identity,1,PPO,33,A,1.0,1.0,38.0
+operator_overloading_11,operator overloading,2,PPO,33,D,1.0,1.0,163.6
+operator_overloading_25,operator overloading,2,PPO,33,D,1.0,1.0,145.4
+operator_overloading_30,operator overloading,3,PPO,33,C,0.6,0.6,213.8
+operator_overloading_31,operator overloading,3,PPO,33,C,1.0,1.0,140.8
+operator_overloading_32,operator overloading,2,PPO,33,D,0.8,0.8,155.6
+operator_overloading_39,operator overloading,2,PPO,33,D,1.0,1.0,400.4
+operator_overloading_43,operator overloading,2,PPO,33,D,0.0,0.6666666666666666,235.8
+pathlib_module_10,pathlib_module,2,PPO,33,B,0.2,0.2,342.2
+pathlib_module_8,pathlib_module,2,PPO,33,B,0.4,0.6,292.6
+primitive_data_types_20,primitive data types,1,PPO,33,D,1.0,1.0,172.2
+pythonic_classes_13,pythonic classes,2,PPO,33,D,1.0,1.0,134.0
+pythonic_classes_14,pythonic classes,3,PPO,33,B,0.8,0.9111111111111111,405.0
+pythonic_classes_16,pythonic classes,2,PPO,33,D,1.0,1.0,141.6
+pythonic_classes_2,pythonic classes,3,PPO,33,D,1.0,1.0,144.8
+pythonic_classes_20,pythonic classes,2,PPO,33,D,1.0,1.0,151.2
+pythonic_classes_21,pythonic classes,2,PPO,33,A,1.0,1.0,40.2
+pythonic_classes_22,pythonic classes,3,PPO,33,D,0.8,0.8,277.2
+pythonic_classes_28,pythonic classes,3,PPO,33,D,1.0,1.0,187.2
+pythonic_classes_4,pythonic classes,2,PPO,33,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,PPO,33,D,1.0,1.0,253.4
+pythonic_classes_7,pythonic classes,2,PPO,33,A,1.0,1.0,84.0
+composition_12,composition,2,PPO,44,D,1.0,1.0,177.6
+composition_15,composition,2,PPO,44,D,1.0,1.0,169.4
+composition_19,composition,3,PPO,44,D,0.8,0.8,158.6
+composition_2,composition,2,PPO,44,C,1.0,1.0,301.8
+composition_3,composition,2,PPO,44,C,1.0,1.0,282.6
+composition_5,composition,2,PPO,44,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,PPO,44,C,0.0,0.0,138.2
+dataclass_17,dataclass,3,PPO,44,C,1.0,1.0,141.8
+dataclass_18,dataclass,3,PPO,44,A,1.0,1.0,49.6
+dataclass_19,dataclass,2,PPO,44,C,0.6,0.6,251.6
+dataclass_2,dataclass,1,PPO,44,C,1.0,1.0,166.4
+dataclass_20,dataclass,2,PPO,44,C,0.2,0.4,244.6
+datetime_module_20,datetime_module,3,PPO,44,D,0.0,0.24,634.2
+design_pattern_1,design_pattern,2,PPO,44,D,0.6,0.8,274.2
+design_pattern_17,design_pattern,3,PPO,44,A,0.8,0.8,137.6
+design_pattern_19,design_pattern,3,PPO,44,A,0.0,0.5,70.6
+design_pattern_27,design_pattern,3,PPO,44,A,1.0,1.0,97.6
+design_pattern_32,design_pattern,3,PPO,44,D,1.0,1.0,187.8
+error_handling_15,error handling,2,PPO,44,C,1.0,1.0,224.6
+error_handling_18,error handling,2,PPO,44,B,1.0,1.0,294.6
+file_formats_16,file_formats,3,PPO,44,A,1.0,1.0,182.0
+generators_and_iterators_24,generators_and_iterators,3,PPO,44,D,1.0,1.0,233.6
+generators_and_iterators_32,generators_and_iterators,2,PPO,44,D,1.0,1.0,205.6
+http_web_26,http_web,3,PPO,44,C,0.2,0.64,358.0
+inheritance_1,inheritance,2,PPO,44,C,1.0,1.0,122.0
+inheritance_3,inheritance,2,PPO,44,C,1.0,1.0,169.6
+inheritance_7,inheritance,2,PPO,44,C,1.0,1.0,154.8
+inheritance_8,inheritance,2,PPO,44,C,0.8,0.9,181.6
+logging_module_10,logging_module,3,PPO,44,C,0.0,0.6666666666666666,243.2
+logging_module_5,logging_module,2,PPO,44,C,1.0,1.0,188.8
+object_identity_13,object identity,3,PPO,44,C,1.0,1.0,204.2
+object_identity_28,object identity,1,PPO,44,B,1.0,1.0,219.0
+operator_overloading_11,operator overloading,2,PPO,44,D,1.0,1.0,163.6
+operator_overloading_25,operator overloading,2,PPO,44,B,0.6,0.7,201.8
+operator_overloading_30,operator overloading,3,PPO,44,D,0.8,0.8,189.6
+operator_overloading_31,operator overloading,3,PPO,44,D,1.0,1.0,147.4
+operator_overloading_32,operator overloading,2,PPO,44,B,0.6,0.6,142.6
+operator_overloading_39,operator overloading,2,PPO,44,D,1.0,1.0,400.4
+operator_overloading_43,operator overloading,2,PPO,44,D,0.0,0.6666666666666666,235.8
+pathlib_module_10,pathlib_module,2,PPO,44,C,1.0,1.0,291.0
+pathlib_module_8,pathlib_module,2,PPO,44,A,0.0,0.2,120.6
+primitive_data_types_20,primitive data types,1,PPO,44,C,1.0,1.0,160.6
+pythonic_classes_13,pythonic classes,2,PPO,44,B,1.0,1.0,208.4
+pythonic_classes_14,pythonic classes,3,PPO,44,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,PPO,44,A,1.0,1.0,38.8
+pythonic_classes_2,pythonic classes,3,PPO,44,A,1.0,1.0,70.0
+pythonic_classes_20,pythonic classes,2,PPO,44,A,1.0,1.0,50.4
+pythonic_classes_21,pythonic classes,2,PPO,44,D,0.8,0.8,220.2
+pythonic_classes_22,pythonic classes,3,PPO,44,B,0.8,0.8,224.4
+pythonic_classes_28,pythonic classes,3,PPO,44,A,1.0,1.0,64.0
+pythonic_classes_4,pythonic classes,2,PPO,44,D,1.0,1.0,190.0
+pythonic_classes_5,pythonic classes,2,PPO,44,B,1.0,1.0,289.0
+pythonic_classes_7,pythonic classes,2,PPO,44,D,1.0,1.0,224.2
+composition_12,composition,2,PPO,55,C,1.0,1.0,221.8
+composition_15,composition,2,PPO,55,C,1.0,1.0,230.4
+composition_19,composition,3,PPO,55,C,0.6,0.6,166.0
+composition_2,composition,2,PPO,55,C,1.0,1.0,301.8
+composition_3,composition,2,PPO,55,C,1.0,1.0,282.6
+composition_5,composition,2,PPO,55,C,1.0,1.0,230.2
+dataclass_14,dataclass,2,PPO,55,D,0.0,0.0,194.8
+dataclass_17,dataclass,3,PPO,55,D,1.0,1.0,146.8
+dataclass_18,dataclass,3,PPO,55,D,1.0,1.0,170.0
+dataclass_19,dataclass,2,PPO,55,D,1.0,1.0,169.4
+dataclass_2,dataclass,1,PPO,55,D,1.0,1.0,157.6
+dataclass_20,dataclass,2,PPO,55,D,1.0,1.0,251.4
+datetime_module_20,datetime_module,3,PPO,55,B,0.0,0.5800000000000001,646.4
+design_pattern_1,design_pattern,2,PPO,55,A,1.0,1.0,80.0
+design_pattern_17,design_pattern,3,PPO,55,B,0.8,0.8,369.0
+design_pattern_19,design_pattern,3,PPO,55,B,0.0,0.5,223.2
+design_pattern_27,design_pattern,3,PPO,55,B,1.0,1.0,232.2
+design_pattern_32,design_pattern,3,PPO,55,B,0.4,0.4,182.0
+error_handling_15,error handling,2,PPO,55,D,1.0,1.0,235.4
+error_handling_18,error handling,2,PPO,55,A,1.0,1.0,84.0
+file_formats_16,file_formats,3,PPO,55,D,1.0,1.0,320.6
+generators_and_iterators_24,generators_and_iterators,3,PPO,55,D,1.0,1.0,233.6
+generators_and_iterators_32,generators_and_iterators,2,PPO,55,D,1.0,1.0,205.6
+http_web_26,http_web,3,PPO,55,A,0.4,0.76,159.6
+inheritance_1,inheritance,2,PPO,55,C,1.0,1.0,122.0
+inheritance_3,inheritance,2,PPO,55,C,1.0,1.0,169.6
+inheritance_7,inheritance,2,PPO,55,D,1.0,1.0,94.4
+inheritance_8,inheritance,2,PPO,55,C,0.8,0.9,181.6
+logging_module_10,logging_module,3,PPO,55,B,0.0,0.6666666666666666,302.0
+logging_module_5,logging_module,2,PPO,55,B,1.0,1.0,225.4
+object_identity_13,object identity,3,PPO,55,C,1.0,1.0,204.2
+object_identity_28,object identity,1,PPO,55,C,1.0,1.0,153.8
+operator_overloading_11,operator overloading,2,PPO,55,B,1.0,1.0,187.4
+operator_overloading_25,operator overloading,2,PPO,55,D,1.0,1.0,145.4
+operator_overloading_30,operator overloading,3,PPO,55,B,0.8,0.8,328.0
+operator_overloading_31,operator overloading,3,PPO,55,B,1.0,1.0,200.4
+operator_overloading_32,operator overloading,2,PPO,55,B,0.6,0.6,142.6
+operator_overloading_39,operator overloading,2,PPO,55,B,1.0,1.0,389.4
+operator_overloading_43,operator overloading,2,PPO,55,B,0.6,0.8666666666666666,329.2
+pathlib_module_10,pathlib_module,2,PPO,55,C,1.0,1.0,291.0
+pathlib_module_8,pathlib_module,2,PPO,55,C,0.0,0.06666666666666667,240.2
+primitive_data_types_20,primitive data types,1,PPO,55,A,1.0,1.0,50.0
+pythonic_classes_13,pythonic classes,2,PPO,55,D,1.0,1.0,134.0
+pythonic_classes_14,pythonic classes,3,PPO,55,A,1.0,1.0,184.0
+pythonic_classes_16,pythonic classes,2,PPO,55,C,1.0,1.0,150.0
+pythonic_classes_2,pythonic classes,3,PPO,55,A,1.0,1.0,70.0
+pythonic_classes_20,pythonic classes,2,PPO,55,D,1.0,1.0,151.2
+pythonic_classes_21,pythonic classes,2,PPO,55,D,0.8,0.8,220.2
+pythonic_classes_22,pythonic classes,3,PPO,55,C,1.0,1.0,156.4
+pythonic_classes_28,pythonic classes,3,PPO,55,A,1.0,1.0,64.0
+pythonic_classes_4,pythonic classes,2,PPO,55,A,1.0,1.0,83.0
+pythonic_classes_5,pythonic classes,2,PPO,55,C,1.0,1.0,214.4
+pythonic_classes_7,pythonic classes,2,PPO,55,A,1.0,1.0,84.0

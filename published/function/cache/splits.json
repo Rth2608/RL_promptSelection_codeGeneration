@@ -1,0 +1,2252 @@
+{
+  "seed": 2026,
+  "config_data": {
+    "objects": [
+      "function"
+    ],
+    "complexity": [
+      1,
+      2,
+      3
+    ],
+    "scope_rule": "function problems of all difficulty levels; class problems would be added only if fewer than 300 distinct function problems remained after deduplication (308 remained)"
+  },
+  "config_split": {
+    "seed": 2026,
+    "pattern": [
+      "train",
+      "test",
+      "val",
+      "train",
+      "test",
+      "train",
+      "val",
+      "train",
+      "test",
+      "train"
+    ],
+    "pattern_note": "systematic 50/20/30 allocation over tasks sorted by (topic, complexity, seeded random key)",
+    "pilot_size": 40
+  },
+  "source_sha256": {
+    "composition.jsonl": "77e76f38fb8b2b77b4852acfb5d92f11527fb8e1e1450b02f5eaa6c55fc1b3f6",
+    "compound_data_types.jsonl": "8207ad689844721b244d83ff1a4ca4f79c5f6af0743cd318c578f5186199df31",
+    "concurrency.jsonl": "1d4ed805548e8334c9b9fd6bed523d147d7841d7b410a3b5ae2104df4fd503e3",
+    "data_structure.jsonl": "f0eb55e127dbccbb0c544464d50c829fe6d4df9c02f4bf199fa7f760d4796b79",
+    "dataclass.jsonl": "d5b3863a642168ae926425b73c1af834beb967013e30a4de28f1b2ebcd638474",
+    "datetime_module.jsonl": "d8e933a32f90e83cbdb8f4cc4ae22475a70bb91c0e7483b635ebe5ea85b190ff",
+    "decorator.jsonl": "45a8391d79cf250718740169895af6a18167bacb2c0ccbffe5550710464129c3",
+    "design_pattern.jsonl": "b93f6f5551f6c678c420d8c9069562ccedef2abcaee60b3fb9f90d45cb3ce981",
+    "error_handling.jsonl": "d6230609f4bddab35ece2a551e7e2c17fc91d022c3def29b180276c9510b4178",
+    "file_formats.jsonl": "3a0c552563ba525b753b24e15f0fe5c46d56b9b682ae7498403bb41180b15f13",
+    "function_argument.jsonl": "71e125fadf29700fcee14c066a01d65f1c5e349c2e2b7c57473cebc34e6b41a0",
+    "functional_programming.jsonl": "e364c2d6506ed2c08e73476d7d1e931e85a58ddd09fdc4ecae370d82d348bd33",
+    "generators_and_iterators.jsonl": "38760f0140cf8736e5faf399b2550dac2c364625023cd7c0e6c30e17aef33020",
+    "http_web.jsonl": "f7b33050f18fdff5f8941fcf447bc31445addc605caf835db311efe20ef1998e",
+    "inheritance.jsonl": "f2c309a8d13ef44c801013b48b5bf8268006716cc8675ca22687a2c0c301a127",
+    "logging_module.jsonl": "55fc4dc760a13faa34f6c61da2134ab57434b740cd74edc466e163191e172d47",
+    "object_identity.jsonl": "2f50d85e9c3e10a23290e5d77ce341d674c454e1800bb57389ac0dd17306f9d1",
+    "operator_overloading.jsonl": "598afc862ae2a76d20e6784ac778bf4f51dd58fb6f612ee1fd045b3446b770f3",
+    "pathlib_module.jsonl": "d6d8d0d8384cf678be1d50629168f982b49e91da36c1f0a9921d54b3f13514ed",
+    "primitive_data_types.jsonl": "c9080877f29f4c52aa6e6406384dc1879390352e50e9b5b4ebc1d09c96b9e47a",
+    "pythonic_classes.jsonl": "5c83cf59f74ac4aa0846b5d599dc7ae5c4d9bf7e6cff3b811484bc43bba14567",
+    "random_module.jsonl": "3fd33d317528eaa6908ff62bd7c891036eada2a39cf0ed08d7951bbb3c281c07",
+    "sorting_and_slicing.jsonl": "b2f9be2f773fc7236dd3099d8c0390eda69e97a13f9b0aa3ca9844e69b11c872",
+    "typing.jsonl": "c7a753e546130f6219d1483fa2be2f2db32b01dcd0093fc89fd89c666f6a9632"
+  },
+  "source_rows": 602,
+  "unique_ids": 602,
+  "eligible_before_deduplication": 358,
+  "distinct_eligible": 303,
+  "feature_names": {
+    "F1": [
+      "intercept",
+      "log1p_word_count",
+      "parameter_count",
+      "empty_or_single",
+      "ordering",
+      "duplicates",
+      "error_handling"
+    ],
+    "F2": [
+      "intercept",
+      "log1p_word_count",
+      "parameter_count",
+      "empty_or_single",
+      "ordering",
+      "duplicates",
+      "error_handling",
+      "topic=compound data types",
+      "topic=concurrency",
+      "topic=data structure",
+      "topic=datetime_module",
+      "topic=decorator",
+      "topic=design_pattern",
+      "topic=error handling",
+      "topic=file_formats",
+      "topic=function argument",
+      "topic=functional programming",
+      "topic=generators_and_iterators",
+      "topic=http_web",
+      "topic=inheritance",
+      "topic=logging_module",
+      "topic=object identity",
+      "topic=pathlib_module",
+      "topic=primitive data types",
+      "topic=random module",
+      "topic=sorting and slicing",
+      "topic=typing",
+      "complexity=2",
+      "complexity=3",
+      "cue_generator",
+      "cue_async",
+      "cue_file_io",
+      "cue_decorator",
+      "cue_return_collection",
+      "cue_string",
+      "cue_numeric",
+      "cue_example",
+      "interface_annotated",
+      "interface_defaults",
+      "interface_varargs",
+      "interface_async",
+      "quoted_literals",
+      "digits",
+      "sentences"
+    ]
+  },
+  "topics": [
+    "compound data types",
+    "concurrency",
+    "data structure",
+    "datetime_module",
+    "decorator",
+    "design_pattern",
+    "error handling",
+    "file_formats",
+    "function argument",
+    "functional programming",
+    "generators_and_iterators",
+    "http_web",
+    "inheritance",
+    "logging_module",
+    "object identity",
+    "pathlib_module",
+    "primitive data types",
+    "random module",
+    "sorting and slicing",
+    "typing"
+  ],
+  "splits": {
+    "train": [
+      "compound_data_types_1",
+      "compound_data_types_23",
+      "compound_data_types_10",
+      "compound_data_types_19",
+      "compound_data_types_22",
+      "compound_data_types_16",
+      "compound_data_types_4",
+      "compound_data_types_21",
+      "compound_data_types_18",
+      "compound_data_types_9",
+      "compound_data_types_8",
+      "compound_data_types_27",
+      "compound_data_types_12",
+      "concurrency_15",
+      "concurrency_16",
+      "concurrency_7",
+      "concurrency_17",
+      "concurrency_21",
+      "concurrency_1",
+      "concurrency_10",
+      "data_structure_13",
+      "data_structure_22",
+      "data_structure_1",
+      "data_structure_19",
+      "data_structure_18",
+      "data_structure_21",
+      "data_structure_16",
+      "datetime_module_1",
+      "datetime_module_5",
+      "datetime_module_4",
+      "datetime_module_17",
+      "datetime_module_12",
+      "datetime_module_11",
+      "datetime_module_14",
+      "decorator_19",
+      "decorator_20",
+      "decorator_3",
+      "decorator_1",
+      "decorator_10",
+      "decorator_9",
+      "decorator_13",
+      "decorator_6",
+      "decorator_18",
+      "decorator_12",
+      "design_pattern_21",
+      "design_pattern_15",
+      "design_pattern_2",
+      "error_handling_11",
+      "error_handling_10",
+      "error_handling_14",
+      "error_handling_13",
+      "file_formats_5",
+      "file_formats_2",
+      "file_formats_1",
+      "file_formats_15",
+      "file_formats_18",
+      "file_formats_14",
+      "file_formats_20",
+      "file_formats_8",
+      "file_formats_12",
+      "file_formats_19",
+      "function_argument_5",
+      "function_argument_17",
+      "function_argument_11",
+      "function_argument_4",
+      "function_argument_12",
+      "function_argument_16",
+      "function_argument_20",
+      "function_argument_15",
+      "functional_programming_7",
+      "functional_programming_5",
+      "functional_programming_19",
+      "functional_programming_22",
+      "functional_programming_1",
+      "functional_programming_13",
+      "functional_programming_11",
+      "functional_programming_21",
+      "generators_and_iterators_6",
+      "generators_and_iterators_15",
+      "generators_and_iterators_11",
+      "generators_and_iterators_28",
+      "generators_and_iterators_22",
+      "generators_and_iterators_7",
+      "generators_and_iterators_27",
+      "generators_and_iterators_18",
+      "generators_and_iterators_12",
+      "generators_and_iterators_16",
+      "generators_and_iterators_1",
+      "generators_and_iterators_21",
+      "generators_and_iterators_8",
+      "generators_and_iterators_4",
+      "http_web_20",
+      "http_web_3",
+      "http_web_22",
+      "http_web_19",
+      "http_web_14",
+      "http_web_10",
+      "http_web_23",
+      "http_web_17",
+      "http_web_12",
+      "inheritance_12",
+      "logging_module_17",
+      "logging_module_3",
+      "logging_module_11",
+      "logging_module_19",
+      "object_identity_10",
+      "object_identity_19",
+      "object_identity_21",
+      "object_identity_22",
+      "object_identity_27",
+      "object_identity_25",
+      "pathlib_module_4",
+      "pathlib_module_2",
+      "pathlib_module_3",
+      "pathlib_module_19",
+      "pathlib_module_20",
+      "pathlib_module_13",
+      "pathlib_module_14",
+      "primitive_data_types_22",
+      "primitive_data_types_2",
+      "primitive_data_types_21",
+      "primitive_data_types_16",
+      "primitive_data_types_11",
+      "primitive_data_types_8",
+      "primitive_data_types_23",
+      "primitive_data_types_6",
+      "random_module_4",
+      "random_module_17",
+      "random_module_2",
+      "random_module_7",
+      "random_module_21",
+      "random_module_5",
+      "random_module_18",
+      "random_module_16",
+      "random_module_15",
+      "random_module_19",
+      "sorting_18",
+      "sorting_20",
+      "sorting_1",
+      "sorting_2",
+      "sorting_10",
+      "sorting_11",
+      "sorting_14",
+      "typing_19",
+      "typing_9",
+      "typing_3",
+      "typing_18",
+      "typing_10",
+      "typing_16",
+      "typing_20",
+      "typing_14"
+    ],
+    "val": [
+      "compound_data_types_14",
+      "compound_data_types_11",
+      "compound_data_types_5",
+      "compound_data_types_20",
+      "compound_data_types_25",
+      "concurrency_3",
+      "concurrency_11",
+      "concurrency_5",
+      "data_structure_14",
+      "data_structure_7",
+      "data_structure_3",
+      "datetime_module_10",
+      "datetime_module_6",
+      "datetime_module_13",
+      "decorator_4",
+      "decorator_8",
+      "decorator_7",
+      "decorator_11",
+      "design_pattern_7",
+      "error_handling_5",
+      "error_handling_12",
+      "file_formats_4",
+      "file_formats_10",
+      "file_formats_13",
+      "function_argument_2",
+      "function_argument_18",
+      "function_argument_13",
+      "function_argument_7",
+      "functional_programming_3",
+      "functional_programming_15",
+      "functional_programming_12",
+      "generators_and_iterators_20",
+      "generators_and_iterators_29",
+      "generators_and_iterators_26",
+      "generators_and_iterators_3",
+      "generators_and_iterators_13",
+      "http_web_13",
+      "http_web_4",
+      "http_web_2",
+      "http_web_11",
+      "logging_module_20",
+      "logging_module_13",
+      "object_identity_20",
+      "object_identity_5",
+      "object_identity_26",
+      "pathlib_module_1",
+      "pathlib_module_6",
+      "primitive_data_types_14",
+      "primitive_data_types_17",
+      "primitive_data_types_10",
+      "random_module_11",
+      "random_module_1",
+      "random_module_13",
+      "random_module_9",
+      "sorting_16",
+      "sorting_13",
+      "sorting_5",
+      "sorting_19",
+      "typing_17",
+      "typing_4",
+      "typing_12"
+    ],
+    "test": [
+      "compound_data_types_6",
+      "compound_data_types_7",
+      "compound_data_types_17",
+      "compound_data_types_24",
+      "compound_data_types_2",
+      "compound_data_types_3",
+      "compound_data_types_13",
+      "compound_data_types_26",
+      "concurrency_18",
+      "concurrency_19",
+      "concurrency_22",
+      "concurrency_20",
+      "data_structure_12",
+      "data_structure_10",
+      "data_structure_8",
+      "data_structure_6",
+      "data_structure_17",
+      "datetime_module_24",
+      "datetime_module_9",
+      "datetime_module_15",
+      "decorator_17",
+      "decorator_5",
+      "decorator_21",
+      "decorator_2",
+      "decorator_14",
+      "decorator_15",
+      "design_pattern_20",
+      "design_pattern_22",
+      "error_handling_2",
+      "error_handling_16",
+      "error_handling_9",
+      "file_formats_9",
+      "file_formats_6",
+      "file_formats_3",
+      "file_formats_7",
+      "file_formats_11",
+      "function_argument_1",
+      "function_argument_10",
+      "function_argument_14",
+      "function_argument_19",
+      "function_argument_6",
+      "function_argument_8",
+      "functional_programming_9",
+      "functional_programming_2",
+      "functional_programming_17",
+      "functional_programming_10",
+      "functional_programming_8",
+      "generators_and_iterators_10",
+      "generators_and_iterators_23",
+      "generators_and_iterators_9",
+      "generators_and_iterators_2",
+      "generators_and_iterators_17",
+      "generators_and_iterators_14",
+      "generators_and_iterators_19",
+      "http_web_25",
+      "http_web_5",
+      "http_web_6",
+      "http_web_1",
+      "http_web_24",
+      "http_web_21",
+      "logging_module_1",
+      "logging_module_18",
+      "logging_module_15",
+      "object_identity_9",
+      "object_identity_29",
+      "object_identity_23",
+      "object_identity_18",
+      "pathlib_module_5",
+      "pathlib_module_7",
+      "pathlib_module_18",
+      "pathlib_module_15",
+      "primitive_data_types_18",
+      "primitive_data_types_3",
+      "primitive_data_types_1",
+      "primitive_data_types_19",
+      "random_module_10",
+      "random_module_3",
+      "random_module_14",
+      "random_module_12",
+      "random_module_8",
+      "random_module_6",
+      "random_module_20",
+      "sorting_17",
+      "sorting_4",
+      "sorting_12",
+      "sorting_15",
+      "typing_8",
+      "typing_15",
+      "typing_11",
+      "typing_2",
+      "typing_1"
+    ]
+  },
+  "pilot": [
+    "compound_data_types_19",
+    "concurrency_21",
+    "concurrency_10",
+    "data_structure_13",
+    "datetime_module_1",
+    "datetime_module_5",
+    "decorator_13",
+    "design_pattern_21",
+    "design_pattern_15",
+    "design_pattern_2",
+    "error_handling_11",
+    "error_handling_10",
+    "error_handling_13",
+    "file_formats_8",
+    "file_formats_12",
+    "function_argument_12",
+    "functional_programming_5",
+    "functional_programming_1",
+    "generators_and_iterators_6",
+    "generators_and_iterators_15",
+    "generators_and_iterators_7",
+    "generators_and_iterators_16",
+    "generators_and_iterators_1",
+    "generators_and_iterators_8",
+    "http_web_19",
+    "inheritance_12",
+    "logging_module_17",
+    "logging_module_3",
+    "logging_module_11",
+    "object_identity_21",
+    "object_identity_22",
+    "object_identity_25",
+    "primitive_data_types_22",
+    "primitive_data_types_21",
+    "random_module_2",
+    "random_module_7",
+    "random_module_21",
+    "random_module_16",
+    "typing_9",
+    "typing_16"
+  ],
+  "groups": {
+    "compound_data_types_1": "compound_data_types_1",
+    "compound_data_types_10": "compound_data_types_10",
+    "compound_data_types_11": "compound_data_types_11",
+    "compound_data_types_12": "compound_data_types_12",
+    "compound_data_types_13": "compound_data_types_13",
+    "compound_data_types_14": "compound_data_types_14",
+    "compound_data_types_15": "compound_data_types_14",
+    "compound_data_types_16": "compound_data_types_16",
+    "compound_data_types_17": "compound_data_types_17",
+    "compound_data_types_18": "compound_data_types_18",
+    "compound_data_types_19": "compound_data_types_19",
+    "compound_data_types_2": "compound_data_types_2",
+    "compound_data_types_20": "compound_data_types_20",
+    "compound_data_types_21": "compound_data_types_21",
+    "compound_data_types_22": "compound_data_types_22",
+    "compound_data_types_23": "compound_data_types_23",
+    "compound_data_types_24": "compound_data_types_24",
+    "compound_data_types_25": "compound_data_types_25",
+    "compound_data_types_26": "compound_data_types_26",
+    "compound_data_types_27": "compound_data_types_27",
+    "compound_data_types_3": "compound_data_types_3",
+    "compound_data_types_4": "compound_data_types_4",
+    "compound_data_types_5": "compound_data_types_5",
+    "compound_data_types_6": "compound_data_types_6",
+    "compound_data_types_7": "compound_data_types_7",
+    "compound_data_types_8": "compound_data_types_8",
+    "compound_data_types_9": "compound_data_types_9",
+    "concurrency_1": "concurrency_1",
+    "concurrency_10": "concurrency_10",
+    "concurrency_11": "concurrency_11",
+    "concurrency_12": "concurrency_11",
+    "concurrency_13": "concurrency_11",
+    "concurrency_15": "concurrency_15",
+    "concurrency_16": "concurrency_16",
+    "concurrency_17": "concurrency_17",
+    "concurrency_18": "concurrency_18",
+    "concurrency_19": "concurrency_19",
+    "concurrency_2": "concurrency_1",
+    "concurrency_20": "concurrency_20",
+    "concurrency_21": "concurrency_21",
+    "concurrency_22": "concurrency_22",
+    "concurrency_3": "concurrency_3",
+    "concurrency_4": "concurrency_3",
+    "concurrency_5": "concurrency_5",
+    "concurrency_6": "concurrency_5",
+    "concurrency_7": "concurrency_7",
+    "concurrency_8": "concurrency_7",
+    "concurrency_9": "concurrency_10",
+    "data_structure_1": "data_structure_1",
+    "data_structure_10": "data_structure_10",
+    "data_structure_11": "data_structure_10",
+    "data_structure_12": "data_structure_12",
+    "data_structure_13": "data_structure_13",
+    "data_structure_14": "data_structure_14",
+    "data_structure_15": "data_structure_14",
+    "data_structure_16": "data_structure_16",
+    "data_structure_17": "data_structure_17",
+    "data_structure_18": "data_structure_18",
+    "data_structure_19": "data_structure_19",
+    "data_structure_2": "data_structure_1",
+    "data_structure_21": "data_structure_21",
+    "data_structure_22": "data_structure_22",
+    "data_structure_3": "data_structure_3",
+    "data_structure_4": "data_structure_3",
+    "data_structure_5": "data_structure_3",
+    "data_structure_6": "data_structure_6",
+    "data_structure_7": "data_structure_7",
+    "data_structure_8": "data_structure_8",
+    "data_structure_9": "data_structure_10",
+    "datetime_module_1": "datetime_module_1",
+    "datetime_module_10": "datetime_module_10",
+    "datetime_module_11": "datetime_module_11",
+    "datetime_module_12": "datetime_module_12",
+    "datetime_module_13": "datetime_module_13",
+    "datetime_module_14": "datetime_module_14",
+    "datetime_module_15": "datetime_module_15",
+    "datetime_module_17": "datetime_module_17",
+    "datetime_module_2": "datetime_module_1",
+    "datetime_module_22": "datetime_module_1",
+    "datetime_module_23": "datetime_module_10",
+    "datetime_module_24": "datetime_module_24",
+    "datetime_module_3": "datetime_module_1",
+    "datetime_module_4": "datetime_module_4",
+    "datetime_module_5": "datetime_module_5",
+    "datetime_module_6": "datetime_module_6",
+    "datetime_module_7": "datetime_module_10",
+    "datetime_module_8": "datetime_module_6",
+    "datetime_module_9": "datetime_module_9",
+    "decorator_1": "decorator_1",
+    "decorator_10": "decorator_10",
+    "decorator_11": "decorator_11",
+    "decorator_12": "decorator_12",
+    "decorator_13": "decorator_13",
+    "decorator_14": "decorator_14",
+    "decorator_15": "decorator_15",
+    "decorator_16": "decorator_15",
+    "decorator_17": "decorator_17",
+    "decorator_18": "decorator_18",
+    "decorator_19": "decorator_19",
+    "decorator_2": "decorator_2",
+    "decorator_20": "decorator_20",
+    "decorator_21": "decorator_21",
+    "decorator_3": "decorator_3",
+    "decorator_4": "decorator_4",
+    "decorator_5": "decorator_5",
+    "decorator_6": "decorator_6",
+    "decorator_7": "decorator_7",
+    "decorator_8": "decorator_8",
+    "decorator_9": "decorator_9",
+    "design_pattern_15": "design_pattern_15",
+    "design_pattern_2": "design_pattern_2",
+    "design_pattern_20": "design_pattern_20",
+    "design_pattern_21": "design_pattern_21",
+    "design_pattern_22": "design_pattern_22",
+    "design_pattern_7": "design_pattern_7",
+    "error_handling_10": "error_handling_10",
+    "error_handling_11": "error_handling_11",
+    "error_handling_12": "error_handling_12",
+    "error_handling_13": "error_handling_13",
+    "error_handling_14": "error_handling_14",
+    "error_handling_16": "error_handling_16",
+    "error_handling_17": "error_handling_16",
+    "error_handling_2": "error_handling_2",
+    "error_handling_3": "error_handling_2",
+    "error_handling_5": "error_handling_5",
+    "error_handling_6": "error_handling_5",
+    "error_handling_9": "error_handling_9",
+    "file_formats_1": "file_formats_1",
+    "file_formats_10": "file_formats_10",
+    "file_formats_11": "file_formats_11",
+    "file_formats_12": "file_formats_12",
+    "file_formats_13": "file_formats_13",
+    "file_formats_14": "file_formats_14",
+    "file_formats_15": "file_formats_15",
+    "file_formats_18": "file_formats_18",
+    "file_formats_19": "file_formats_19",
+    "file_formats_2": "file_formats_2",
+    "file_formats_20": "file_formats_20",
+    "file_formats_3": "file_formats_3",
+    "file_formats_4": "file_formats_4",
+    "file_formats_5": "file_formats_5",
+    "file_formats_6": "file_formats_6",
+    "file_formats_7": "file_formats_7",
+    "file_formats_8": "file_formats_8",
+    "file_formats_9": "file_formats_9",
+    "function_argument_1": "function_argument_1",
+    "function_argument_10": "function_argument_10",
+    "function_argument_11": "function_argument_11",
+    "function_argument_12": "function_argument_12",
+    "function_argument_13": "function_argument_13",
+    "function_argument_14": "function_argument_14",
+    "function_argument_15": "function_argument_15",
+    "function_argument_16": "function_argument_16",
+    "function_argument_17": "function_argument_17",
+    "function_argument_18": "function_argument_18",
+    "function_argument_19": "function_argument_19",
+    "function_argument_2": "function_argument_2",
+    "function_argument_20": "function_argument_20",
+    "function_argument_3": "function_argument_1",
+    "function_argument_4": "function_argument_4",
+    "function_argument_5": "function_argument_5",
+    "function_argument_6": "function_argument_6",
+    "function_argument_7": "function_argument_7",
+    "function_argument_8": "function_argument_8",
+    "function_argument_9": "function_argument_8",
+    "functional_programming_1": "functional_programming_1",
+    "functional_programming_10": "functional_programming_10",
+    "functional_programming_11": "functional_programming_11",
+    "functional_programming_12": "functional_programming_12",
+    "functional_programming_13": "functional_programming_13",
+    "functional_programming_14": "functional_programming_1",
+    "functional_programming_15": "functional_programming_15",
+    "functional_programming_16": "functional_programming_15",
+    "functional_programming_17": "functional_programming_17",
+    "functional_programming_18": "functional_programming_17",
+    "functional_programming_19": "functional_programming_19",
+    "functional_programming_2": "functional_programming_2",
+    "functional_programming_20": "functional_programming_19",
+    "functional_programming_21": "functional_programming_21",
+    "functional_programming_22": "functional_programming_22",
+    "functional_programming_23": "functional_programming_22",
+    "functional_programming_24": "functional_programming_22",
+    "functional_programming_3": "functional_programming_3",
+    "functional_programming_5": "functional_programming_5",
+    "functional_programming_7": "functional_programming_7",
+    "functional_programming_8": "functional_programming_8",
+    "functional_programming_9": "functional_programming_9",
+    "generators_and_iterators_1": "generators_and_iterators_1",
+    "generators_and_iterators_10": "generators_and_iterators_10",
+    "generators_and_iterators_11": "generators_and_iterators_11",
+    "generators_and_iterators_12": "generators_and_iterators_12",
+    "generators_and_iterators_13": "generators_and_iterators_13",
+    "generators_and_iterators_14": "generators_and_iterators_14",
+    "generators_and_iterators_15": "generators_and_iterators_15",
+    "generators_and_iterators_16": "generators_and_iterators_16",
+    "generators_and_iterators_17": "generators_and_iterators_17",
+    "generators_and_iterators_18": "generators_and_iterators_18",
+    "generators_and_iterators_19": "generators_and_iterators_19",
+    "generators_and_iterators_2": "generators_and_iterators_2",
+    "generators_and_iterators_20": "generators_and_iterators_20",
+    "generators_and_iterators_21": "generators_and_iterators_21",
+    "generators_and_iterators_22": "generators_and_iterators_22",
+    "generators_and_iterators_23": "generators_and_iterators_23",
+    "generators_and_iterators_26": "generators_and_iterators_26",
+    "generators_and_iterators_27": "generators_and_iterators_27",
+    "generators_and_iterators_28": "generators_and_iterators_28",
+    "generators_and_iterators_29": "generators_and_iterators_29",
+    "generators_and_iterators_3": "generators_and_iterators_3",
+    "generators_and_iterators_30": "generators_and_iterators_28",
+    "generators_and_iterators_4": "generators_and_iterators_4",
+    "generators_and_iterators_5": "generators_and_iterators_2",
+    "generators_and_iterators_6": "generators_and_iterators_6",
+    "generators_and_iterators_7": "generators_and_iterators_7",
+    "generators_and_iterators_8": "generators_and_iterators_8",
+    "generators_and_iterators_9": "generators_and_iterators_9",
+    "http_web_1": "http_web_1",
+    "http_web_10": "http_web_10",
+    "http_web_11": "http_web_11",
+    "http_web_12": "http_web_12",
+    "http_web_13": "http_web_13",
+    "http_web_14": "http_web_14",
+    "http_web_17": "http_web_17",
+    "http_web_19": "http_web_19",
+    "http_web_2": "http_web_2",
+    "http_web_20": "http_web_20",
+    "http_web_21": "http_web_21",
+    "http_web_22": "http_web_22",
+    "http_web_23": "http_web_23",
+    "http_web_24": "http_web_24",
+    "http_web_25": "http_web_25",
+    "http_web_3": "http_web_3",
+    "http_web_4": "http_web_4",
+    "http_web_5": "http_web_5",
+    "http_web_6": "http_web_6",
+    "inheritance_12": "inheritance_12",
+    "logging_module_1": "logging_module_1",
+    "logging_module_11": "logging_module_11",
+    "logging_module_13": "logging_module_13",
+    "logging_module_14": "logging_module_13",
+    "logging_module_15": "logging_module_15",
+    "logging_module_17": "logging_module_17",
+    "logging_module_18": "logging_module_18",
+    "logging_module_19": "logging_module_19",
+    "logging_module_2": "logging_module_1",
+    "logging_module_20": "logging_module_20",
+    "logging_module_3": "logging_module_3",
+    "logging_module_4": "logging_module_3",
+    "object_identity_10": "object_identity_10",
+    "object_identity_18": "object_identity_18",
+    "object_identity_19": "object_identity_19",
+    "object_identity_20": "object_identity_20",
+    "object_identity_21": "object_identity_21",
+    "object_identity_22": "object_identity_22",
+    "object_identity_23": "object_identity_23",
+    "object_identity_24": "object_identity_23",
+    "object_identity_25": "object_identity_25",
+    "object_identity_26": "object_identity_26",
+    "object_identity_27": "object_identity_27",
+    "object_identity_29": "object_identity_29",
+    "object_identity_5": "object_identity_5",
+    "object_identity_6": "object_identity_5",
+    "object_identity_7": "object_identity_5",
+    "object_identity_8": "object_identity_5",
+    "object_identity_9": "object_identity_9",
+    "pathlib_module_1": "pathlib_module_1",
+    "pathlib_module_13": "pathlib_module_13",
+    "pathlib_module_14": "pathlib_module_14",
+    "pathlib_module_15": "pathlib_module_15",
+    "pathlib_module_18": "pathlib_module_18",
+    "pathlib_module_19": "pathlib_module_19",
+    "pathlib_module_2": "pathlib_module_2",
+    "pathlib_module_20": "pathlib_module_20",
+    "pathlib_module_3": "pathlib_module_3",
+    "pathlib_module_4": "pathlib_module_4",
+    "pathlib_module_5": "pathlib_module_5",
+    "pathlib_module_6": "pathlib_module_6",
+    "pathlib_module_7": "pathlib_module_7",
+    "primitive_data_types_1": "primitive_data_types_1",
+    "primitive_data_types_10": "primitive_data_types_10",
+    "primitive_data_types_11": "primitive_data_types_11",
+    "primitive_data_types_12": "primitive_data_types_11",
+    "primitive_data_types_13": "primitive_data_types_11",
+    "primitive_data_types_14": "primitive_data_types_14",
+    "primitive_data_types_15": "primitive_data_types_14",
+    "primitive_data_types_16": "primitive_data_types_16",
+    "primitive_data_types_17": "primitive_data_types_17",
+    "primitive_data_types_18": "primitive_data_types_18",
+    "primitive_data_types_19": "primitive_data_types_19",
+    "primitive_data_types_2": "primitive_data_types_2",
+    "primitive_data_types_21": "primitive_data_types_21",
+    "primitive_data_types_22": "primitive_data_types_22",
+    "primitive_data_types_23": "primitive_data_types_23",
+    "primitive_data_types_3": "primitive_data_types_3",
+    "primitive_data_types_4": "primitive_data_types_3",
+    "primitive_data_types_5": "primitive_data_types_3",
+    "primitive_data_types_6": "primitive_data_types_6",
+    "primitive_data_types_7": "primitive_data_types_6",
+    "primitive_data_types_8": "primitive_data_types_8",
+    "primitive_data_types_9": "primitive_data_types_8",
+    "random_module_1": "random_module_1",
+    "random_module_10": "random_module_10",
+    "random_module_11": "random_module_11",
+    "random_module_12": "random_module_12",
+    "random_module_13": "random_module_13",
+    "random_module_14": "random_module_14",
+    "random_module_15": "random_module_15",
+    "random_module_16": "random_module_16",
+    "random_module_17": "random_module_17",
+    "random_module_18": "random_module_18",
+    "random_module_19": "random_module_19",
+    "random_module_2": "random_module_2",
+    "random_module_20": "random_module_20",
+    "random_module_21": "random_module_21",
+    "random_module_3": "random_module_3",
+    "random_module_4": "random_module_4",
+    "random_module_5": "random_module_5",
+    "random_module_6": "random_module_6",
+    "random_module_7": "random_module_7",
+    "random_module_8": "random_module_8",
+    "random_module_9": "random_module_9",
+    "sorting_1": "sorting_1",
+    "sorting_10": "sorting_10",
+    "sorting_11": "sorting_11",
+    "sorting_12": "sorting_12",
+    "sorting_13": "sorting_13",
+    "sorting_14": "sorting_14",
+    "sorting_15": "sorting_15",
+    "sorting_16": "sorting_16",
+    "sorting_17": "sorting_17",
+    "sorting_18": "sorting_18",
+    "sorting_19": "sorting_19",
+    "sorting_2": "sorting_2",
+    "sorting_20": "sorting_20",
+    "sorting_3": "sorting_1",
+    "sorting_4": "sorting_4",
+    "sorting_5": "sorting_5",
+    "sorting_6": "sorting_5",
+    "sorting_7": "sorting_5",
+    "sorting_8": "sorting_10",
+    "sorting_9": "sorting_10",
+    "typing_1": "typing_1",
+    "typing_10": "typing_10",
+    "typing_11": "typing_11",
+    "typing_12": "typing_12",
+    "typing_13": "typing_12",
+    "typing_14": "typing_14",
+    "typing_15": "typing_15",
+    "typing_16": "typing_16",
+    "typing_17": "typing_17",
+    "typing_18": "typing_18",
+    "typing_19": "typing_19",
+    "typing_2": "typing_2",
+    "typing_20": "typing_20",
+    "typing_3": "typing_3",
+    "typing_4": "typing_4",
+    "typing_5": "typing_4",
+    "typing_8": "typing_8",
+    "typing_9": "typing_9"
+  },
+  "split_strata": {
+    "train": {
+      "compound data types|c1": 11,
+      "compound data types|c2": 1,
+      "compound data types|c3": 1,
+      "concurrency|c3": 7,
+      "data structure|c1": 1,
+      "data structure|c2": 5,
+      "data structure|c3": 1,
+      "datetime_module|c1": 4,
+      "datetime_module|c2": 3,
+      "decorator|c2": 2,
+      "decorator|c3": 8,
+      "design_pattern|c3": 3,
+      "error handling|c1": 2,
+      "error handling|c2": 2,
+      "file_formats|c1": 3,
+      "file_formats|c2": 6,
+      "file_formats|c3": 1,
+      "function argument|c2": 5,
+      "function argument|c3": 3,
+      "functional programming|c1": 1,
+      "functional programming|c2": 5,
+      "functional programming|c3": 2,
+      "generators_and_iterators|c1": 3,
+      "generators_and_iterators|c2": 5,
+      "generators_and_iterators|c3": 6,
+      "http_web|c1": 5,
+      "http_web|c2": 4,
+      "inheritance|c2": 1,
+      "logging_module|c2": 2,
+      "logging_module|c3": 2,
+      "object identity|c1": 2,
+      "object identity|c2": 2,
+      "object identity|c3": 2,
+      "pathlib_module|c1": 3,
+      "pathlib_module|c2": 2,
+      "pathlib_module|c3": 2,
+      "primitive data types|c1": 6,
+      "primitive data types|c2": 2,
+      "random module|c1": 5,
+      "random module|c2": 3,
+      "random module|c3": 2,
+      "sorting and slicing|c1": 1,
+      "sorting and slicing|c2": 4,
+      "sorting and slicing|c3": 2,
+      "typing|c1": 2,
+      "typing|c2": 6
+    },
+    "val": {
+      "compound data types|c1": 4,
+      "compound data types|c2": 1,
+      "concurrency|c3": 3,
+      "data structure|c2": 2,
+      "data structure|c3": 1,
+      "datetime_module|c1": 2,
+      "datetime_module|c2": 1,
+      "decorator|c3": 4,
+      "design_pattern|c3": 1,
+      "error handling|c1": 1,
+      "error handling|c3": 1,
+      "file_formats|c1": 1,
+      "file_formats|c2": 2,
+      "function argument|c1": 1,
+      "function argument|c2": 2,
+      "function argument|c3": 1,
+      "functional programming|c2": 2,
+      "functional programming|c3": 1,
+      "generators_and_iterators|c1": 1,
+      "generators_and_iterators|c2": 2,
+      "generators_and_iterators|c3": 2,
+      "http_web|c1": 3,
+      "http_web|c2": 1,
+      "logging_module|c1": 1,
+      "logging_module|c3": 1,
+      "object identity|c1": 1,
+      "object identity|c2": 1,
+      "object identity|c3": 1,
+      "pathlib_module|c1": 1,
+      "pathlib_module|c2": 1,
+      "primitive data types|c1": 3,
+      "random module|c1": 2,
+      "random module|c2": 2,
+      "sorting and slicing|c1": 1,
+      "sorting and slicing|c2": 1,
+      "sorting and slicing|c3": 2,
+      "typing|c2": 2,
+      "typing|c3": 1
+    },
+    "test": {
+      "compound data types|c1": 6,
+      "compound data types|c2": 2,
+      "concurrency|c3": 4,
+      "data structure|c1": 1,
+      "data structure|c2": 3,
+      "data structure|c3": 1,
+      "datetime_module|c1": 2,
+      "datetime_module|c2": 1,
+      "decorator|c2": 1,
+      "decorator|c3": 5,
+      "design_pattern|c3": 2,
+      "error handling|c1": 2,
+      "error handling|c3": 1,
+      "file_formats|c1": 1,
+      "file_formats|c2": 4,
+      "function argument|c1": 1,
+      "function argument|c2": 3,
+      "function argument|c3": 2,
+      "functional programming|c2": 3,
+      "functional programming|c3": 2,
+      "generators_and_iterators|c1": 1,
+      "generators_and_iterators|c2": 3,
+      "generators_and_iterators|c3": 3,
+      "http_web|c1": 4,
+      "http_web|c2": 2,
+      "logging_module|c1": 1,
+      "logging_module|c2": 1,
+      "logging_module|c3": 1,
+      "object identity|c1": 1,
+      "object identity|c2": 2,
+      "object identity|c3": 1,
+      "pathlib_module|c1": 1,
+      "pathlib_module|c2": 2,
+      "pathlib_module|c3": 1,
+      "primitive data types|c1": 4,
+      "random module|c1": 3,
+      "random module|c2": 3,
+      "random module|c3": 1,
+      "sorting and slicing|c1": 1,
+      "sorting and slicing|c2": 2,
+      "sorting and slicing|c3": 1,
+      "typing|c1": 1,
+      "typing|c2": 4
+    }
+  },
+  "excluded_counts": {
+    "object type 'class' outside scope": 228,
+    "audited reference exclusion": 5,
+    "canonical entry point missing or ambiguous": 11,
+    "near-duplicate": 55
+  },
+  "excluded": [
+    {
+      "task_id": "composition_1",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_2",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_3",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_4",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_5",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_6",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_7",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_8",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_9",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_10",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_11",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_12",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_13",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_14",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_15",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_16",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_17",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_18",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_19",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_20",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_21",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_22",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_23",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_24",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_25",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_26",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "composition_27",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "concurrency_14",
+      "reason": "audited reference exclusion",
+      "detail": "source test list contains an empty test case {} that no solution can pass"
+    },
+    {
+      "task_id": "data_structure_20",
+      "reason": "audited reference exclusion",
+      "detail": "tests read a file on the dataset author's machine (/Users/dish/...)"
+    },
+    {
+      "task_id": "dataclass_1",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_2",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_3",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_4",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_5",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_6",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_7",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_8",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_9",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_10",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_11",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_12",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_13",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_14",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_15",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_16",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_17",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_18",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_19",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_20",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_21",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_22",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_23",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "dataclass_24",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "datetime_module_16",
+      "reason": "audited reference exclusion",
+      "detail": "test asserts timestamp(2023-01-01 00:00 local) > 1672531200; false when the grader runs in UTC"
+    },
+    {
+      "task_id": "datetime_module_18",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "datetime_module_19",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "datetime_module_20",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "datetime_module_21",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_1",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_3",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_4",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_5",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "design_pattern_6",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "design_pattern_8",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "design_pattern_9",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "design_pattern_10",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "design_pattern_11",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_12",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_13",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_14",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_16",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_17",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_18",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_19",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_23",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "design_pattern_24",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "design_pattern_25",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_26",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_27",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_28",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "design_pattern_29",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "design_pattern_30",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "design_pattern_31",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_32",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "design_pattern_33",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "error_handling_1",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "error_handling_4",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "error_handling_7",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "error_handling_8",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "error_handling_15",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "error_handling_18",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "error_handling_19",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "error_handling_20",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "file_formats_16",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "file_formats_17",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "functional_programming_4",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "functional_programming_6",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_24",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_25",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_31",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_32",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_33",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_34",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "http_web_7",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "http_web_8",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "http_web_9",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "http_web_15",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "http_web_16",
+      "reason": "audited reference exclusion",
+      "detail": "tests need internet access (httpbin.org); the grading container has no network"
+    },
+    {
+      "task_id": "http_web_18",
+      "reason": "audited reference exclusion",
+      "detail": "tests need internet access (httpbin.org); the grading container has no network"
+    },
+    {
+      "task_id": "http_web_26",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_1",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_2",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_3",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_4",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_5",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_6",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_7",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_8",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_9",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_10",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_11",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_13",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_14",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_15",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_16",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_17",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_18",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_19",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "inheritance_20",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "logging_module_5",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "logging_module_6",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "logging_module_7",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "logging_module_8",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "logging_module_9",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "logging_module_10",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "logging_module_12",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "logging_module_16",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "logging_module_21",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "object_identity_1",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "object_identity_2",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "object_identity_3",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "object_identity_4",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "object_identity_11",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "object_identity_12",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "object_identity_13",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "object_identity_14",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "object_identity_15",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "object_identity_16",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "object_identity_17",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "object_identity_28",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_1",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_2",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_3",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_4",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_5",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_6",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_7",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_8",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_9",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_10",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_11",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_12",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_13",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_14",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_15",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_16",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_17",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_18",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_19",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_20",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_21",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_22",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_23",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_24",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_25",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_26",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_27",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_28",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_29",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_30",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_31",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_32",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_33",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_34",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_35",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_36",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_37",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_38",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_39",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_40",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_41",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_42",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_43",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_44",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_45",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_46",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_47",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_48",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_8",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_9",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_10",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_11",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_12",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_16",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_17",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_20",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_1",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_2",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_3",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_4",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_5",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_6",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_7",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_8",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_9",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_10",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_11",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_12",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_13",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_14",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_15",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_16",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_17",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_18",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_19",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_20",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_21",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_22",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_23",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_24",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_25",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_26",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_27",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_28",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_29",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_30",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_31",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_32",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_33",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_34",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_35",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "pythonic_classes_36",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "typing_6",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "typing_7",
+      "reason": "object type 'class' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_15",
+      "reason": "near-duplicate",
+      "representative": "compound_data_types_14"
+    },
+    {
+      "task_id": "concurrency_12",
+      "reason": "near-duplicate",
+      "representative": "concurrency_11"
+    },
+    {
+      "task_id": "concurrency_13",
+      "reason": "near-duplicate",
+      "representative": "concurrency_11"
+    },
+    {
+      "task_id": "concurrency_2",
+      "reason": "near-duplicate",
+      "representative": "concurrency_1"
+    },
+    {
+      "task_id": "concurrency_4",
+      "reason": "near-duplicate",
+      "representative": "concurrency_3"
+    },
+    {
+      "task_id": "concurrency_6",
+      "reason": "near-duplicate",
+      "representative": "concurrency_5"
+    },
+    {
+      "task_id": "concurrency_8",
+      "reason": "near-duplicate",
+      "representative": "concurrency_7"
+    },
+    {
+      "task_id": "concurrency_9",
+      "reason": "near-duplicate",
+      "representative": "concurrency_10"
+    },
+    {
+      "task_id": "data_structure_11",
+      "reason": "near-duplicate",
+      "representative": "data_structure_10"
+    },
+    {
+      "task_id": "data_structure_15",
+      "reason": "near-duplicate",
+      "representative": "data_structure_14"
+    },
+    {
+      "task_id": "data_structure_2",
+      "reason": "near-duplicate",
+      "representative": "data_structure_1"
+    },
+    {
+      "task_id": "data_structure_4",
+      "reason": "near-duplicate",
+      "representative": "data_structure_3"
+    },
+    {
+      "task_id": "data_structure_5",
+      "reason": "near-duplicate",
+      "representative": "data_structure_3"
+    },
+    {
+      "task_id": "data_structure_9",
+      "reason": "near-duplicate",
+      "representative": "data_structure_10"
+    },
+    {
+      "task_id": "datetime_module_2",
+      "reason": "near-duplicate",
+      "representative": "datetime_module_1"
+    },
+    {
+      "task_id": "datetime_module_22",
+      "reason": "near-duplicate",
+      "representative": "datetime_module_1"
+    },
+    {
+      "task_id": "datetime_module_23",
+      "reason": "near-duplicate",
+      "representative": "datetime_module_10"
+    },
+    {
+      "task_id": "datetime_module_3",
+      "reason": "near-duplicate",
+      "representative": "datetime_module_1"
+    },
+    {
+      "task_id": "datetime_module_7",
+      "reason": "near-duplicate",
+      "representative": "datetime_module_10"
+    },
+    {
+      "task_id": "datetime_module_8",
+      "reason": "near-duplicate",
+      "representative": "datetime_module_6"
+    },
+    {
+      "task_id": "decorator_16",
+      "reason": "near-duplicate",
+      "representative": "decorator_15"
+    },
+    {
+      "task_id": "error_handling_17",
+      "reason": "near-duplicate",
+      "representative": "error_handling_16"
+    },
+    {
+      "task_id": "error_handling_3",
+      "reason": "near-duplicate",
+      "representative": "error_handling_2"
+    },
+    {
+      "task_id": "error_handling_6",
+      "reason": "near-duplicate",
+      "representative": "error_handling_5"
+    },
+    {
+      "task_id": "function_argument_3",
+      "reason": "near-duplicate",
+      "representative": "function_argument_1"
+    },
+    {
+      "task_id": "function_argument_9",
+      "reason": "near-duplicate",
+      "representative": "function_argument_8"
+    },
+    {
+      "task_id": "functional_programming_14",
+      "reason": "near-duplicate",
+      "representative": "functional_programming_1"
+    },
+    {
+      "task_id": "functional_programming_16",
+      "reason": "near-duplicate",
+      "representative": "functional_programming_15"
+    },
+    {
+      "task_id": "functional_programming_18",
+      "reason": "near-duplicate",
+      "representative": "functional_programming_17"
+    },
+    {
+      "task_id": "functional_programming_20",
+      "reason": "near-duplicate",
+      "representative": "functional_programming_19"
+    },
+    {
+      "task_id": "functional_programming_23",
+      "reason": "near-duplicate",
+      "representative": "functional_programming_22"
+    },
+    {
+      "task_id": "functional_programming_24",
+      "reason": "near-duplicate",
+      "representative": "functional_programming_22"
+    },
+    {
+      "task_id": "generators_and_iterators_30",
+      "reason": "near-duplicate",
+      "representative": "generators_and_iterators_28"
+    },
+    {
+      "task_id": "generators_and_iterators_5",
+      "reason": "near-duplicate",
+      "representative": "generators_and_iterators_2"
+    },
+    {
+      "task_id": "logging_module_14",
+      "reason": "near-duplicate",
+      "representative": "logging_module_13"
+    },
+    {
+      "task_id": "logging_module_2",
+      "reason": "near-duplicate",
+      "representative": "logging_module_1"
+    },
+    {
+      "task_id": "logging_module_4",
+      "reason": "near-duplicate",
+      "representative": "logging_module_3"
+    },
+    {
+      "task_id": "object_identity_24",
+      "reason": "near-duplicate",
+      "representative": "object_identity_23"
+    },
+    {
+      "task_id": "object_identity_6",
+      "reason": "near-duplicate",
+      "representative": "object_identity_5"
+    },
+    {
+      "task_id": "object_identity_7",
+      "reason": "near-duplicate",
+      "representative": "object_identity_5"
+    },
+    {
+      "task_id": "object_identity_8",
+      "reason": "near-duplicate",
+      "representative": "object_identity_5"
+    },
+    {
+      "task_id": "primitive_data_types_12",
+      "reason": "near-duplicate",
+      "representative": "primitive_data_types_11"
+    },
+    {
+      "task_id": "primitive_data_types_13",
+      "reason": "near-duplicate",
+      "representative": "primitive_data_types_11"
+    },
+    {
+      "task_id": "primitive_data_types_15",
+      "reason": "near-duplicate",
+      "representative": "primitive_data_types_14"
+    },
+    {
+      "task_id": "primitive_data_types_4",
+      "reason": "near-duplicate",
+      "representative": "primitive_data_types_3"
+    },
+    {
+      "task_id": "primitive_data_types_5",
+      "reason": "near-duplicate",
+      "representative": "primitive_data_types_3"
+    },
+    {
+      "task_id": "primitive_data_types_7",
+      "reason": "near-duplicate",
+      "representative": "primitive_data_types_6"
+    },
+    {
+      "task_id": "primitive_data_types_9",
+      "reason": "near-duplicate",
+      "representative": "primitive_data_types_8"
+    },
+    {
+      "task_id": "sorting_3",
+      "reason": "near-duplicate",
+      "representative": "sorting_1"
+    },
+    {
+      "task_id": "sorting_6",
+      "reason": "near-duplicate",
+      "representative": "sorting_5"
+    },
+    {
+      "task_id": "sorting_7",
+      "reason": "near-duplicate",
+      "representative": "sorting_5"
+    },
+    {
+      "task_id": "sorting_8",
+      "reason": "near-duplicate",
+      "representative": "sorting_10"
+    },
+    {
+      "task_id": "sorting_9",
+      "reason": "near-duplicate",
+      "representative": "sorting_10"
+    },
+    {
+      "task_id": "typing_13",
+      "reason": "near-duplicate",
+      "representative": "typing_12"
+    },
+    {
+      "task_id": "typing_5",
+      "reason": "near-duplicate",
+      "representative": "typing_4"
+    }
+  ]
+}

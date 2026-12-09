@@ -1,0 +1,76 @@
+{
+  "note": "added after seeing the main results: the main protocol rerun in a world where B's responses are replaced by B2's (same problems and sample numbers); results in b2_swap/",
+  "representative": "PPO",
+  "baseline": "FixedC",
+  "primary": {
+    "method": "PPO",
+    "baseline": "FixedC",
+    "difference": 0.011868131868131855,
+    "ci_low": -0.02241758241758243,
+    "ci_high": 0.04659340659340658,
+    "oracle_gap": 0.0989010989010989,
+    "fraction_of_oracle_gap_recovered": 0.11999999999999987
+  },
+  "uniform_expected": {
+    "success_rate": 0.8500000000000001,
+    "ci_low": 0.7999999999999999,
+    "ci_high": 0.8967032967032966,
+    "diff_vs_baseline": 0.012637362637362634,
+    "diff_ci_low": -0.01923076923076924,
+    "diff_ci_high": 0.04615384615384615
+  },
+  "pruned_expected": {
+    "excluded": "FixedD",
+    "success_rate": 0.8512820512820513,
+    "ci_low": 0.7999999999999999,
+    "ci_high": 0.898901098901099,
+    "diff_vs_baseline": 0.013919413919413905,
+    "diff_ci_low": -0.013186813186813204,
+    "diff_ci_high": 0.04249084249084248,
+    "representative_minus_rule": -0.0020512820512820513,
+    "representative_minus_rule_ci_low": -0.01978021978021978,
+    "representative_minus_rule_ci_high": 0.014505494505494501,
+    "rule": "exclude the validation-worst fixed strategy, pick uniformly among the rest (expected value); added after seeing the results"
+  },
+  "resplit": {
+    "n_splits": 200,
+    "split_seeds": [
+      5001,
+      5200
+    ],
+    "representative_vs": {
+      "UniformExpected": {
+        "mean": 0.0015818681318681283,
+        "median": 0.0012637362637361593,
+        "sd": 0.0077055091904346526,
+        "p2.5": -0.011851648351648503,
+        "p97.5": 0.01574175824175832,
+        "fraction_positive": 0.575
+      },
+      "PrunedExpected": {
+        "mean": 0.002529670329670337,
+        "median": 0.002124542124542106,
+        "sd": 0.008459584490544026,
+        "p2.5": -0.01454212454212447,
+        "p97.5": 0.02139560439560424,
+        "fraction_positive": 0.585
+      }
+    },
+    "primary_difference": {
+      "mean": 0.0043758241758241724,
+      "median": 0.004175824175824176,
+      "sd": 0.014864886015611483,
+      "p2.5": -0.02462637362637363,
+      "p97.5": 0.030912087912087945,
+      "fraction_positive": 0.605
+    },
+    "oracle_gap": {
+      "mean": 0.09740659340659341,
+      "median": 0.09780219780219779,
+      "sd": 0.019091157191790983,
+      "p2.5": 0.059340659340659345,
+      "p97.5": 0.13186813186813187,
+      "fraction_positive": 1.0
+    }
+  }
+}

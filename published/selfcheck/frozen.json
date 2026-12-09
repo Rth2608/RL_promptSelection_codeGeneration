@@ -1,0 +1,6 @@
+{
+  "config": "config_selfcheck.json",
+  "sha256": "4591b1c8f65851b0d05e6820ab565a339d7324b2b72ca86f503223bcd1cac775",
+  "fixed_at_utc": "2026-12-06T14:26:35Z",
+  "fixed_before": "any input script of the experiment was generated or executed"
+}

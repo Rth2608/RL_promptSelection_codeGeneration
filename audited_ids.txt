@@ -1,0 +1,6 @@
+# Reference solutions that cannot pass in the sandboxed grader, found before any model output was generated.
+concurrency_14      # source test list contains an empty test case {} that no solution can pass
+data_structure_20   # tests read a file on the dataset author's machine (/Users/dish/...)
+datetime_module_16  # test asserts timestamp(2023-01-01 00:00 local) > 1672531200; false when the grader runs in UTC
+http_web_16         # tests need internet access (httpbin.org); the grading container has no network
+http_web_18         # tests need internet access (httpbin.org); the grading container has no network

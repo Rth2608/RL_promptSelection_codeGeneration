@@ -1,0 +1,121 @@
+{
+  "note": "Designed after seeing all earlier results (main, diagnostic probe, repair MDP). This file was fixed, and its sha256 recorded, before any input script was generated for the experiment; its results are reported whatever they are.",
+  "config_sha256": "4591b1c8f65851b0d05e6820ab565a339d7324b2b72ca86f503223bcd1cac775",
+  "probe_drafts": "samples (0, 1) of every strategy",
+  "reward_samples": "samples 2-4",
+  "feature_names": [
+    "intercept",
+    "no_steps",
+    "within_A",
+    "within_B",
+    "within_C",
+    "within_D",
+    "consensus_A",
+    "consensus_B",
+    "consensus_C",
+    "consensus_D",
+    "ok_A",
+    "ok_B",
+    "ok_C",
+    "ok_D"
+  ],
+  "representative": "EpsilonGreedy",
+  "primary": {
+    "comparison": "representative vs rule",
+    "representative_success": 0.8417582417582417,
+    "difference": -0.008058608058608056,
+    "ci_low": -0.030286935286935285,
+    "ci_high": 0.013186813186813189
+  },
+  "significant_vs_rule_bonferroni": [],
+  "baseline": "C",
+  "rule_excludes": "B",
+  "baseline_success": 0.8388278388278387,
+  "rule_success": 0.8498168498168498,
+  "uniform_success": 0.8287545787545788,
+  "oracle_success": 0.9450549450549453,
+  "sc_rule_success": 0.8455433455433455,
+  "sc_rule_vs": {
+    "rule": {
+      "difference": -0.004273504273504265,
+      "ci_low": -0.03388278388278387,
+      "ci_high": 0.020146520146520158
+    },
+    "baseline": {
+      "difference": 0.006715506715506709,
+      "ci_low": -0.04182692307692309,
+      "ci_high": 0.05281593406593403
+    }
+  },
+  "same_cost_draft_selection_success": 0.898992673992674,
+  "same_cost_draft_selection_vs_rule": {
+    "difference": 0.0491758241758242,
+    "ci_low": 0.020106837606837624,
+    "ci_high": 0.08007631257631254
+  },
+  "positive_control": {
+    "state": "P2 = mean partial score of samples 0 and 1 (uses the tests)",
+    "representative": "LinUCB",
+    "features": "P2",
+    "test_success_rate": 0.893040293040293,
+    "diff_vs_rule": 0.04322344322344323,
+    "diff_vs_rule_ci_low": 0.020512820512820516,
+    "diff_vs_rule_ci_high": 0.06666666666666667,
+    "diff_vs_rule_adj_low": 0.012454212454212453,
+    "diff_vs_rule_adj_high": 0.07545787545787547
+  },
+  "cv_best": {
+    "F1": {
+      "features": "F1",
+      "lambda": 100.0,
+      "n_problems": 212,
+      "cv_r2_B-A": -0.002477040513033213,
+      "cv_r2_C-A": 0.0050967234658229055,
+      "cv_r2_D-A": -0.0071229475555798505
+    },
+    "SC": {
+      "features": "SC",
+      "lambda": 100.0,
+      "n_problems": 212,
+      "cv_r2_B-A": 0.025494592543425565,
+      "cv_r2_C-A": 0.021223559582213336,
+      "cv_r2_D-A": 0.011581285262408647
+    },
+    "F1+SC": {
+      "features": "F1+SC",
+      "lambda": 100.0,
+      "n_problems": 212,
+      "cv_r2_B-A": 0.03395818601037237,
+      "cv_r2_C-A": 0.021821237264643134,
+      "cv_r2_D-A": 0.01206211381002853
+    }
+  },
+  "coverage": {
+    "problems": 303,
+    "with_steps": 299,
+    "script_status": {
+      "fence": 299,
+      "unparsed": 4
+    },
+    "mean_steps": 9.270903010033445,
+    "step_kinds": {
+      "ok": 19523,
+      "exception": 2345,
+      "no_definition": 222,
+      "timeout": 86
+    },
+    "all_eight_agree_on_every_step": 118,
+    "mean_within_A": 0.9255238354121886,
+    "mean_within_B": 0.8205656684015921,
+    "mean_within_C": 0.8797754563075241,
+    "mean_within_D": 0.877400004797703,
+    "mean_consensus_A": 0.8541019362556841,
+    "mean_consensus_B": 0.8100817135589907,
+    "mean_consensus_C": 0.8343933324837811,
+    "mean_consensus_D": 0.8418841888778442,
+    "mean_ok_A": 0.8868716731494618,
+    "mean_ok_B": 0.8556267831289964,
+    "mean_ok_C": 0.8852454160207948,
+    "mean_ok_D": 0.8779794775687949
+  }
+}

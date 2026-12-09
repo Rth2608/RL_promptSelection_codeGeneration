@@ -1,0 +1,23 @@
+{
+  "schema": 2,
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "chat_template_hash": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+  "config_sha256": "4591b1c8f65851b0d05e6820ab565a339d7324b2b72ca86f503223bcd1cac775",
+  "sampling": {
+    "samples_per_arm": 1,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.1,
+    "max_new_tokens": 512,
+    "seed": 20261207,
+    "note": "same sampling as config.json; one input script per problem"
+  },
+  "pad_token_id": 151643,
+  "padding_side": "left",
+  "dtype": "torch.bfloat16",
+  "device": "cuda",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.56.2"
+}

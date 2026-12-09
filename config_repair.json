@@ -1,0 +1,64 @@
+{
+  "schema": 2,
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "arms": {
+    "A": "Write the implementation directly. Respond with the code block only, without any explanation.",
+    "B": "Before coding, briefly list the boundary and special cases implied by the specification (for example empty inputs, single elements, duplicates, invalid arguments, or required exceptions) and state how each must be handled. Keep this under 120 words. Then write the implementation so that it handles them.",
+    "C": "Before coding, write a short numbered plan of the algorithm, including the data structures and standard-library modules you will use. Keep this under 120 words. Then write the implementation following the plan.",
+    "D": "Before coding, write two or three concrete example calls with the exact results the specification requires, and use them to check your approach. Keep this under 120 words. Then write the implementation so that it produces exactly those results."
+  },
+  "answer_format": "Put the complete implementation, including any imports it needs, in one ```python code block at the end of your answer. The code block must contain only the implementation: no tests, prints, or example usage.",
+  "sampling": {
+    "samples_per_arm": 3,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.1,
+    "max_new_tokens": 1024,
+    "seed": 20261206,
+    "note": "same sampling as config.json; samples_per_arm is the number of repairs generated per failed parent"
+  },
+  "repair": {
+    "parents": "level 1: every failed cached response of the main experiment (all splits). level 2: every failed level-1 repair.",
+    "levels": 2,
+    "conversation": "user: the original prompt; assistant: the original response; user: feedback + request + answer format. Level 2 appends the level-1 repair and its feedback.",
+    "feedback": "Your solution failed the hidden tests ({passed} of {total} passed): {verdict}.",
+    "verdicts": {
+      "AssertionError": "a test received a wrong result",
+      "HardTimeout": "the code exceeded the time or memory limit",
+      "KilledByResourceLimit": "the code exceeded the time or memory limit",
+      "InspectionFailure": "the code does not use a construct that the specification requires",
+      "NoCompletionError": "the answer contained no code",
+      "ExecutionError": "the code could not be run",
+      "Error": "a test raised an error",
+      "default": "a test raised {error_type}"
+    },
+    "request": "Fix the implementation so that it meets the specification.",
+    "leakage_rule": "online-judge verdict only: pass count and error category or exception name; no test inputs, expected outputs or error messages"
+  },
+  "mdp": {
+    "episode": "one problem, at most 3 submissions; reward 1 when all tests pass (episode ends), otherwise 0",
+    "horizon": 3,
+    "gamma": 0.9,
+    "actions": "A, B, C, D = a fresh response of that strategy (an unused cached response); R = repair the previous submission (one of its cached repairs). R is masked at the first submission.",
+    "state": "intercept, failures per strategy, repairs so far, pass fraction of the last submission, last submission was a repair, verdict category of the last failure (wrong output, exception, time/memory, required construct missing), submission number; optionally + F1 problem features (selected on validation)",
+    "algorithms": {
+      "QLearning": {"epsilon": [0.1, 0.2], "lr": [0.01, 0.03, 0.1]},
+      "REINFORCE": {"lr": [0.01, 0.03, 0.1]},
+      "ActorCritic": {"lr": [0.01, 0.03, 0.1], "value_lr": [0.01, 0.03]},
+      "PPO": {"lr": [0.01, 0.03, 0.1], "clip": [0.1, 0.2], "value_lr": [0.01, 0.03], "batch": 8, "updates": 4, "gae_lambda": 0.95}
+    },
+    "state_variants": ["history", "F1+history"],
+    "epochs": 50,
+    "seeds": [11, 22, 33, 44, 55],
+    "critic_check": "record max |w_V| and max eta_V * ||x||^2 on the training states",
+    "selection": "hyperparameters, representative method, and every rule baseline are chosen by the mean discounted return on the validation split; the test split is read once at the end",
+    "evaluation": "greedy policy; exact expectation over every reachable combination of cached responses and repairs",
+    "metric": "expected probability of solving within 3 submissions (primary); discounted return and submissions used (secondary)",
+    "primary": "representative learned policy vs the best fixed plan (validation-selected among the 100 open-loop action sequences a1 in ABCD, a2 and a3 in ABCDR)",
+    "secondary": ["same strategy repeated (validation-selected)", "always repair after the validation-best first strategy", "hand rule: validation-best first strategy, then regenerate with it after a time/memory verdict and repair otherwise", "random valid action (expected)", "per-problem best fixed plan (upper bound)"],
+    "interval": "paired bootstrap over problem groups, 2,000 draws, seed 602, no multiplicity correction; all four learned methods are reported",
+    "power_before_running": "from the earlier resampling multistep results on the same 91 test problems, the paired standard error was 0.37%p against a fixed sequence and 1.14%p against repetition, so the 80%-power minimum detectable differences are about 1.0%p and 3.2%p"
+  },
+  "note": "Designed after seeing the main and resampling-multistep results. This file was fixed, and its sha256 recorded, before any repair was generated; its results are reported whatever they are."
+}

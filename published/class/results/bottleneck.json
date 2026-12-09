@@ -1,0 +1,42 @@
+{
+  "note": "added after seeing the main results; nothing here changes the main selection or results",
+  "fractions": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "subsets_per_fraction": 20,
+  "subset_unit": "problem group, without replacement",
+  "configs": "F: the main experiment's selected settings; probe: selected on validation in the probe environment",
+  "probe": {
+    "state": "partial score of sample 0 for every strategy (not available in practice)",
+    "reward_samples": "samples 1-4 of every strategy",
+    "representative": "ActorCritic",
+    "probe_rule_success": 0.8608490566037735,
+    "probe_rule_vs": {
+      "rule": {
+        "difference": 0.01965408805031447,
+        "ci_low": -0.0023584905660377284,
+        "ci_high": 0.044034984276729514
+      },
+      "baseline": {
+        "difference": 0.06839622641509434,
+        "ci_low": 0.01808176100628931,
+        "ci_high": 0.12461674528301882
+      }
+    },
+    "baseline_success": 0.7924528301886793,
+    "rule_success": 0.8411949685534592,
+    "uniform_success": 0.8290094339622641,
+    "baseline": "C",
+    "rule_excludes": "B"
+  },
+  "main_state": {
+    "baseline_success": 0.7849056603773584,
+    "rule_success": 0.8377358490566036,
+    "uniform_success": 0.8235849056603773,
+    "baseline": "C",
+    "rule_excludes": "B"
+  }
+}

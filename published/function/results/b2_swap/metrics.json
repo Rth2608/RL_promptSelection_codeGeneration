@@ -1,0 +1,147 @@
+{
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "arm_labels": {
+    "A": "direct",
+    "B": "boundary cases",
+    "C": "step-by-step plan",
+    "D": "worked examples"
+  },
+  "samples_per_arm": 5,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "epochs": 6,
+  "ppo_batch_size": 8,
+  "ppo_updates_per_batch": 4,
+  "pca_dim": 16,
+  "feature_sets": {
+    "F1": 7,
+    "F2": 44,
+    "F3": 60
+  },
+  "split_counts": {
+    "train": 151,
+    "val": 61,
+    "test": 91
+  },
+  "selected": {
+    "UCB1": {},
+    "EpsilonGreedy": {
+      "epsilon": 0.2,
+      "features": "F2"
+    },
+    "LinUCB": {
+      "alpha": 0.5,
+      "features": "F2"
+    },
+    "REINFORCE": {
+      "lr": 0.01,
+      "features": "F3"
+    },
+    "ActorCritic": {
+      "lr": 0.01,
+      "value_lr": 0.03,
+      "features": "F2"
+    },
+    "PPO": {
+      "lr": 0.04,
+      "value_lr": 0.03,
+      "clip": 0.1,
+      "features": "F2"
+    }
+  },
+  "full_information": {
+    "lambda": 100.0,
+    "features": "F1"
+  },
+  "locked_before_test": {
+    "representative": "PPO",
+    "representative_setting": {
+      "lr": 0.04,
+      "value_lr": 0.03,
+      "clip": 0.1,
+      "features": "F2"
+    },
+    "baseline": "FixedC",
+    "validation": {
+      "UCB1": [
+        0.8249180327868852,
+        0.8755737704918033
+      ],
+      "EpsilonGreedy": [
+        0.8360655737704917,
+        0.8840437158469946
+      ],
+      "LinUCB": [
+        0.8459016393442622,
+        0.8863387978142077
+      ],
+      "REINFORCE": [
+        0.8308196721311475,
+        0.8859562841530055
+      ],
+      "ActorCritic": [
+        0.8419672131147541,
+        0.8913114754098361
+      ],
+      "PPO": [
+        0.8465573770491803,
+        0.8936065573770492
+      ]
+    },
+    "fixed_validation": {
+      "FixedA": 0.8295081967213115,
+      "FixedB": 0.8229508196721311,
+      "FixedC": 0.8327868852459016,
+      "FixedD": 0.8065573770491804
+    }
+  },
+  "primary": {
+    "method": "PPO",
+    "baseline": "FixedC",
+    "difference": 0.011868131868131855,
+    "ci_low": -0.02241758241758243,
+    "ci_high": 0.04659340659340658,
+    "oracle_gap": 0.0989010989010989,
+    "fraction_of_oracle_gap_recovered": 0.11999999999999987
+  },
+  "uniform_expected": {
+    "success_rate": 0.8500000000000001,
+    "ci_low": 0.7999999999999999,
+    "ci_high": 0.8967032967032966,
+    "diff_vs_baseline": 0.012637362637362634,
+    "diff_ci_low": -0.01923076923076924,
+    "diff_ci_high": 0.04615384615384615
+  },
+  "pruned_expected": {
+    "excluded": "FixedD",
+    "success_rate": 0.8512820512820513,
+    "ci_low": 0.7999999999999999,
+    "ci_high": 0.898901098901099,
+    "diff_vs_baseline": 0.013919413919413905,
+    "diff_ci_low": -0.013186813186813204,
+    "diff_ci_high": 0.04249084249084248,
+    "representative_minus_rule": -0.0020512820512820513,
+    "representative_minus_rule_ci_low": -0.01978021978021978,
+    "representative_minus_rule_ci_high": 0.014505494505494501,
+    "rule": "exclude the validation-worst fixed strategy, pick uniformly among the rest (expected value); added after seeing the results"
+  },
+  "metric": "expected all-tests-pass rate of one submission (mean over cached samples of the chosen arm)",
+  "bootstrap": {
+    "unit": "problem group (deduplication cluster)",
+    "draws": 2000,
+    "seed": 602,
+    "adjusted_draws": 100000,
+    "conditional_on": "fixed cache and trained seeds"
+  },
+  "ucb1": "context-free; each arm once, then mean + sqrt(2 log t / N_a); greedy mean at evaluation"
+}

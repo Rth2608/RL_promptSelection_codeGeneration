@@ -1,0 +1,85 @@
+{
+  "note": "added after seeing the main results; nothing here changes the main selection or results",
+  "baseline": "FixedC",
+  "rule_excludes": "FixedB",
+  "rule_success_rate": 0.8556776556776556,
+  "binary_representative": "PPO",
+  "wide_learning_rates": [
+    0.003,
+    0.01,
+    0.03,
+    0.05,
+    0.1,
+    0.3
+  ],
+  "wide_epochs": [
+    6,
+    20
+  ],
+  "wide_ridge": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "reinforce_baseline": "running mean of rewards, b += 0.05 (r - b); state-independent",
+  "critic_scaled": "Actor-Critic critic step 0.03 * 7 / (number of features); 0.03 for F1",
+  "critic_fixed_selection": {
+    "grid": "main grid with the Actor-Critic and PPO critic step scaled as above",
+    "selected": {
+      "UCB1": {},
+      "EpsilonGreedy": {
+        "epsilon": 0.05,
+        "features": "F1"
+      },
+      "LinUCB": {
+        "alpha": 1.0,
+        "features": "F1"
+      },
+      "REINFORCE": {
+        "lr": 0.05,
+        "features": "F2"
+      },
+      "ActorCritic": {
+        "lr": 0.01,
+        "value_lr": 0.004772727272727272,
+        "features": "F2"
+      },
+      "PPO": {
+        "lr": 0.04,
+        "value_lr": 0.004772727272727272,
+        "clip": 0.1,
+        "features": "F2"
+      }
+    },
+    "primary": {
+      "method": "ActorCritic",
+      "baseline": "FixedC",
+      "difference": 0.003956043956043947,
+      "ci_low": -0.03076923076923078,
+      "ci_high": 0.03869230769230762,
+      "oracle_gap": 0.0989010989010989,
+      "fraction_of_oracle_gap_recovered": 0.03999999999999991
+    },
+    "pruned_expected": {
+      "excluded": "FixedB",
+      "success_rate": 0.8556776556776556,
+      "ci_low": 0.8051282051282053,
+      "ci_high": 0.9010989010989011,
+      "diff_vs_baseline": 0.0183150183150183,
+      "diff_ci_low": -0.011721611721611739,
+      "diff_ci_high": 0.0498168498168498,
+      "representative_minus_rule": -0.014358974358974352,
+      "representative_minus_rule_ci_low": -0.0328205128205128,
+      "representative_minus_rule_ci_high": 0.0032234432234432312,
+      "rule": "exclude the validation-worst fixed strategy, pick uniformly among the rest (expected value); added after seeing the results"
+    },
+    "uniform_expected": {
+      "success_rate": 0.8335164835164834,
+      "ci_low": 0.7840659340659341,
+      "ci_high": 0.8802197802197802,
+      "diff_vs_baseline": -0.0038461538461538485,
+      "diff_ci_low": -0.037912087912087916,
+      "diff_ci_high": 0.03186813186813185
+    }
+  }
+}

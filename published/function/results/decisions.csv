@@ -1,0 +1,2731 @@
+task_id,topic,complexity,method,seed,arm,success,partial,tokens
+compound_data_types_13,compound data types,2,UCB1,11,B,0.0,0.5,201.8
+compound_data_types_17,compound data types,1,UCB1,11,B,1.0,1.0,224.8
+compound_data_types_2,compound data types,1,UCB1,11,B,1.0,1.0,244.0
+compound_data_types_24,compound data types,1,UCB1,11,B,1.0,1.0,202.2
+compound_data_types_26,compound data types,2,UCB1,11,B,0.8,0.8,246.2
+compound_data_types_3,compound data types,1,UCB1,11,B,1.0,1.0,174.0
+compound_data_types_6,compound data types,1,UCB1,11,B,1.0,1.0,210.2
+compound_data_types_7,compound data types,1,UCB1,11,B,0.0,0.5,275.4
+concurrency_18,concurrency,3,UCB1,11,B,1.0,1.0,289.8
+concurrency_19,concurrency,3,UCB1,11,B,0.4,0.6,217.6
+concurrency_20,concurrency,3,UCB1,11,B,0.8,0.8666666666666666,280.2
+concurrency_22,concurrency,3,UCB1,11,B,0.6,0.8,257.0
+data_structure_10,data structure,2,UCB1,11,B,1.0,1.0,145.2
+data_structure_12,data structure,1,UCB1,11,B,1.0,1.0,180.0
+data_structure_17,data structure,3,UCB1,11,B,0.6,0.6,148.0
+data_structure_6,data structure,2,UCB1,11,B,1.0,1.0,232.8
+data_structure_8,data structure,2,UCB1,11,B,0.0,0.0,280.2
+datetime_module_15,datetime_module,2,UCB1,11,B,0.8,0.8666666666666666,403.2
+datetime_module_24,datetime_module,1,UCB1,11,B,0.0,0.25,346.6
+datetime_module_9,datetime_module,1,UCB1,11,B,0.6,0.7,197.2
+decorator_14,decorator,3,UCB1,11,B,1.0,1.0,259.8
+decorator_15,decorator,3,UCB1,11,B,0.2,0.4,286.0
+decorator_17,decorator,2,UCB1,11,B,1.0,1.0,175.8
+decorator_2,decorator,3,UCB1,11,B,1.0,1.0,170.4
+decorator_21,decorator,3,UCB1,11,B,1.0,1.0,242.8
+decorator_5,decorator,3,UCB1,11,B,0.8,0.8,230.0
+design_pattern_20,design_pattern,3,UCB1,11,B,0.6,0.7,208.0
+design_pattern_22,design_pattern,3,UCB1,11,B,1.0,1.0,196.6
+error_handling_16,error handling,1,UCB1,11,B,0.0,0.5,168.4
+error_handling_2,error handling,1,UCB1,11,B,1.0,1.0,203.2
+error_handling_9,error handling,3,UCB1,11,B,0.8,0.9,204.0
+file_formats_11,file_formats,2,UCB1,11,B,1.0,1.0,300.0
+file_formats_3,file_formats,2,UCB1,11,B,1.0,1.0,396.8
+file_formats_6,file_formats,2,UCB1,11,B,0.8,0.8,383.2
+file_formats_7,file_formats,2,UCB1,11,B,0.8,0.9,293.6
+file_formats_9,file_formats,1,UCB1,11,B,0.8,0.9,258.6
+function_argument_1,function argument,1,UCB1,11,B,1.0,1.0,195.4
+function_argument_10,function argument,2,UCB1,11,B,0.0,0.2,155.6
+function_argument_14,function argument,2,UCB1,11,B,1.0,1.0,197.2
+function_argument_19,function argument,2,UCB1,11,B,1.0,1.0,205.0
+function_argument_6,function argument,3,UCB1,11,B,1.0,1.0,211.8
+function_argument_8,function argument,3,UCB1,11,B,1.0,1.0,223.0
+functional_programming_10,functional programming,3,UCB1,11,B,1.0,1.0,205.8
+functional_programming_17,functional programming,2,UCB1,11,B,1.0,1.0,202.6
+functional_programming_2,functional programming,2,UCB1,11,B,0.2,0.8,238.0
+functional_programming_8,functional programming,3,UCB1,11,B,1.0,1.0,149.6
+functional_programming_9,functional programming,2,UCB1,11,B,1.0,1.0,305.6
+generators_and_iterators_10,generators_and_iterators,1,UCB1,11,B,1.0,1.0,199.0
+generators_and_iterators_14,generators_and_iterators,3,UCB1,11,B,1.0,1.0,195.6
+generators_and_iterators_17,generators_and_iterators,3,UCB1,11,B,1.0,1.0,330.6
+generators_and_iterators_19,generators_and_iterators,3,UCB1,11,B,1.0,1.0,157.2
+generators_and_iterators_2,generators_and_iterators,2,UCB1,11,B,0.2,0.4666666666666666,216.6
+generators_and_iterators_23,generators_and_iterators,2,UCB1,11,B,1.0,1.0,185.6
+generators_and_iterators_9,generators_and_iterators,2,UCB1,11,B,1.0,1.0,186.0
+http_web_1,http_web,1,UCB1,11,B,1.0,1.0,253.6
+http_web_21,http_web,2,UCB1,11,B,1.0,1.0,223.0
+http_web_24,http_web,2,UCB1,11,B,1.0,1.0,239.8
+http_web_25,http_web,1,UCB1,11,B,0.4,0.6,234.0
+http_web_5,http_web,1,UCB1,11,B,1.0,1.0,214.0
+http_web_6,http_web,1,UCB1,11,B,0.8,0.8666666666666666,228.8
+logging_module_1,logging_module,1,UCB1,11,B,1.0,1.0,276.8
+logging_module_15,logging_module,3,UCB1,11,B,0.8,0.9,228.6
+logging_module_18,logging_module,2,UCB1,11,B,0.0,0.08,244.0
+object_identity_18,object identity,3,UCB1,11,B,1.0,1.0,248.6
+object_identity_23,object identity,2,UCB1,11,B,0.8,0.8,218.6
+object_identity_29,object identity,2,UCB1,11,B,0.8,0.8800000000000001,231.8
+object_identity_9,object identity,1,UCB1,11,B,1.0,1.0,186.0
+pathlib_module_15,pathlib_module,3,UCB1,11,B,0.0,0.06666666666666667,302.0
+pathlib_module_18,pathlib_module,2,UCB1,11,B,0.2,0.2,268.2
+pathlib_module_5,pathlib_module,1,UCB1,11,B,0.2,0.4666666666666666,335.6
+pathlib_module_7,pathlib_module,2,UCB1,11,B,0.4,0.4,363.8
+primitive_data_types_1,primitive data types,1,UCB1,11,B,1.0,1.0,177.6
+primitive_data_types_18,primitive data types,1,UCB1,11,B,0.4,0.7,203.2
+primitive_data_types_19,primitive data types,1,UCB1,11,B,1.0,1.0,231.8
+primitive_data_types_3,primitive data types,1,UCB1,11,B,1.0,1.0,154.8
+random_module_10,random module,1,UCB1,11,B,1.0,1.0,200.0
+random_module_12,random module,2,UCB1,11,B,0.2,0.2,169.8
+random_module_14,random module,1,UCB1,11,B,1.0,1.0,177.0
+random_module_20,random module,3,UCB1,11,B,0.6,0.7333333333333333,179.8
+random_module_3,random module,1,UCB1,11,B,0.4,0.7,147.4
+random_module_6,random module,2,UCB1,11,B,1.0,1.0,270.0
+random_module_8,random module,2,UCB1,11,B,1.0,1.0,240.2
+sorting_12,sorting and slicing,2,UCB1,11,B,1.0,1.0,158.4
+sorting_15,sorting and slicing,3,UCB1,11,B,1.0,1.0,226.8
+sorting_17,sorting and slicing,1,UCB1,11,B,0.8,0.9199999999999999,243.0
+sorting_4,sorting and slicing,2,UCB1,11,B,1.0,1.0,241.0
+typing_1,typing,2,UCB1,11,B,0.6,0.8666666666666666,230.2
+typing_11,typing,2,UCB1,11,B,1.0,1.0,228.2
+typing_15,typing,2,UCB1,11,B,1.0,1.0,121.2
+typing_2,typing,2,UCB1,11,B,0.6,0.8666666666666666,220.6
+typing_8,typing,1,UCB1,11,B,1.0,1.0,279.0
+compound_data_types_13,compound data types,2,UCB1,22,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,UCB1,22,D,1.0,1.0,124.0
+compound_data_types_2,compound data types,1,UCB1,22,D,1.0,1.0,121.6
+compound_data_types_24,compound data types,1,UCB1,22,D,1.0,1.0,139.2
+compound_data_types_26,compound data types,2,UCB1,22,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,UCB1,22,D,1.0,1.0,131.6
+compound_data_types_6,compound data types,1,UCB1,22,D,1.0,1.0,135.4
+compound_data_types_7,compound data types,1,UCB1,22,D,0.0,0.3,190.6
+concurrency_18,concurrency,3,UCB1,22,D,1.0,1.0,161.2
+concurrency_19,concurrency,3,UCB1,22,D,0.8,0.9,130.4
+concurrency_20,concurrency,3,UCB1,22,D,0.4,0.6,162.8
+concurrency_22,concurrency,3,UCB1,22,D,0.2,0.6,188.6
+data_structure_10,data structure,2,UCB1,22,D,1.0,1.0,155.8
+data_structure_12,data structure,1,UCB1,22,D,1.0,1.0,137.0
+data_structure_17,data structure,3,UCB1,22,D,0.8,0.8,156.6
+data_structure_6,data structure,2,UCB1,22,D,1.0,1.0,175.2
+data_structure_8,data structure,2,UCB1,22,D,0.0,0.0,194.2
+datetime_module_15,datetime_module,2,UCB1,22,D,0.4,0.6,260.8
+datetime_module_24,datetime_module,1,UCB1,22,D,1.0,1.0,169.6
+datetime_module_9,datetime_module,1,UCB1,22,D,1.0,1.0,186.0
+decorator_14,decorator,3,UCB1,22,D,0.6,0.6,185.0
+decorator_15,decorator,3,UCB1,22,D,0.8,0.9,208.6
+decorator_17,decorator,2,UCB1,22,D,1.0,1.0,173.6
+decorator_2,decorator,3,UCB1,22,D,1.0,1.0,131.6
+decorator_21,decorator,3,UCB1,22,D,1.0,1.0,258.2
+decorator_5,decorator,3,UCB1,22,D,1.0,1.0,117.0
+design_pattern_20,design_pattern,3,UCB1,22,D,0.4,0.4,214.2
+design_pattern_22,design_pattern,3,UCB1,22,D,1.0,1.0,222.0
+error_handling_16,error handling,1,UCB1,22,D,0.0,0.5,111.6
+error_handling_2,error handling,1,UCB1,22,D,1.0,1.0,106.8
+error_handling_9,error handling,3,UCB1,22,D,1.0,1.0,155.0
+file_formats_11,file_formats,2,UCB1,22,D,1.0,1.0,167.2
+file_formats_3,file_formats,2,UCB1,22,D,1.0,1.0,243.0
+file_formats_6,file_formats,2,UCB1,22,D,1.0,1.0,244.6
+file_formats_7,file_formats,2,UCB1,22,D,1.0,1.0,163.4
+file_formats_9,file_formats,1,UCB1,22,D,1.0,1.0,155.4
+function_argument_1,function argument,1,UCB1,22,D,1.0,1.0,89.4
+function_argument_10,function argument,2,UCB1,22,D,1.0,1.0,97.4
+function_argument_14,function argument,2,UCB1,22,D,1.0,1.0,105.6
+function_argument_19,function argument,2,UCB1,22,D,1.0,1.0,178.8
+function_argument_6,function argument,3,UCB1,22,D,1.0,1.0,125.2
+function_argument_8,function argument,3,UCB1,22,D,1.0,1.0,145.6
+functional_programming_10,functional programming,3,UCB1,22,D,1.0,1.0,180.0
+functional_programming_17,functional programming,2,UCB1,22,D,1.0,1.0,136.8
+functional_programming_2,functional programming,2,UCB1,22,D,1.0,1.0,166.2
+functional_programming_8,functional programming,3,UCB1,22,D,1.0,1.0,137.4
+functional_programming_9,functional programming,2,UCB1,22,D,1.0,1.0,148.6
+generators_and_iterators_10,generators_and_iterators,1,UCB1,22,D,1.0,1.0,106.2
+generators_and_iterators_14,generators_and_iterators,3,UCB1,22,D,0.2,0.2,209.2
+generators_and_iterators_17,generators_and_iterators,3,UCB1,22,D,1.0,1.0,236.4
+generators_and_iterators_19,generators_and_iterators,3,UCB1,22,D,1.0,1.0,150.0
+generators_and_iterators_2,generators_and_iterators,2,UCB1,22,D,0.0,0.3333333333333333,145.2
+generators_and_iterators_23,generators_and_iterators,2,UCB1,22,D,1.0,1.0,131.4
+generators_and_iterators_9,generators_and_iterators,2,UCB1,22,D,1.0,1.0,108.0
+http_web_1,http_web,1,UCB1,22,D,1.0,1.0,265.6
+http_web_21,http_web,2,UCB1,22,D,1.0,1.0,150.4
+http_web_24,http_web,2,UCB1,22,D,1.0,1.0,176.2
+http_web_25,http_web,1,UCB1,22,D,1.0,1.0,157.8
+http_web_5,http_web,1,UCB1,22,D,1.0,1.0,128.6
+http_web_6,http_web,1,UCB1,22,D,1.0,1.0,111.0
+logging_module_1,logging_module,1,UCB1,22,D,1.0,1.0,188.4
+logging_module_15,logging_module,3,UCB1,22,D,1.0,1.0,244.8
+logging_module_18,logging_module,2,UCB1,22,D,0.4,0.48,246.4
+object_identity_18,object identity,3,UCB1,22,D,1.0,1.0,109.2
+object_identity_23,object identity,2,UCB1,22,D,0.8,0.8,141.4
+object_identity_29,object identity,2,UCB1,22,D,1.0,1.0,185.0
+object_identity_9,object identity,1,UCB1,22,D,1.0,1.0,139.4
+pathlib_module_15,pathlib_module,3,UCB1,22,D,0.2,0.3333333333333333,246.4
+pathlib_module_18,pathlib_module,2,UCB1,22,D,1.0,1.0,120.4
+pathlib_module_5,pathlib_module,1,UCB1,22,D,1.0,1.0,135.8
+pathlib_module_7,pathlib_module,2,UCB1,22,D,1.0,1.0,163.0
+primitive_data_types_1,primitive data types,1,UCB1,22,D,1.0,1.0,122.4
+primitive_data_types_18,primitive data types,1,UCB1,22,D,0.8,0.9,112.6
+primitive_data_types_19,primitive data types,1,UCB1,22,D,1.0,1.0,105.4
+primitive_data_types_3,primitive data types,1,UCB1,22,D,0.6,0.6,97.0
+random_module_10,random module,1,UCB1,22,D,1.0,1.0,146.8
+random_module_12,random module,2,UCB1,22,D,0.8,0.8,165.4
+random_module_14,random module,1,UCB1,22,D,1.0,1.0,96.2
+random_module_20,random module,3,UCB1,22,D,0.8,0.8666666666666666,244.4
+random_module_3,random module,1,UCB1,22,D,0.4,0.7,113.8
+random_module_6,random module,2,UCB1,22,D,1.0,1.0,167.6
+random_module_8,random module,2,UCB1,22,D,1.0,1.0,135.2
+sorting_12,sorting and slicing,2,UCB1,22,D,1.0,1.0,105.2
+sorting_15,sorting and slicing,3,UCB1,22,D,1.0,1.0,145.6
+sorting_17,sorting and slicing,1,UCB1,22,D,1.0,1.0,139.4
+sorting_4,sorting and slicing,2,UCB1,22,D,1.0,1.0,154.0
+typing_1,typing,2,UCB1,22,D,0.6,0.8666666666666666,102.2
+typing_11,typing,2,UCB1,22,D,1.0,1.0,109.2
+typing_15,typing,2,UCB1,22,D,1.0,1.0,99.2
+typing_2,typing,2,UCB1,22,D,0.6,0.8666666666666666,100.6
+typing_8,typing,1,UCB1,22,D,1.0,1.0,111.4
+compound_data_types_13,compound data types,2,UCB1,33,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,UCB1,33,D,1.0,1.0,124.0
+compound_data_types_2,compound data types,1,UCB1,33,D,1.0,1.0,121.6
+compound_data_types_24,compound data types,1,UCB1,33,D,1.0,1.0,139.2
+compound_data_types_26,compound data types,2,UCB1,33,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,UCB1,33,D,1.0,1.0,131.6
+compound_data_types_6,compound data types,1,UCB1,33,D,1.0,1.0,135.4
+compound_data_types_7,compound data types,1,UCB1,33,D,0.0,0.3,190.6
+concurrency_18,concurrency,3,UCB1,33,D,1.0,1.0,161.2
+concurrency_19,concurrency,3,UCB1,33,D,0.8,0.9,130.4
+concurrency_20,concurrency,3,UCB1,33,D,0.4,0.6,162.8
+concurrency_22,concurrency,3,UCB1,33,D,0.2,0.6,188.6
+data_structure_10,data structure,2,UCB1,33,D,1.0,1.0,155.8
+data_structure_12,data structure,1,UCB1,33,D,1.0,1.0,137.0
+data_structure_17,data structure,3,UCB1,33,D,0.8,0.8,156.6
+data_structure_6,data structure,2,UCB1,33,D,1.0,1.0,175.2
+data_structure_8,data structure,2,UCB1,33,D,0.0,0.0,194.2
+datetime_module_15,datetime_module,2,UCB1,33,D,0.4,0.6,260.8
+datetime_module_24,datetime_module,1,UCB1,33,D,1.0,1.0,169.6
+datetime_module_9,datetime_module,1,UCB1,33,D,1.0,1.0,186.0
+decorator_14,decorator,3,UCB1,33,D,0.6,0.6,185.0
+decorator_15,decorator,3,UCB1,33,D,0.8,0.9,208.6
+decorator_17,decorator,2,UCB1,33,D,1.0,1.0,173.6
+decorator_2,decorator,3,UCB1,33,D,1.0,1.0,131.6
+decorator_21,decorator,3,UCB1,33,D,1.0,1.0,258.2
+decorator_5,decorator,3,UCB1,33,D,1.0,1.0,117.0
+design_pattern_20,design_pattern,3,UCB1,33,D,0.4,0.4,214.2
+design_pattern_22,design_pattern,3,UCB1,33,D,1.0,1.0,222.0
+error_handling_16,error handling,1,UCB1,33,D,0.0,0.5,111.6
+error_handling_2,error handling,1,UCB1,33,D,1.0,1.0,106.8
+error_handling_9,error handling,3,UCB1,33,D,1.0,1.0,155.0
+file_formats_11,file_formats,2,UCB1,33,D,1.0,1.0,167.2
+file_formats_3,file_formats,2,UCB1,33,D,1.0,1.0,243.0
+file_formats_6,file_formats,2,UCB1,33,D,1.0,1.0,244.6
+file_formats_7,file_formats,2,UCB1,33,D,1.0,1.0,163.4
+file_formats_9,file_formats,1,UCB1,33,D,1.0,1.0,155.4
+function_argument_1,function argument,1,UCB1,33,D,1.0,1.0,89.4
+function_argument_10,function argument,2,UCB1,33,D,1.0,1.0,97.4
+function_argument_14,function argument,2,UCB1,33,D,1.0,1.0,105.6
+function_argument_19,function argument,2,UCB1,33,D,1.0,1.0,178.8
+function_argument_6,function argument,3,UCB1,33,D,1.0,1.0,125.2
+function_argument_8,function argument,3,UCB1,33,D,1.0,1.0,145.6
+functional_programming_10,functional programming,3,UCB1,33,D,1.0,1.0,180.0
+functional_programming_17,functional programming,2,UCB1,33,D,1.0,1.0,136.8
+functional_programming_2,functional programming,2,UCB1,33,D,1.0,1.0,166.2
+functional_programming_8,functional programming,3,UCB1,33,D,1.0,1.0,137.4
+functional_programming_9,functional programming,2,UCB1,33,D,1.0,1.0,148.6
+generators_and_iterators_10,generators_and_iterators,1,UCB1,33,D,1.0,1.0,106.2
+generators_and_iterators_14,generators_and_iterators,3,UCB1,33,D,0.2,0.2,209.2
+generators_and_iterators_17,generators_and_iterators,3,UCB1,33,D,1.0,1.0,236.4
+generators_and_iterators_19,generators_and_iterators,3,UCB1,33,D,1.0,1.0,150.0
+generators_and_iterators_2,generators_and_iterators,2,UCB1,33,D,0.0,0.3333333333333333,145.2
+generators_and_iterators_23,generators_and_iterators,2,UCB1,33,D,1.0,1.0,131.4
+generators_and_iterators_9,generators_and_iterators,2,UCB1,33,D,1.0,1.0,108.0
+http_web_1,http_web,1,UCB1,33,D,1.0,1.0,265.6
+http_web_21,http_web,2,UCB1,33,D,1.0,1.0,150.4
+http_web_24,http_web,2,UCB1,33,D,1.0,1.0,176.2
+http_web_25,http_web,1,UCB1,33,D,1.0,1.0,157.8
+http_web_5,http_web,1,UCB1,33,D,1.0,1.0,128.6
+http_web_6,http_web,1,UCB1,33,D,1.0,1.0,111.0
+logging_module_1,logging_module,1,UCB1,33,D,1.0,1.0,188.4
+logging_module_15,logging_module,3,UCB1,33,D,1.0,1.0,244.8
+logging_module_18,logging_module,2,UCB1,33,D,0.4,0.48,246.4
+object_identity_18,object identity,3,UCB1,33,D,1.0,1.0,109.2
+object_identity_23,object identity,2,UCB1,33,D,0.8,0.8,141.4
+object_identity_29,object identity,2,UCB1,33,D,1.0,1.0,185.0
+object_identity_9,object identity,1,UCB1,33,D,1.0,1.0,139.4
+pathlib_module_15,pathlib_module,3,UCB1,33,D,0.2,0.3333333333333333,246.4
+pathlib_module_18,pathlib_module,2,UCB1,33,D,1.0,1.0,120.4
+pathlib_module_5,pathlib_module,1,UCB1,33,D,1.0,1.0,135.8
+pathlib_module_7,pathlib_module,2,UCB1,33,D,1.0,1.0,163.0
+primitive_data_types_1,primitive data types,1,UCB1,33,D,1.0,1.0,122.4
+primitive_data_types_18,primitive data types,1,UCB1,33,D,0.8,0.9,112.6
+primitive_data_types_19,primitive data types,1,UCB1,33,D,1.0,1.0,105.4
+primitive_data_types_3,primitive data types,1,UCB1,33,D,0.6,0.6,97.0
+random_module_10,random module,1,UCB1,33,D,1.0,1.0,146.8
+random_module_12,random module,2,UCB1,33,D,0.8,0.8,165.4
+random_module_14,random module,1,UCB1,33,D,1.0,1.0,96.2
+random_module_20,random module,3,UCB1,33,D,0.8,0.8666666666666666,244.4
+random_module_3,random module,1,UCB1,33,D,0.4,0.7,113.8
+random_module_6,random module,2,UCB1,33,D,1.0,1.0,167.6
+random_module_8,random module,2,UCB1,33,D,1.0,1.0,135.2
+sorting_12,sorting and slicing,2,UCB1,33,D,1.0,1.0,105.2
+sorting_15,sorting and slicing,3,UCB1,33,D,1.0,1.0,145.6
+sorting_17,sorting and slicing,1,UCB1,33,D,1.0,1.0,139.4
+sorting_4,sorting and slicing,2,UCB1,33,D,1.0,1.0,154.0
+typing_1,typing,2,UCB1,33,D,0.6,0.8666666666666666,102.2
+typing_11,typing,2,UCB1,33,D,1.0,1.0,109.2
+typing_15,typing,2,UCB1,33,D,1.0,1.0,99.2
+typing_2,typing,2,UCB1,33,D,0.6,0.8666666666666666,100.6
+typing_8,typing,1,UCB1,33,D,1.0,1.0,111.4
+compound_data_types_13,compound data types,2,UCB1,44,A,0.4,0.7,42.0
+compound_data_types_17,compound data types,1,UCB1,44,A,1.0,1.0,37.8
+compound_data_types_2,compound data types,1,UCB1,44,A,1.0,1.0,22.2
+compound_data_types_24,compound data types,1,UCB1,44,A,1.0,1.0,24.0
+compound_data_types_26,compound data types,2,UCB1,44,A,1.0,1.0,35.0
+compound_data_types_3,compound data types,1,UCB1,44,A,1.0,1.0,38.2
+compound_data_types_6,compound data types,1,UCB1,44,A,1.0,1.0,28.0
+compound_data_types_7,compound data types,1,UCB1,44,A,0.0,0.5,21.0
+concurrency_18,concurrency,3,UCB1,44,A,1.0,1.0,72.8
+concurrency_19,concurrency,3,UCB1,44,A,1.0,1.0,33.0
+concurrency_20,concurrency,3,UCB1,44,A,1.0,1.0,76.2
+concurrency_22,concurrency,3,UCB1,44,A,0.8,0.9,92.6
+data_structure_10,data structure,2,UCB1,44,A,1.0,1.0,27.0
+data_structure_12,data structure,1,UCB1,44,A,1.0,1.0,16.0
+data_structure_17,data structure,3,UCB1,44,A,0.6,0.6,54.6
+data_structure_6,data structure,2,UCB1,44,A,1.0,1.0,93.8
+data_structure_8,data structure,2,UCB1,44,A,0.0,0.0,119.8
+datetime_module_15,datetime_module,2,UCB1,44,A,1.0,1.0,219.6
+datetime_module_24,datetime_module,1,UCB1,44,A,1.0,1.0,45.0
+datetime_module_9,datetime_module,1,UCB1,44,A,1.0,1.0,28.0
+decorator_14,decorator,3,UCB1,44,A,1.0,1.0,73.0
+decorator_15,decorator,3,UCB1,44,A,0.8,0.9,68.8
+decorator_17,decorator,2,UCB1,44,A,1.0,1.0,56.2
+decorator_2,decorator,3,UCB1,44,A,1.0,1.0,57.0
+decorator_21,decorator,3,UCB1,44,A,1.0,1.0,93.0
+decorator_5,decorator,3,UCB1,44,A,1.0,1.0,51.0
+design_pattern_20,design_pattern,3,UCB1,44,A,1.0,1.0,72.6
+design_pattern_22,design_pattern,3,UCB1,44,A,1.0,1.0,70.0
+error_handling_16,error handling,1,UCB1,44,A,0.0,0.5,25.8
+error_handling_2,error handling,1,UCB1,44,A,1.0,1.0,37.0
+error_handling_9,error handling,3,UCB1,44,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,UCB1,44,A,1.0,1.0,35.0
+file_formats_3,file_formats,2,UCB1,44,A,1.0,1.0,103.4
+file_formats_6,file_formats,2,UCB1,44,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,UCB1,44,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,UCB1,44,A,1.0,1.0,46.2
+function_argument_1,function argument,1,UCB1,44,A,1.0,1.0,18.0
+function_argument_10,function argument,2,UCB1,44,A,0.0,0.0,31.0
+function_argument_14,function argument,2,UCB1,44,A,1.0,1.0,32.0
+function_argument_19,function argument,2,UCB1,44,A,1.0,1.0,47.0
+function_argument_6,function argument,3,UCB1,44,A,1.0,1.0,33.0
+function_argument_8,function argument,3,UCB1,44,A,1.0,1.0,31.0
+functional_programming_10,functional programming,3,UCB1,44,A,1.0,1.0,22.4
+functional_programming_17,functional programming,2,UCB1,44,A,1.0,1.0,32.0
+functional_programming_2,functional programming,2,UCB1,44,A,1.0,1.0,25.0
+functional_programming_8,functional programming,3,UCB1,44,A,1.0,1.0,25.0
+functional_programming_9,functional programming,2,UCB1,44,A,1.0,1.0,48.0
+generators_and_iterators_10,generators_and_iterators,1,UCB1,44,A,1.0,1.0,27.0
+generators_and_iterators_14,generators_and_iterators,3,UCB1,44,A,1.0,1.0,33.0
+generators_and_iterators_17,generators_and_iterators,3,UCB1,44,A,1.0,1.0,170.2
+generators_and_iterators_19,generators_and_iterators,3,UCB1,44,A,1.0,1.0,25.0
+generators_and_iterators_2,generators_and_iterators,2,UCB1,44,A,0.6,0.7333333333333333,27.8
+generators_and_iterators_23,generators_and_iterators,2,UCB1,44,A,1.0,1.0,34.0
+generators_and_iterators_9,generators_and_iterators,2,UCB1,44,A,1.0,1.0,18.0
+http_web_1,http_web,1,UCB1,44,A,1.0,1.0,75.2
+http_web_21,http_web,2,UCB1,44,A,1.0,1.0,63.2
+http_web_24,http_web,2,UCB1,44,A,1.0,1.0,56.0
+http_web_25,http_web,1,UCB1,44,A,1.0,1.0,39.2
+http_web_5,http_web,1,UCB1,44,A,1.0,1.0,22.6
+http_web_6,http_web,1,UCB1,44,A,1.0,1.0,21.2
+logging_module_1,logging_module,1,UCB1,44,A,1.0,1.0,119.8
+logging_module_15,logging_module,3,UCB1,44,A,1.0,1.0,81.0
+logging_module_18,logging_module,2,UCB1,44,A,0.0,0.24000000000000005,130.8
+object_identity_18,object identity,3,UCB1,44,A,1.0,1.0,45.0
+object_identity_23,object identity,2,UCB1,44,A,0.4,0.4,38.4
+object_identity_29,object identity,2,UCB1,44,A,1.0,1.0,22.0
+object_identity_9,object identity,1,UCB1,44,A,1.0,1.0,24.8
+pathlib_module_15,pathlib_module,3,UCB1,44,A,0.2,0.3333333333333333,204.6
+pathlib_module_18,pathlib_module,2,UCB1,44,A,1.0,1.0,26.0
+pathlib_module_5,pathlib_module,1,UCB1,44,A,0.4,0.4,52.0
+pathlib_module_7,pathlib_module,2,UCB1,44,A,1.0,1.0,33.2
+primitive_data_types_1,primitive data types,1,UCB1,44,A,1.0,1.0,25.0
+primitive_data_types_18,primitive data types,1,UCB1,44,A,1.0,1.0,27.0
+primitive_data_types_19,primitive data types,1,UCB1,44,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,UCB1,44,A,1.0,1.0,23.0
+random_module_10,random module,1,UCB1,44,A,1.0,1.0,45.2
+random_module_12,random module,2,UCB1,44,A,0.8,0.8,23.4
+random_module_14,random module,1,UCB1,44,A,1.0,1.0,32.0
+random_module_20,random module,3,UCB1,44,A,0.4,0.6,86.0
+random_module_3,random module,1,UCB1,44,A,0.2,0.6,29.2
+random_module_6,random module,2,UCB1,44,A,1.0,1.0,38.0
+random_module_8,random module,2,UCB1,44,A,1.0,1.0,40.2
+sorting_12,sorting and slicing,2,UCB1,44,A,1.0,1.0,17.0
+sorting_15,sorting and slicing,3,UCB1,44,A,1.0,1.0,25.0
+sorting_17,sorting and slicing,1,UCB1,44,A,1.0,1.0,25.6
+sorting_4,sorting and slicing,2,UCB1,44,A,1.0,1.0,42.4
+typing_1,typing,2,UCB1,44,A,1.0,1.0,38.4
+typing_11,typing,2,UCB1,44,A,1.0,1.0,21.8
+typing_15,typing,2,UCB1,44,A,1.0,1.0,35.0
+typing_2,typing,2,UCB1,44,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,UCB1,44,A,1.0,1.0,40.4
+compound_data_types_13,compound data types,2,UCB1,55,A,0.4,0.7,42.0
+compound_data_types_17,compound data types,1,UCB1,55,A,1.0,1.0,37.8
+compound_data_types_2,compound data types,1,UCB1,55,A,1.0,1.0,22.2
+compound_data_types_24,compound data types,1,UCB1,55,A,1.0,1.0,24.0
+compound_data_types_26,compound data types,2,UCB1,55,A,1.0,1.0,35.0
+compound_data_types_3,compound data types,1,UCB1,55,A,1.0,1.0,38.2
+compound_data_types_6,compound data types,1,UCB1,55,A,1.0,1.0,28.0
+compound_data_types_7,compound data types,1,UCB1,55,A,0.0,0.5,21.0
+concurrency_18,concurrency,3,UCB1,55,A,1.0,1.0,72.8
+concurrency_19,concurrency,3,UCB1,55,A,1.0,1.0,33.0
+concurrency_20,concurrency,3,UCB1,55,A,1.0,1.0,76.2
+concurrency_22,concurrency,3,UCB1,55,A,0.8,0.9,92.6
+data_structure_10,data structure,2,UCB1,55,A,1.0,1.0,27.0
+data_structure_12,data structure,1,UCB1,55,A,1.0,1.0,16.0
+data_structure_17,data structure,3,UCB1,55,A,0.6,0.6,54.6
+data_structure_6,data structure,2,UCB1,55,A,1.0,1.0,93.8
+data_structure_8,data structure,2,UCB1,55,A,0.0,0.0,119.8
+datetime_module_15,datetime_module,2,UCB1,55,A,1.0,1.0,219.6
+datetime_module_24,datetime_module,1,UCB1,55,A,1.0,1.0,45.0
+datetime_module_9,datetime_module,1,UCB1,55,A,1.0,1.0,28.0
+decorator_14,decorator,3,UCB1,55,A,1.0,1.0,73.0
+decorator_15,decorator,3,UCB1,55,A,0.8,0.9,68.8
+decorator_17,decorator,2,UCB1,55,A,1.0,1.0,56.2
+decorator_2,decorator,3,UCB1,55,A,1.0,1.0,57.0
+decorator_21,decorator,3,UCB1,55,A,1.0,1.0,93.0
+decorator_5,decorator,3,UCB1,55,A,1.0,1.0,51.0
+design_pattern_20,design_pattern,3,UCB1,55,A,1.0,1.0,72.6
+design_pattern_22,design_pattern,3,UCB1,55,A,1.0,1.0,70.0
+error_handling_16,error handling,1,UCB1,55,A,0.0,0.5,25.8
+error_handling_2,error handling,1,UCB1,55,A,1.0,1.0,37.0
+error_handling_9,error handling,3,UCB1,55,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,UCB1,55,A,1.0,1.0,35.0
+file_formats_3,file_formats,2,UCB1,55,A,1.0,1.0,103.4
+file_formats_6,file_formats,2,UCB1,55,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,UCB1,55,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,UCB1,55,A,1.0,1.0,46.2
+function_argument_1,function argument,1,UCB1,55,A,1.0,1.0,18.0
+function_argument_10,function argument,2,UCB1,55,A,0.0,0.0,31.0
+function_argument_14,function argument,2,UCB1,55,A,1.0,1.0,32.0
+function_argument_19,function argument,2,UCB1,55,A,1.0,1.0,47.0
+function_argument_6,function argument,3,UCB1,55,A,1.0,1.0,33.0
+function_argument_8,function argument,3,UCB1,55,A,1.0,1.0,31.0
+functional_programming_10,functional programming,3,UCB1,55,A,1.0,1.0,22.4
+functional_programming_17,functional programming,2,UCB1,55,A,1.0,1.0,32.0
+functional_programming_2,functional programming,2,UCB1,55,A,1.0,1.0,25.0
+functional_programming_8,functional programming,3,UCB1,55,A,1.0,1.0,25.0
+functional_programming_9,functional programming,2,UCB1,55,A,1.0,1.0,48.0
+generators_and_iterators_10,generators_and_iterators,1,UCB1,55,A,1.0,1.0,27.0
+generators_and_iterators_14,generators_and_iterators,3,UCB1,55,A,1.0,1.0,33.0
+generators_and_iterators_17,generators_and_iterators,3,UCB1,55,A,1.0,1.0,170.2
+generators_and_iterators_19,generators_and_iterators,3,UCB1,55,A,1.0,1.0,25.0
+generators_and_iterators_2,generators_and_iterators,2,UCB1,55,A,0.6,0.7333333333333333,27.8
+generators_and_iterators_23,generators_and_iterators,2,UCB1,55,A,1.0,1.0,34.0
+generators_and_iterators_9,generators_and_iterators,2,UCB1,55,A,1.0,1.0,18.0
+http_web_1,http_web,1,UCB1,55,A,1.0,1.0,75.2
+http_web_21,http_web,2,UCB1,55,A,1.0,1.0,63.2
+http_web_24,http_web,2,UCB1,55,A,1.0,1.0,56.0
+http_web_25,http_web,1,UCB1,55,A,1.0,1.0,39.2
+http_web_5,http_web,1,UCB1,55,A,1.0,1.0,22.6
+http_web_6,http_web,1,UCB1,55,A,1.0,1.0,21.2
+logging_module_1,logging_module,1,UCB1,55,A,1.0,1.0,119.8
+logging_module_15,logging_module,3,UCB1,55,A,1.0,1.0,81.0
+logging_module_18,logging_module,2,UCB1,55,A,0.0,0.24000000000000005,130.8
+object_identity_18,object identity,3,UCB1,55,A,1.0,1.0,45.0
+object_identity_23,object identity,2,UCB1,55,A,0.4,0.4,38.4
+object_identity_29,object identity,2,UCB1,55,A,1.0,1.0,22.0
+object_identity_9,object identity,1,UCB1,55,A,1.0,1.0,24.8
+pathlib_module_15,pathlib_module,3,UCB1,55,A,0.2,0.3333333333333333,204.6
+pathlib_module_18,pathlib_module,2,UCB1,55,A,1.0,1.0,26.0
+pathlib_module_5,pathlib_module,1,UCB1,55,A,0.4,0.4,52.0
+pathlib_module_7,pathlib_module,2,UCB1,55,A,1.0,1.0,33.2
+primitive_data_types_1,primitive data types,1,UCB1,55,A,1.0,1.0,25.0
+primitive_data_types_18,primitive data types,1,UCB1,55,A,1.0,1.0,27.0
+primitive_data_types_19,primitive data types,1,UCB1,55,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,UCB1,55,A,1.0,1.0,23.0
+random_module_10,random module,1,UCB1,55,A,1.0,1.0,45.2
+random_module_12,random module,2,UCB1,55,A,0.8,0.8,23.4
+random_module_14,random module,1,UCB1,55,A,1.0,1.0,32.0
+random_module_20,random module,3,UCB1,55,A,0.4,0.6,86.0
+random_module_3,random module,1,UCB1,55,A,0.2,0.6,29.2
+random_module_6,random module,2,UCB1,55,A,1.0,1.0,38.0
+random_module_8,random module,2,UCB1,55,A,1.0,1.0,40.2
+sorting_12,sorting and slicing,2,UCB1,55,A,1.0,1.0,17.0
+sorting_15,sorting and slicing,3,UCB1,55,A,1.0,1.0,25.0
+sorting_17,sorting and slicing,1,UCB1,55,A,1.0,1.0,25.6
+sorting_4,sorting and slicing,2,UCB1,55,A,1.0,1.0,42.4
+typing_1,typing,2,UCB1,55,A,1.0,1.0,38.4
+typing_11,typing,2,UCB1,55,A,1.0,1.0,21.8
+typing_15,typing,2,UCB1,55,A,1.0,1.0,35.0
+typing_2,typing,2,UCB1,55,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,UCB1,55,A,1.0,1.0,40.4
+compound_data_types_13,compound data types,2,EpsilonGreedy,11,C,0.6,0.8,217.4
+compound_data_types_17,compound data types,1,EpsilonGreedy,11,A,1.0,1.0,37.8
+compound_data_types_2,compound data types,1,EpsilonGreedy,11,B,1.0,1.0,244.0
+compound_data_types_24,compound data types,1,EpsilonGreedy,11,C,1.0,1.0,144.0
+compound_data_types_26,compound data types,2,EpsilonGreedy,11,C,0.6,0.7333333333333333,214.0
+compound_data_types_3,compound data types,1,EpsilonGreedy,11,C,1.0,1.0,83.6
+compound_data_types_6,compound data types,1,EpsilonGreedy,11,C,1.0,1.0,99.0
+compound_data_types_7,compound data types,1,EpsilonGreedy,11,C,0.0,0.5,166.4
+concurrency_18,concurrency,3,EpsilonGreedy,11,C,0.6,0.8,164.8
+concurrency_19,concurrency,3,EpsilonGreedy,11,C,1.0,1.0,139.4
+concurrency_20,concurrency,3,EpsilonGreedy,11,C,1.0,1.0,197.4
+concurrency_22,concurrency,3,EpsilonGreedy,11,C,0.8,0.9,302.4
+data_structure_10,data structure,2,EpsilonGreedy,11,C,1.0,1.0,104.0
+data_structure_12,data structure,1,EpsilonGreedy,11,C,1.0,1.0,133.0
+data_structure_17,data structure,3,EpsilonGreedy,11,C,0.8,0.9,101.4
+data_structure_6,data structure,2,EpsilonGreedy,11,C,0.8,0.9,224.0
+data_structure_8,data structure,2,EpsilonGreedy,11,C,0.0,0.0,176.6
+datetime_module_15,datetime_module,2,EpsilonGreedy,11,C,0.8,0.8,442.4
+datetime_module_24,datetime_module,1,EpsilonGreedy,11,C,1.0,1.0,196.8
+datetime_module_9,datetime_module,1,EpsilonGreedy,11,C,1.0,1.0,153.8
+decorator_14,decorator,3,EpsilonGreedy,11,C,0.8,0.8,180.0
+decorator_15,decorator,3,EpsilonGreedy,11,C,1.0,1.0,282.2
+decorator_17,decorator,2,EpsilonGreedy,11,C,1.0,1.0,226.4
+decorator_2,decorator,3,EpsilonGreedy,11,A,1.0,1.0,57.0
+decorator_21,decorator,3,EpsilonGreedy,11,C,1.0,1.0,248.6
+decorator_5,decorator,3,EpsilonGreedy,11,A,1.0,1.0,51.0
+design_pattern_20,design_pattern,3,EpsilonGreedy,11,C,0.8,0.8,224.8
+design_pattern_22,design_pattern,3,EpsilonGreedy,11,C,1.0,1.0,189.6
+error_handling_16,error handling,1,EpsilonGreedy,11,B,0.0,0.5,168.4
+error_handling_2,error handling,1,EpsilonGreedy,11,B,1.0,1.0,203.2
+error_handling_9,error handling,3,EpsilonGreedy,11,B,0.8,0.9,204.0
+file_formats_11,file_formats,2,EpsilonGreedy,11,C,1.0,1.0,164.0
+file_formats_3,file_formats,2,EpsilonGreedy,11,C,1.0,1.0,265.2
+file_formats_6,file_formats,2,EpsilonGreedy,11,C,0.8,0.8,304.0
+file_formats_7,file_formats,2,EpsilonGreedy,11,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,EpsilonGreedy,11,C,1.0,1.0,169.6
+function_argument_1,function argument,1,EpsilonGreedy,11,C,1.0,1.0,102.2
+function_argument_10,function argument,2,EpsilonGreedy,11,C,0.0,0.4,134.0
+function_argument_14,function argument,2,EpsilonGreedy,11,A,1.0,1.0,32.0
+function_argument_19,function argument,2,EpsilonGreedy,11,C,1.0,1.0,187.8
+function_argument_6,function argument,3,EpsilonGreedy,11,A,1.0,1.0,33.0
+function_argument_8,function argument,3,EpsilonGreedy,11,C,1.0,1.0,166.2
+functional_programming_10,functional programming,3,EpsilonGreedy,11,C,1.0,1.0,158.0
+functional_programming_17,functional programming,2,EpsilonGreedy,11,A,1.0,1.0,32.0
+functional_programming_2,functional programming,2,EpsilonGreedy,11,C,1.0,1.0,132.4
+functional_programming_8,functional programming,3,EpsilonGreedy,11,C,1.0,1.0,102.6
+functional_programming_9,functional programming,2,EpsilonGreedy,11,C,1.0,1.0,195.0
+generators_and_iterators_10,generators_and_iterators,1,EpsilonGreedy,11,C,1.0,1.0,91.6
+generators_and_iterators_14,generators_and_iterators,3,EpsilonGreedy,11,C,1.0,1.0,184.4
+generators_and_iterators_17,generators_and_iterators,3,EpsilonGreedy,11,C,0.4,0.5,327.4
+generators_and_iterators_19,generators_and_iterators,3,EpsilonGreedy,11,C,1.0,1.0,125.2
+generators_and_iterators_2,generators_and_iterators,2,EpsilonGreedy,11,C,0.8,0.8666666666666666,126.2
+generators_and_iterators_23,generators_and_iterators,2,EpsilonGreedy,11,C,1.0,1.0,154.4
+generators_and_iterators_9,generators_and_iterators,2,EpsilonGreedy,11,C,1.0,1.0,98.2
+http_web_1,http_web,1,EpsilonGreedy,11,C,1.0,1.0,217.2
+http_web_21,http_web,2,EpsilonGreedy,11,C,1.0,1.0,202.6
+http_web_24,http_web,2,EpsilonGreedy,11,C,0.2,0.2,206.8
+http_web_25,http_web,1,EpsilonGreedy,11,C,0.6,0.6666666666666666,175.4
+http_web_5,http_web,1,EpsilonGreedy,11,C,1.0,1.0,95.2
+http_web_6,http_web,1,EpsilonGreedy,11,C,0.8,0.8666666666666668,108.6
+logging_module_1,logging_module,1,EpsilonGreedy,11,C,1.0,1.0,283.0
+logging_module_15,logging_module,3,EpsilonGreedy,11,C,1.0,1.0,274.4
+logging_module_18,logging_module,2,EpsilonGreedy,11,C,0.0,0.16,366.4
+object_identity_18,object identity,3,EpsilonGreedy,11,C,0.8,0.8,160.6
+object_identity_23,object identity,2,EpsilonGreedy,11,C,0.2,0.2,203.0
+object_identity_29,object identity,2,EpsilonGreedy,11,C,1.0,1.0,142.0
+object_identity_9,object identity,1,EpsilonGreedy,11,C,1.0,1.0,118.4
+pathlib_module_15,pathlib_module,3,EpsilonGreedy,11,C,0.2,0.5333333333333333,168.6
+pathlib_module_18,pathlib_module,2,EpsilonGreedy,11,C,1.0,1.0,139.2
+pathlib_module_5,pathlib_module,1,EpsilonGreedy,11,C,1.0,1.0,197.6
+pathlib_module_7,pathlib_module,2,EpsilonGreedy,11,C,0.8,0.8,206.8
+primitive_data_types_1,primitive data types,1,EpsilonGreedy,11,C,1.0,1.0,161.2
+primitive_data_types_18,primitive data types,1,EpsilonGreedy,11,C,1.0,1.0,182.8
+primitive_data_types_19,primitive data types,1,EpsilonGreedy,11,C,1.0,1.0,133.0
+primitive_data_types_3,primitive data types,1,EpsilonGreedy,11,C,1.0,1.0,136.8
+random_module_10,random module,1,EpsilonGreedy,11,C,1.0,1.0,156.6
+random_module_12,random module,2,EpsilonGreedy,11,C,0.6,0.6,119.0
+random_module_14,random module,1,EpsilonGreedy,11,C,1.0,1.0,148.8
+random_module_20,random module,3,EpsilonGreedy,11,C,0.8,0.8666666666666666,165.6
+random_module_3,random module,1,EpsilonGreedy,11,C,1.0,1.0,103.8
+random_module_6,random module,2,EpsilonGreedy,11,C,1.0,1.0,137.6
+random_module_8,random module,2,EpsilonGreedy,11,C,1.0,1.0,199.8
+sorting_12,sorting and slicing,2,EpsilonGreedy,11,C,1.0,1.0,77.6
+sorting_15,sorting and slicing,3,EpsilonGreedy,11,C,1.0,1.0,141.8
+sorting_17,sorting and slicing,1,EpsilonGreedy,11,C,0.4,0.5999999999999999,174.0
+sorting_4,sorting and slicing,2,EpsilonGreedy,11,C,0.8,0.9,186.4
+typing_1,typing,2,EpsilonGreedy,11,B,0.6,0.8666666666666666,230.2
+typing_11,typing,2,EpsilonGreedy,11,C,1.0,1.0,101.6
+typing_15,typing,2,EpsilonGreedy,11,C,1.0,1.0,101.0
+typing_2,typing,2,EpsilonGreedy,11,B,0.6,0.8666666666666666,220.6
+typing_8,typing,1,EpsilonGreedy,11,C,1.0,1.0,132.0
+compound_data_types_13,compound data types,2,EpsilonGreedy,22,A,0.4,0.7,42.0
+compound_data_types_17,compound data types,1,EpsilonGreedy,22,D,1.0,1.0,124.0
+compound_data_types_2,compound data types,1,EpsilonGreedy,22,A,1.0,1.0,22.2
+compound_data_types_24,compound data types,1,EpsilonGreedy,22,A,1.0,1.0,24.0
+compound_data_types_26,compound data types,2,EpsilonGreedy,22,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,EpsilonGreedy,22,A,1.0,1.0,38.2
+compound_data_types_6,compound data types,1,EpsilonGreedy,22,A,1.0,1.0,28.0
+compound_data_types_7,compound data types,1,EpsilonGreedy,22,A,0.0,0.5,21.0
+concurrency_18,concurrency,3,EpsilonGreedy,22,D,1.0,1.0,161.2
+concurrency_19,concurrency,3,EpsilonGreedy,22,D,0.8,0.9,130.4
+concurrency_20,concurrency,3,EpsilonGreedy,22,D,0.4,0.6,162.8
+concurrency_22,concurrency,3,EpsilonGreedy,22,C,0.8,0.9,302.4
+data_structure_10,data structure,2,EpsilonGreedy,22,D,1.0,1.0,155.8
+data_structure_12,data structure,1,EpsilonGreedy,22,A,1.0,1.0,16.0
+data_structure_17,data structure,3,EpsilonGreedy,22,D,0.8,0.8,156.6
+data_structure_6,data structure,2,EpsilonGreedy,22,D,1.0,1.0,175.2
+data_structure_8,data structure,2,EpsilonGreedy,22,A,0.0,0.0,119.8
+datetime_module_15,datetime_module,2,EpsilonGreedy,22,A,1.0,1.0,219.6
+datetime_module_24,datetime_module,1,EpsilonGreedy,22,A,1.0,1.0,45.0
+datetime_module_9,datetime_module,1,EpsilonGreedy,22,A,1.0,1.0,28.0
+decorator_14,decorator,3,EpsilonGreedy,22,C,0.8,0.8,180.0
+decorator_15,decorator,3,EpsilonGreedy,22,D,0.8,0.9,208.6
+decorator_17,decorator,2,EpsilonGreedy,22,C,1.0,1.0,226.4
+decorator_2,decorator,3,EpsilonGreedy,22,D,1.0,1.0,131.6
+decorator_21,decorator,3,EpsilonGreedy,22,D,1.0,1.0,258.2
+decorator_5,decorator,3,EpsilonGreedy,22,D,1.0,1.0,117.0
+design_pattern_20,design_pattern,3,EpsilonGreedy,22,C,0.8,0.8,224.8
+design_pattern_22,design_pattern,3,EpsilonGreedy,22,D,1.0,1.0,222.0
+error_handling_16,error handling,1,EpsilonGreedy,22,B,0.0,0.5,168.4
+error_handling_2,error handling,1,EpsilonGreedy,22,B,1.0,1.0,203.2
+error_handling_9,error handling,3,EpsilonGreedy,22,C,0.8,0.9,156.2
+file_formats_11,file_formats,2,EpsilonGreedy,22,A,1.0,1.0,35.0
+file_formats_3,file_formats,2,EpsilonGreedy,22,A,1.0,1.0,103.4
+file_formats_6,file_formats,2,EpsilonGreedy,22,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,EpsilonGreedy,22,D,1.0,1.0,163.4
+file_formats_9,file_formats,1,EpsilonGreedy,22,D,1.0,1.0,155.4
+function_argument_1,function argument,1,EpsilonGreedy,22,A,1.0,1.0,18.0
+function_argument_10,function argument,2,EpsilonGreedy,22,A,0.0,0.0,31.0
+function_argument_14,function argument,2,EpsilonGreedy,22,D,1.0,1.0,105.6
+function_argument_19,function argument,2,EpsilonGreedy,22,A,1.0,1.0,47.0
+function_argument_6,function argument,3,EpsilonGreedy,22,D,1.0,1.0,125.2
+function_argument_8,function argument,3,EpsilonGreedy,22,A,1.0,1.0,31.0
+functional_programming_10,functional programming,3,EpsilonGreedy,22,A,1.0,1.0,22.4
+functional_programming_17,functional programming,2,EpsilonGreedy,22,D,1.0,1.0,136.8
+functional_programming_2,functional programming,2,EpsilonGreedy,22,A,1.0,1.0,25.0
+functional_programming_8,functional programming,3,EpsilonGreedy,22,A,1.0,1.0,25.0
+functional_programming_9,functional programming,2,EpsilonGreedy,22,A,1.0,1.0,48.0
+generators_and_iterators_10,generators_and_iterators,1,EpsilonGreedy,22,A,1.0,1.0,27.0
+generators_and_iterators_14,generators_and_iterators,3,EpsilonGreedy,22,A,1.0,1.0,33.0
+generators_and_iterators_17,generators_and_iterators,3,EpsilonGreedy,22,A,1.0,1.0,170.2
+generators_and_iterators_19,generators_and_iterators,3,EpsilonGreedy,22,A,1.0,1.0,25.0
+generators_and_iterators_2,generators_and_iterators,2,EpsilonGreedy,22,A,0.6,0.7333333333333333,27.8
+generators_and_iterators_23,generators_and_iterators,2,EpsilonGreedy,22,A,1.0,1.0,34.0
+generators_and_iterators_9,generators_and_iterators,2,EpsilonGreedy,22,A,1.0,1.0,18.0
+http_web_1,http_web,1,EpsilonGreedy,22,D,1.0,1.0,265.6
+http_web_21,http_web,2,EpsilonGreedy,22,A,1.0,1.0,63.2
+http_web_24,http_web,2,EpsilonGreedy,22,A,1.0,1.0,56.0
+http_web_25,http_web,1,EpsilonGreedy,22,D,1.0,1.0,157.8
+http_web_5,http_web,1,EpsilonGreedy,22,D,1.0,1.0,128.6
+http_web_6,http_web,1,EpsilonGreedy,22,D,1.0,1.0,111.0
+logging_module_1,logging_module,1,EpsilonGreedy,22,D,1.0,1.0,188.4
+logging_module_15,logging_module,3,EpsilonGreedy,22,C,1.0,1.0,274.4
+logging_module_18,logging_module,2,EpsilonGreedy,22,D,0.4,0.48,246.4
+object_identity_18,object identity,3,EpsilonGreedy,22,D,1.0,1.0,109.2
+object_identity_23,object identity,2,EpsilonGreedy,22,D,0.8,0.8,141.4
+object_identity_29,object identity,2,EpsilonGreedy,22,A,1.0,1.0,22.0
+object_identity_9,object identity,1,EpsilonGreedy,22,A,1.0,1.0,24.8
+pathlib_module_15,pathlib_module,3,EpsilonGreedy,22,A,0.2,0.3333333333333333,204.6
+pathlib_module_18,pathlib_module,2,EpsilonGreedy,22,A,1.0,1.0,26.0
+pathlib_module_5,pathlib_module,1,EpsilonGreedy,22,A,0.4,0.4,52.0
+pathlib_module_7,pathlib_module,2,EpsilonGreedy,22,A,1.0,1.0,33.2
+primitive_data_types_1,primitive data types,1,EpsilonGreedy,22,A,1.0,1.0,25.0
+primitive_data_types_18,primitive data types,1,EpsilonGreedy,22,A,1.0,1.0,27.0
+primitive_data_types_19,primitive data types,1,EpsilonGreedy,22,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,EpsilonGreedy,22,A,1.0,1.0,23.0
+random_module_10,random module,1,EpsilonGreedy,22,D,1.0,1.0,146.8
+random_module_12,random module,2,EpsilonGreedy,22,D,0.8,0.8,165.4
+random_module_14,random module,1,EpsilonGreedy,22,A,1.0,1.0,32.0
+random_module_20,random module,3,EpsilonGreedy,22,D,0.8,0.8666666666666666,244.4
+random_module_3,random module,1,EpsilonGreedy,22,D,0.4,0.7,113.8
+random_module_6,random module,2,EpsilonGreedy,22,D,1.0,1.0,167.6
+random_module_8,random module,2,EpsilonGreedy,22,D,1.0,1.0,135.2
+sorting_12,sorting and slicing,2,EpsilonGreedy,22,A,1.0,1.0,17.0
+sorting_15,sorting and slicing,3,EpsilonGreedy,22,A,1.0,1.0,25.0
+sorting_17,sorting and slicing,1,EpsilonGreedy,22,A,1.0,1.0,25.6
+sorting_4,sorting and slicing,2,EpsilonGreedy,22,A,1.0,1.0,42.4
+typing_1,typing,2,EpsilonGreedy,22,C,0.0,0.6666666666666666,151.0
+typing_11,typing,2,EpsilonGreedy,22,A,1.0,1.0,21.8
+typing_15,typing,2,EpsilonGreedy,22,D,1.0,1.0,99.2
+typing_2,typing,2,EpsilonGreedy,22,B,0.6,0.8666666666666666,220.6
+typing_8,typing,1,EpsilonGreedy,22,C,1.0,1.0,132.0
+compound_data_types_13,compound data types,2,EpsilonGreedy,33,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,EpsilonGreedy,33,C,1.0,1.0,131.4
+compound_data_types_2,compound data types,1,EpsilonGreedy,33,A,1.0,1.0,22.2
+compound_data_types_24,compound data types,1,EpsilonGreedy,33,D,1.0,1.0,139.2
+compound_data_types_26,compound data types,2,EpsilonGreedy,33,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,EpsilonGreedy,33,D,1.0,1.0,131.6
+compound_data_types_6,compound data types,1,EpsilonGreedy,33,D,1.0,1.0,135.4
+compound_data_types_7,compound data types,1,EpsilonGreedy,33,D,0.0,0.3,190.6
+concurrency_18,concurrency,3,EpsilonGreedy,33,D,1.0,1.0,161.2
+concurrency_19,concurrency,3,EpsilonGreedy,33,D,0.8,0.9,130.4
+concurrency_20,concurrency,3,EpsilonGreedy,33,B,0.8,0.8666666666666666,280.2
+concurrency_22,concurrency,3,EpsilonGreedy,33,B,0.6,0.8,257.0
+data_structure_10,data structure,2,EpsilonGreedy,33,B,1.0,1.0,145.2
+data_structure_12,data structure,1,EpsilonGreedy,33,A,1.0,1.0,16.0
+data_structure_17,data structure,3,EpsilonGreedy,33,D,0.8,0.8,156.6
+data_structure_6,data structure,2,EpsilonGreedy,33,D,1.0,1.0,175.2
+data_structure_8,data structure,2,EpsilonGreedy,33,D,0.0,0.0,194.2
+datetime_module_15,datetime_module,2,EpsilonGreedy,33,D,0.4,0.6,260.8
+datetime_module_24,datetime_module,1,EpsilonGreedy,33,D,1.0,1.0,169.6
+datetime_module_9,datetime_module,1,EpsilonGreedy,33,D,1.0,1.0,186.0
+decorator_14,decorator,3,EpsilonGreedy,33,B,1.0,1.0,259.8
+decorator_15,decorator,3,EpsilonGreedy,33,D,0.8,0.9,208.6
+decorator_17,decorator,2,EpsilonGreedy,33,B,1.0,1.0,175.8
+decorator_2,decorator,3,EpsilonGreedy,33,C,0.8,0.9333333333333332,228.8
+decorator_21,decorator,3,EpsilonGreedy,33,D,1.0,1.0,258.2
+decorator_5,decorator,3,EpsilonGreedy,33,C,1.0,1.0,209.6
+design_pattern_20,design_pattern,3,EpsilonGreedy,33,B,0.6,0.7,208.0
+design_pattern_22,design_pattern,3,EpsilonGreedy,33,D,1.0,1.0,222.0
+error_handling_16,error handling,1,EpsilonGreedy,33,B,0.0,0.5,168.4
+error_handling_2,error handling,1,EpsilonGreedy,33,A,1.0,1.0,37.0
+error_handling_9,error handling,3,EpsilonGreedy,33,B,0.8,0.9,204.0
+file_formats_11,file_formats,2,EpsilonGreedy,33,D,1.0,1.0,167.2
+file_formats_3,file_formats,2,EpsilonGreedy,33,D,1.0,1.0,243.0
+file_formats_6,file_formats,2,EpsilonGreedy,33,D,1.0,1.0,244.6
+file_formats_7,file_formats,2,EpsilonGreedy,33,C,1.0,1.0,222.6
+file_formats_9,file_formats,1,EpsilonGreedy,33,D,1.0,1.0,155.4
+function_argument_1,function argument,1,EpsilonGreedy,33,D,1.0,1.0,89.4
+function_argument_10,function argument,2,EpsilonGreedy,33,D,1.0,1.0,97.4
+function_argument_14,function argument,2,EpsilonGreedy,33,C,1.0,1.0,126.2
+function_argument_19,function argument,2,EpsilonGreedy,33,D,1.0,1.0,178.8
+function_argument_6,function argument,3,EpsilonGreedy,33,C,1.0,1.0,106.4
+function_argument_8,function argument,3,EpsilonGreedy,33,D,1.0,1.0,145.6
+functional_programming_10,functional programming,3,EpsilonGreedy,33,D,1.0,1.0,180.0
+functional_programming_17,functional programming,2,EpsilonGreedy,33,C,1.0,1.0,144.6
+functional_programming_2,functional programming,2,EpsilonGreedy,33,A,1.0,1.0,25.0
+functional_programming_8,functional programming,3,EpsilonGreedy,33,D,1.0,1.0,137.4
+functional_programming_9,functional programming,2,EpsilonGreedy,33,A,1.0,1.0,48.0
+generators_and_iterators_10,generators_and_iterators,1,EpsilonGreedy,33,D,1.0,1.0,106.2
+generators_and_iterators_14,generators_and_iterators,3,EpsilonGreedy,33,D,0.2,0.2,209.2
+generators_and_iterators_17,generators_and_iterators,3,EpsilonGreedy,33,D,1.0,1.0,236.4
+generators_and_iterators_19,generators_and_iterators,3,EpsilonGreedy,33,D,1.0,1.0,150.0
+generators_and_iterators_2,generators_and_iterators,2,EpsilonGreedy,33,A,0.6,0.7333333333333333,27.8
+generators_and_iterators_23,generators_and_iterators,2,EpsilonGreedy,33,A,1.0,1.0,34.0
+generators_and_iterators_9,generators_and_iterators,2,EpsilonGreedy,33,D,1.0,1.0,108.0
+http_web_1,http_web,1,EpsilonGreedy,33,D,1.0,1.0,265.6
+http_web_21,http_web,2,EpsilonGreedy,33,D,1.0,1.0,150.4
+http_web_24,http_web,2,EpsilonGreedy,33,D,1.0,1.0,176.2
+http_web_25,http_web,1,EpsilonGreedy,33,D,1.0,1.0,157.8
+http_web_5,http_web,1,EpsilonGreedy,33,D,1.0,1.0,128.6
+http_web_6,http_web,1,EpsilonGreedy,33,D,1.0,1.0,111.0
+logging_module_1,logging_module,1,EpsilonGreedy,33,D,1.0,1.0,188.4
+logging_module_15,logging_module,3,EpsilonGreedy,33,B,0.8,0.9,228.6
+logging_module_18,logging_module,2,EpsilonGreedy,33,D,0.4,0.48,246.4
+object_identity_18,object identity,3,EpsilonGreedy,33,D,1.0,1.0,109.2
+object_identity_23,object identity,2,EpsilonGreedy,33,D,0.8,0.8,141.4
+object_identity_29,object identity,2,EpsilonGreedy,33,D,1.0,1.0,185.0
+object_identity_9,object identity,1,EpsilonGreedy,33,D,1.0,1.0,139.4
+pathlib_module_15,pathlib_module,3,EpsilonGreedy,33,D,0.2,0.3333333333333333,246.4
+pathlib_module_18,pathlib_module,2,EpsilonGreedy,33,D,1.0,1.0,120.4
+pathlib_module_5,pathlib_module,1,EpsilonGreedy,33,D,1.0,1.0,135.8
+pathlib_module_7,pathlib_module,2,EpsilonGreedy,33,D,1.0,1.0,163.0
+primitive_data_types_1,primitive data types,1,EpsilonGreedy,33,D,1.0,1.0,122.4
+primitive_data_types_18,primitive data types,1,EpsilonGreedy,33,D,0.8,0.9,112.6
+primitive_data_types_19,primitive data types,1,EpsilonGreedy,33,D,1.0,1.0,105.4
+primitive_data_types_3,primitive data types,1,EpsilonGreedy,33,D,0.6,0.6,97.0
+random_module_10,random module,1,EpsilonGreedy,33,D,1.0,1.0,146.8
+random_module_12,random module,2,EpsilonGreedy,33,B,0.2,0.2,169.8
+random_module_14,random module,1,EpsilonGreedy,33,D,1.0,1.0,96.2
+random_module_20,random module,3,EpsilonGreedy,33,B,0.6,0.7333333333333333,179.8
+random_module_3,random module,1,EpsilonGreedy,33,B,0.4,0.7,147.4
+random_module_6,random module,2,EpsilonGreedy,33,D,1.0,1.0,167.6
+random_module_8,random module,2,EpsilonGreedy,33,D,1.0,1.0,135.2
+sorting_12,sorting and slicing,2,EpsilonGreedy,33,D,1.0,1.0,105.2
+sorting_15,sorting and slicing,3,EpsilonGreedy,33,A,1.0,1.0,25.0
+sorting_17,sorting and slicing,1,EpsilonGreedy,33,D,1.0,1.0,139.4
+sorting_4,sorting and slicing,2,EpsilonGreedy,33,A,1.0,1.0,42.4
+typing_1,typing,2,EpsilonGreedy,33,B,0.6,0.8666666666666666,230.2
+typing_11,typing,2,EpsilonGreedy,33,D,1.0,1.0,109.2
+typing_15,typing,2,EpsilonGreedy,33,B,1.0,1.0,121.2
+typing_2,typing,2,EpsilonGreedy,33,B,0.6,0.8666666666666666,220.6
+typing_8,typing,1,EpsilonGreedy,33,B,1.0,1.0,279.0
+compound_data_types_13,compound data types,2,EpsilonGreedy,44,B,0.0,0.5,201.8
+compound_data_types_17,compound data types,1,EpsilonGreedy,44,A,1.0,1.0,37.8
+compound_data_types_2,compound data types,1,EpsilonGreedy,44,B,1.0,1.0,244.0
+compound_data_types_24,compound data types,1,EpsilonGreedy,44,C,1.0,1.0,144.0
+compound_data_types_26,compound data types,2,EpsilonGreedy,44,B,0.8,0.8,246.2
+compound_data_types_3,compound data types,1,EpsilonGreedy,44,C,1.0,1.0,83.6
+compound_data_types_6,compound data types,1,EpsilonGreedy,44,C,1.0,1.0,99.0
+compound_data_types_7,compound data types,1,EpsilonGreedy,44,C,0.0,0.5,166.4
+concurrency_18,concurrency,3,EpsilonGreedy,44,B,1.0,1.0,289.8
+concurrency_19,concurrency,3,EpsilonGreedy,44,B,0.4,0.6,217.6
+concurrency_20,concurrency,3,EpsilonGreedy,44,B,0.8,0.8666666666666666,280.2
+concurrency_22,concurrency,3,EpsilonGreedy,44,B,0.6,0.8,257.0
+data_structure_10,data structure,2,EpsilonGreedy,44,C,1.0,1.0,104.0
+data_structure_12,data structure,1,EpsilonGreedy,44,B,1.0,1.0,180.0
+data_structure_17,data structure,3,EpsilonGreedy,44,C,0.8,0.9,101.4
+data_structure_6,data structure,2,EpsilonGreedy,44,B,1.0,1.0,232.8
+data_structure_8,data structure,2,EpsilonGreedy,44,B,0.0,0.0,280.2
+datetime_module_15,datetime_module,2,EpsilonGreedy,44,B,0.8,0.8666666666666666,403.2
+datetime_module_24,datetime_module,1,EpsilonGreedy,44,B,0.0,0.25,346.6
+datetime_module_9,datetime_module,1,EpsilonGreedy,44,C,1.0,1.0,153.8
+decorator_14,decorator,3,EpsilonGreedy,44,B,1.0,1.0,259.8
+decorator_15,decorator,3,EpsilonGreedy,44,B,0.2,0.4,286.0
+decorator_17,decorator,2,EpsilonGreedy,44,B,1.0,1.0,175.8
+decorator_2,decorator,3,EpsilonGreedy,44,A,1.0,1.0,57.0
+decorator_21,decorator,3,EpsilonGreedy,44,B,1.0,1.0,242.8
+decorator_5,decorator,3,EpsilonGreedy,44,C,1.0,1.0,209.6
+design_pattern_20,design_pattern,3,EpsilonGreedy,44,B,0.6,0.7,208.0
+design_pattern_22,design_pattern,3,EpsilonGreedy,44,B,1.0,1.0,196.6
+error_handling_16,error handling,1,EpsilonGreedy,44,A,0.0,0.5,25.8
+error_handling_2,error handling,1,EpsilonGreedy,44,A,1.0,1.0,37.0
+error_handling_9,error handling,3,EpsilonGreedy,44,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,EpsilonGreedy,44,B,1.0,1.0,300.0
+file_formats_3,file_formats,2,EpsilonGreedy,44,B,1.0,1.0,396.8
+file_formats_6,file_formats,2,EpsilonGreedy,44,D,1.0,1.0,244.6
+file_formats_7,file_formats,2,EpsilonGreedy,44,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,EpsilonGreedy,44,B,0.8,0.9,258.6
+function_argument_1,function argument,1,EpsilonGreedy,44,C,1.0,1.0,102.2
+function_argument_10,function argument,2,EpsilonGreedy,44,C,0.0,0.4,134.0
+function_argument_14,function argument,2,EpsilonGreedy,44,A,1.0,1.0,32.0
+function_argument_19,function argument,2,EpsilonGreedy,44,B,1.0,1.0,205.0
+function_argument_6,function argument,3,EpsilonGreedy,44,A,1.0,1.0,33.0
+function_argument_8,function argument,3,EpsilonGreedy,44,D,1.0,1.0,145.6
+functional_programming_10,functional programming,3,EpsilonGreedy,44,C,1.0,1.0,158.0
+functional_programming_17,functional programming,2,EpsilonGreedy,44,A,1.0,1.0,32.0
+functional_programming_2,functional programming,2,EpsilonGreedy,44,B,0.2,0.8,238.0
+functional_programming_8,functional programming,3,EpsilonGreedy,44,C,1.0,1.0,102.6
+functional_programming_9,functional programming,2,EpsilonGreedy,44,A,1.0,1.0,48.0
+generators_and_iterators_10,generators_and_iterators,1,EpsilonGreedy,44,C,1.0,1.0,91.6
+generators_and_iterators_14,generators_and_iterators,3,EpsilonGreedy,44,C,1.0,1.0,184.4
+generators_and_iterators_17,generators_and_iterators,3,EpsilonGreedy,44,C,0.4,0.5,327.4
+generators_and_iterators_19,generators_and_iterators,3,EpsilonGreedy,44,C,1.0,1.0,125.2
+generators_and_iterators_2,generators_and_iterators,2,EpsilonGreedy,44,B,0.2,0.4666666666666666,216.6
+generators_and_iterators_23,generators_and_iterators,2,EpsilonGreedy,44,B,1.0,1.0,185.6
+generators_and_iterators_9,generators_and_iterators,2,EpsilonGreedy,44,C,1.0,1.0,98.2
+http_web_1,http_web,1,EpsilonGreedy,44,B,1.0,1.0,253.6
+http_web_21,http_web,2,EpsilonGreedy,44,B,1.0,1.0,223.0
+http_web_24,http_web,2,EpsilonGreedy,44,D,1.0,1.0,176.2
+http_web_25,http_web,1,EpsilonGreedy,44,B,0.4,0.6,234.0
+http_web_5,http_web,1,EpsilonGreedy,44,B,1.0,1.0,214.0
+http_web_6,http_web,1,EpsilonGreedy,44,B,0.8,0.8666666666666666,228.8
+logging_module_1,logging_module,1,EpsilonGreedy,44,B,1.0,1.0,276.8
+logging_module_15,logging_module,3,EpsilonGreedy,44,B,0.8,0.9,228.6
+logging_module_18,logging_module,2,EpsilonGreedy,44,B,0.0,0.08,244.0
+object_identity_18,object identity,3,EpsilonGreedy,44,B,1.0,1.0,248.6
+object_identity_23,object identity,2,EpsilonGreedy,44,B,0.8,0.8,218.6
+object_identity_29,object identity,2,EpsilonGreedy,44,C,1.0,1.0,142.0
+object_identity_9,object identity,1,EpsilonGreedy,44,C,1.0,1.0,118.4
+pathlib_module_15,pathlib_module,3,EpsilonGreedy,44,C,0.2,0.5333333333333333,168.6
+pathlib_module_18,pathlib_module,2,EpsilonGreedy,44,C,1.0,1.0,139.2
+pathlib_module_5,pathlib_module,1,EpsilonGreedy,44,C,1.0,1.0,197.6
+pathlib_module_7,pathlib_module,2,EpsilonGreedy,44,C,0.8,0.8,206.8
+primitive_data_types_1,primitive data types,1,EpsilonGreedy,44,C,1.0,1.0,161.2
+primitive_data_types_18,primitive data types,1,EpsilonGreedy,44,C,1.0,1.0,182.8
+primitive_data_types_19,primitive data types,1,EpsilonGreedy,44,C,1.0,1.0,133.0
+primitive_data_types_3,primitive data types,1,EpsilonGreedy,44,C,1.0,1.0,136.8
+random_module_10,random module,1,EpsilonGreedy,44,C,1.0,1.0,156.6
+random_module_12,random module,2,EpsilonGreedy,44,C,0.6,0.6,119.0
+random_module_14,random module,1,EpsilonGreedy,44,C,1.0,1.0,148.8
+random_module_20,random module,3,EpsilonGreedy,44,B,0.6,0.7333333333333333,179.8
+random_module_3,random module,1,EpsilonGreedy,44,C,1.0,1.0,103.8
+random_module_6,random module,2,EpsilonGreedy,44,C,1.0,1.0,137.6
+random_module_8,random module,2,EpsilonGreedy,44,C,1.0,1.0,199.8
+sorting_12,sorting and slicing,2,EpsilonGreedy,44,C,1.0,1.0,77.6
+sorting_15,sorting and slicing,3,EpsilonGreedy,44,A,1.0,1.0,25.0
+sorting_17,sorting and slicing,1,EpsilonGreedy,44,C,0.4,0.5999999999999999,174.0
+sorting_4,sorting and slicing,2,EpsilonGreedy,44,A,1.0,1.0,42.4
+typing_1,typing,2,EpsilonGreedy,44,A,1.0,1.0,38.4
+typing_11,typing,2,EpsilonGreedy,44,C,1.0,1.0,101.6
+typing_15,typing,2,EpsilonGreedy,44,B,1.0,1.0,121.2
+typing_2,typing,2,EpsilonGreedy,44,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,EpsilonGreedy,44,B,1.0,1.0,279.0
+compound_data_types_13,compound data types,2,EpsilonGreedy,55,C,0.6,0.8,217.4
+compound_data_types_17,compound data types,1,EpsilonGreedy,55,C,1.0,1.0,131.4
+compound_data_types_2,compound data types,1,EpsilonGreedy,55,A,1.0,1.0,22.2
+compound_data_types_24,compound data types,1,EpsilonGreedy,55,C,1.0,1.0,144.0
+compound_data_types_26,compound data types,2,EpsilonGreedy,55,C,0.6,0.7333333333333333,214.0
+compound_data_types_3,compound data types,1,EpsilonGreedy,55,C,1.0,1.0,83.6
+compound_data_types_6,compound data types,1,EpsilonGreedy,55,C,1.0,1.0,99.0
+compound_data_types_7,compound data types,1,EpsilonGreedy,55,C,0.0,0.5,166.4
+concurrency_18,concurrency,3,EpsilonGreedy,55,C,0.6,0.8,164.8
+concurrency_19,concurrency,3,EpsilonGreedy,55,C,1.0,1.0,139.4
+concurrency_20,concurrency,3,EpsilonGreedy,55,A,1.0,1.0,76.2
+concurrency_22,concurrency,3,EpsilonGreedy,55,A,0.8,0.9,92.6
+data_structure_10,data structure,2,EpsilonGreedy,55,A,1.0,1.0,27.0
+data_structure_12,data structure,1,EpsilonGreedy,55,B,1.0,1.0,180.0
+data_structure_17,data structure,3,EpsilonGreedy,55,C,0.8,0.9,101.4
+data_structure_6,data structure,2,EpsilonGreedy,55,C,0.8,0.9,224.0
+data_structure_8,data structure,2,EpsilonGreedy,55,C,0.0,0.0,176.6
+datetime_module_15,datetime_module,2,EpsilonGreedy,55,C,0.8,0.8,442.4
+datetime_module_24,datetime_module,1,EpsilonGreedy,55,C,1.0,1.0,196.8
+datetime_module_9,datetime_module,1,EpsilonGreedy,55,C,1.0,1.0,153.8
+decorator_14,decorator,3,EpsilonGreedy,55,C,0.8,0.8,180.0
+decorator_15,decorator,3,EpsilonGreedy,55,C,1.0,1.0,282.2
+decorator_17,decorator,2,EpsilonGreedy,55,C,1.0,1.0,226.4
+decorator_2,decorator,3,EpsilonGreedy,55,C,0.8,0.9333333333333332,228.8
+decorator_21,decorator,3,EpsilonGreedy,55,C,1.0,1.0,248.6
+decorator_5,decorator,3,EpsilonGreedy,55,C,1.0,1.0,209.6
+design_pattern_20,design_pattern,3,EpsilonGreedy,55,C,0.8,0.8,224.8
+design_pattern_22,design_pattern,3,EpsilonGreedy,55,C,1.0,1.0,189.6
+error_handling_16,error handling,1,EpsilonGreedy,55,C,0.4,0.7,176.8
+error_handling_2,error handling,1,EpsilonGreedy,55,C,1.0,1.0,173.4
+error_handling_9,error handling,3,EpsilonGreedy,55,C,0.8,0.9,156.2
+file_formats_11,file_formats,2,EpsilonGreedy,55,C,1.0,1.0,164.0
+file_formats_3,file_formats,2,EpsilonGreedy,55,C,1.0,1.0,265.2
+file_formats_6,file_formats,2,EpsilonGreedy,55,C,0.8,0.8,304.0
+file_formats_7,file_formats,2,EpsilonGreedy,55,C,1.0,1.0,222.6
+file_formats_9,file_formats,1,EpsilonGreedy,55,C,1.0,1.0,169.6
+function_argument_1,function argument,1,EpsilonGreedy,55,C,1.0,1.0,102.2
+function_argument_10,function argument,2,EpsilonGreedy,55,C,0.0,0.4,134.0
+function_argument_14,function argument,2,EpsilonGreedy,55,C,1.0,1.0,126.2
+function_argument_19,function argument,2,EpsilonGreedy,55,C,1.0,1.0,187.8
+function_argument_6,function argument,3,EpsilonGreedy,55,C,1.0,1.0,106.4
+function_argument_8,function argument,3,EpsilonGreedy,55,C,1.0,1.0,166.2
+functional_programming_10,functional programming,3,EpsilonGreedy,55,C,1.0,1.0,158.0
+functional_programming_17,functional programming,2,EpsilonGreedy,55,C,1.0,1.0,144.6
+functional_programming_2,functional programming,2,EpsilonGreedy,55,D,1.0,1.0,166.2
+functional_programming_8,functional programming,3,EpsilonGreedy,55,C,1.0,1.0,102.6
+functional_programming_9,functional programming,2,EpsilonGreedy,55,D,1.0,1.0,148.6
+generators_and_iterators_10,generators_and_iterators,1,EpsilonGreedy,55,C,1.0,1.0,91.6
+generators_and_iterators_14,generators_and_iterators,3,EpsilonGreedy,55,C,1.0,1.0,184.4
+generators_and_iterators_17,generators_and_iterators,3,EpsilonGreedy,55,C,0.4,0.5,327.4
+generators_and_iterators_19,generators_and_iterators,3,EpsilonGreedy,55,C,1.0,1.0,125.2
+generators_and_iterators_2,generators_and_iterators,2,EpsilonGreedy,55,D,0.0,0.3333333333333333,145.2
+generators_and_iterators_23,generators_and_iterators,2,EpsilonGreedy,55,D,1.0,1.0,131.4
+generators_and_iterators_9,generators_and_iterators,2,EpsilonGreedy,55,C,1.0,1.0,98.2
+http_web_1,http_web,1,EpsilonGreedy,55,C,1.0,1.0,217.2
+http_web_21,http_web,2,EpsilonGreedy,55,C,1.0,1.0,202.6
+http_web_24,http_web,2,EpsilonGreedy,55,C,0.2,0.2,206.8
+http_web_25,http_web,1,EpsilonGreedy,55,C,0.6,0.6666666666666666,175.4
+http_web_5,http_web,1,EpsilonGreedy,55,C,1.0,1.0,95.2
+http_web_6,http_web,1,EpsilonGreedy,55,C,0.8,0.8666666666666668,108.6
+logging_module_1,logging_module,1,EpsilonGreedy,55,A,1.0,1.0,119.8
+logging_module_15,logging_module,3,EpsilonGreedy,55,A,1.0,1.0,81.0
+logging_module_18,logging_module,2,EpsilonGreedy,55,C,0.0,0.16,366.4
+object_identity_18,object identity,3,EpsilonGreedy,55,C,0.8,0.8,160.6
+object_identity_23,object identity,2,EpsilonGreedy,55,C,0.2,0.2,203.0
+object_identity_29,object identity,2,EpsilonGreedy,55,C,1.0,1.0,142.0
+object_identity_9,object identity,1,EpsilonGreedy,55,C,1.0,1.0,118.4
+pathlib_module_15,pathlib_module,3,EpsilonGreedy,55,C,0.2,0.5333333333333333,168.6
+pathlib_module_18,pathlib_module,2,EpsilonGreedy,55,C,1.0,1.0,139.2
+pathlib_module_5,pathlib_module,1,EpsilonGreedy,55,C,1.0,1.0,197.6
+pathlib_module_7,pathlib_module,2,EpsilonGreedy,55,C,0.8,0.8,206.8
+primitive_data_types_1,primitive data types,1,EpsilonGreedy,55,C,1.0,1.0,161.2
+primitive_data_types_18,primitive data types,1,EpsilonGreedy,55,C,1.0,1.0,182.8
+primitive_data_types_19,primitive data types,1,EpsilonGreedy,55,C,1.0,1.0,133.0
+primitive_data_types_3,primitive data types,1,EpsilonGreedy,55,C,1.0,1.0,136.8
+random_module_10,random module,1,EpsilonGreedy,55,C,1.0,1.0,156.6
+random_module_12,random module,2,EpsilonGreedy,55,A,0.8,0.8,23.4
+random_module_14,random module,1,EpsilonGreedy,55,C,1.0,1.0,148.8
+random_module_20,random module,3,EpsilonGreedy,55,A,0.4,0.6,86.0
+random_module_3,random module,1,EpsilonGreedy,55,C,1.0,1.0,103.8
+random_module_6,random module,2,EpsilonGreedy,55,C,1.0,1.0,137.6
+random_module_8,random module,2,EpsilonGreedy,55,C,1.0,1.0,199.8
+sorting_12,sorting and slicing,2,EpsilonGreedy,55,C,1.0,1.0,77.6
+sorting_15,sorting and slicing,3,EpsilonGreedy,55,D,1.0,1.0,145.6
+sorting_17,sorting and slicing,1,EpsilonGreedy,55,C,0.4,0.5999999999999999,174.0
+sorting_4,sorting and slicing,2,EpsilonGreedy,55,D,1.0,1.0,154.0
+typing_1,typing,2,EpsilonGreedy,55,C,0.0,0.6666666666666666,151.0
+typing_11,typing,2,EpsilonGreedy,55,C,1.0,1.0,101.6
+typing_15,typing,2,EpsilonGreedy,55,A,1.0,1.0,35.0
+typing_2,typing,2,EpsilonGreedy,55,C,0.4,0.7999999999999999,164.4
+typing_8,typing,1,EpsilonGreedy,55,C,1.0,1.0,132.0
+compound_data_types_13,compound data types,2,LinUCB,11,A,0.4,0.7,42.0
+compound_data_types_17,compound data types,1,LinUCB,11,A,1.0,1.0,37.8
+compound_data_types_2,compound data types,1,LinUCB,11,B,1.0,1.0,244.0
+compound_data_types_24,compound data types,1,LinUCB,11,A,1.0,1.0,24.0
+compound_data_types_26,compound data types,2,LinUCB,11,A,1.0,1.0,35.0
+compound_data_types_3,compound data types,1,LinUCB,11,A,1.0,1.0,38.2
+compound_data_types_6,compound data types,1,LinUCB,11,A,1.0,1.0,28.0
+compound_data_types_7,compound data types,1,LinUCB,11,A,0.0,0.5,21.0
+concurrency_18,concurrency,3,LinUCB,11,C,0.6,0.8,164.8
+concurrency_19,concurrency,3,LinUCB,11,A,1.0,1.0,33.0
+concurrency_20,concurrency,3,LinUCB,11,C,1.0,1.0,197.4
+concurrency_22,concurrency,3,LinUCB,11,C,0.8,0.9,302.4
+data_structure_10,data structure,2,LinUCB,11,C,1.0,1.0,104.0
+data_structure_12,data structure,1,LinUCB,11,D,1.0,1.0,137.0
+data_structure_17,data structure,3,LinUCB,11,C,0.8,0.9,101.4
+data_structure_6,data structure,2,LinUCB,11,C,0.8,0.9,224.0
+data_structure_8,data structure,2,LinUCB,11,A,0.0,0.0,119.8
+datetime_module_15,datetime_module,2,LinUCB,11,A,1.0,1.0,219.6
+datetime_module_24,datetime_module,1,LinUCB,11,A,1.0,1.0,45.0
+datetime_module_9,datetime_module,1,LinUCB,11,A,1.0,1.0,28.0
+decorator_14,decorator,3,LinUCB,11,C,0.8,0.8,180.0
+decorator_15,decorator,3,LinUCB,11,C,1.0,1.0,282.2
+decorator_17,decorator,2,LinUCB,11,C,1.0,1.0,226.4
+decorator_2,decorator,3,LinUCB,11,A,1.0,1.0,57.0
+decorator_21,decorator,3,LinUCB,11,A,1.0,1.0,93.0
+decorator_5,decorator,3,LinUCB,11,A,1.0,1.0,51.0
+design_pattern_20,design_pattern,3,LinUCB,11,C,0.8,0.8,224.8
+design_pattern_22,design_pattern,3,LinUCB,11,A,1.0,1.0,70.0
+error_handling_16,error handling,1,LinUCB,11,A,0.0,0.5,25.8
+error_handling_2,error handling,1,LinUCB,11,A,1.0,1.0,37.0
+error_handling_9,error handling,3,LinUCB,11,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,LinUCB,11,A,1.0,1.0,35.0
+file_formats_3,file_formats,2,LinUCB,11,A,1.0,1.0,103.4
+file_formats_6,file_formats,2,LinUCB,11,D,1.0,1.0,244.6
+file_formats_7,file_formats,2,LinUCB,11,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,LinUCB,11,A,1.0,1.0,46.2
+function_argument_1,function argument,1,LinUCB,11,A,1.0,1.0,18.0
+function_argument_10,function argument,2,LinUCB,11,A,0.0,0.0,31.0
+function_argument_14,function argument,2,LinUCB,11,A,1.0,1.0,32.0
+function_argument_19,function argument,2,LinUCB,11,A,1.0,1.0,47.0
+function_argument_6,function argument,3,LinUCB,11,A,1.0,1.0,33.0
+function_argument_8,function argument,3,LinUCB,11,A,1.0,1.0,31.0
+functional_programming_10,functional programming,3,LinUCB,11,A,1.0,1.0,22.4
+functional_programming_17,functional programming,2,LinUCB,11,A,1.0,1.0,32.0
+functional_programming_2,functional programming,2,LinUCB,11,D,1.0,1.0,166.2
+functional_programming_8,functional programming,3,LinUCB,11,A,1.0,1.0,25.0
+functional_programming_9,functional programming,2,LinUCB,11,D,1.0,1.0,148.6
+generators_and_iterators_10,generators_and_iterators,1,LinUCB,11,A,1.0,1.0,27.0
+generators_and_iterators_14,generators_and_iterators,3,LinUCB,11,A,1.0,1.0,33.0
+generators_and_iterators_17,generators_and_iterators,3,LinUCB,11,A,1.0,1.0,170.2
+generators_and_iterators_19,generators_and_iterators,3,LinUCB,11,A,1.0,1.0,25.0
+generators_and_iterators_2,generators_and_iterators,2,LinUCB,11,D,0.0,0.3333333333333333,145.2
+generators_and_iterators_23,generators_and_iterators,2,LinUCB,11,D,1.0,1.0,131.4
+generators_and_iterators_9,generators_and_iterators,2,LinUCB,11,A,1.0,1.0,18.0
+http_web_1,http_web,1,LinUCB,11,A,1.0,1.0,75.2
+http_web_21,http_web,2,LinUCB,11,A,1.0,1.0,63.2
+http_web_24,http_web,2,LinUCB,11,D,1.0,1.0,176.2
+http_web_25,http_web,1,LinUCB,11,A,1.0,1.0,39.2
+http_web_5,http_web,1,LinUCB,11,A,1.0,1.0,22.6
+http_web_6,http_web,1,LinUCB,11,A,1.0,1.0,21.2
+logging_module_1,logging_module,1,LinUCB,11,C,1.0,1.0,283.0
+logging_module_15,logging_module,3,LinUCB,11,C,1.0,1.0,274.4
+logging_module_18,logging_module,2,LinUCB,11,A,0.0,0.24000000000000005,130.8
+object_identity_18,object identity,3,LinUCB,11,A,1.0,1.0,45.0
+object_identity_23,object identity,2,LinUCB,11,A,0.4,0.4,38.4
+object_identity_29,object identity,2,LinUCB,11,A,1.0,1.0,22.0
+object_identity_9,object identity,1,LinUCB,11,A,1.0,1.0,24.8
+pathlib_module_15,pathlib_module,3,LinUCB,11,A,0.2,0.3333333333333333,204.6
+pathlib_module_18,pathlib_module,2,LinUCB,11,A,1.0,1.0,26.0
+pathlib_module_5,pathlib_module,1,LinUCB,11,A,0.4,0.4,52.0
+pathlib_module_7,pathlib_module,2,LinUCB,11,A,1.0,1.0,33.2
+primitive_data_types_1,primitive data types,1,LinUCB,11,A,1.0,1.0,25.0
+primitive_data_types_18,primitive data types,1,LinUCB,11,A,1.0,1.0,27.0
+primitive_data_types_19,primitive data types,1,LinUCB,11,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,LinUCB,11,A,1.0,1.0,23.0
+random_module_10,random module,1,LinUCB,11,C,1.0,1.0,156.6
+random_module_12,random module,2,LinUCB,11,C,0.6,0.6,119.0
+random_module_14,random module,1,LinUCB,11,A,1.0,1.0,32.0
+random_module_20,random module,3,LinUCB,11,C,0.8,0.8666666666666666,165.6
+random_module_3,random module,1,LinUCB,11,C,1.0,1.0,103.8
+random_module_6,random module,2,LinUCB,11,C,1.0,1.0,137.6
+random_module_8,random module,2,LinUCB,11,C,1.0,1.0,199.8
+sorting_12,sorting and slicing,2,LinUCB,11,A,1.0,1.0,17.0
+sorting_15,sorting and slicing,3,LinUCB,11,D,1.0,1.0,145.6
+sorting_17,sorting and slicing,1,LinUCB,11,A,1.0,1.0,25.6
+sorting_4,sorting and slicing,2,LinUCB,11,D,1.0,1.0,154.0
+typing_1,typing,2,LinUCB,11,A,1.0,1.0,38.4
+typing_11,typing,2,LinUCB,11,A,1.0,1.0,21.8
+typing_15,typing,2,LinUCB,11,C,1.0,1.0,101.0
+typing_2,typing,2,LinUCB,11,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,LinUCB,11,C,1.0,1.0,132.0
+compound_data_types_13,compound data types,2,LinUCB,22,A,0.4,0.7,42.0
+compound_data_types_17,compound data types,1,LinUCB,22,A,1.0,1.0,37.8
+compound_data_types_2,compound data types,1,LinUCB,22,B,1.0,1.0,244.0
+compound_data_types_24,compound data types,1,LinUCB,22,A,1.0,1.0,24.0
+compound_data_types_26,compound data types,2,LinUCB,22,A,1.0,1.0,35.0
+compound_data_types_3,compound data types,1,LinUCB,22,D,1.0,1.0,131.6
+compound_data_types_6,compound data types,1,LinUCB,22,A,1.0,1.0,28.0
+compound_data_types_7,compound data types,1,LinUCB,22,A,0.0,0.5,21.0
+concurrency_18,concurrency,3,LinUCB,22,B,1.0,1.0,289.8
+concurrency_19,concurrency,3,LinUCB,22,D,0.8,0.9,130.4
+concurrency_20,concurrency,3,LinUCB,22,B,0.8,0.8666666666666666,280.2
+concurrency_22,concurrency,3,LinUCB,22,C,0.8,0.9,302.4
+data_structure_10,data structure,2,LinUCB,22,B,1.0,1.0,145.2
+data_structure_12,data structure,1,LinUCB,22,A,1.0,1.0,16.0
+data_structure_17,data structure,3,LinUCB,22,D,0.8,0.8,156.6
+data_structure_6,data structure,2,LinUCB,22,A,1.0,1.0,93.8
+data_structure_8,data structure,2,LinUCB,22,A,0.0,0.0,119.8
+datetime_module_15,datetime_module,2,LinUCB,22,D,0.4,0.6,260.8
+datetime_module_24,datetime_module,1,LinUCB,22,D,1.0,1.0,169.6
+datetime_module_9,datetime_module,1,LinUCB,22,D,1.0,1.0,186.0
+decorator_14,decorator,3,LinUCB,22,C,0.8,0.8,180.0
+decorator_15,decorator,3,LinUCB,22,B,0.2,0.4,286.0
+decorator_17,decorator,2,LinUCB,22,C,1.0,1.0,226.4
+decorator_2,decorator,3,LinUCB,22,B,1.0,1.0,170.4
+decorator_21,decorator,3,LinUCB,22,D,1.0,1.0,258.2
+decorator_5,decorator,3,LinUCB,22,A,1.0,1.0,51.0
+design_pattern_20,design_pattern,3,LinUCB,22,C,0.8,0.8,224.8
+design_pattern_22,design_pattern,3,LinUCB,22,D,1.0,1.0,222.0
+error_handling_16,error handling,1,LinUCB,22,C,0.4,0.7,176.8
+error_handling_2,error handling,1,LinUCB,22,A,1.0,1.0,37.0
+error_handling_9,error handling,3,LinUCB,22,C,0.8,0.9,156.2
+file_formats_11,file_formats,2,LinUCB,22,A,1.0,1.0,35.0
+file_formats_3,file_formats,2,LinUCB,22,A,1.0,1.0,103.4
+file_formats_6,file_formats,2,LinUCB,22,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,LinUCB,22,B,0.8,0.9,293.6
+file_formats_9,file_formats,1,LinUCB,22,D,1.0,1.0,155.4
+function_argument_1,function argument,1,LinUCB,22,D,1.0,1.0,89.4
+function_argument_10,function argument,2,LinUCB,22,D,1.0,1.0,97.4
+function_argument_14,function argument,2,LinUCB,22,B,1.0,1.0,197.2
+function_argument_19,function argument,2,LinUCB,22,A,1.0,1.0,47.0
+function_argument_6,function argument,3,LinUCB,22,B,1.0,1.0,211.8
+function_argument_8,function argument,3,LinUCB,22,A,1.0,1.0,31.0
+functional_programming_10,functional programming,3,LinUCB,22,A,1.0,1.0,22.4
+functional_programming_17,functional programming,2,LinUCB,22,B,1.0,1.0,202.6
+functional_programming_2,functional programming,2,LinUCB,22,A,1.0,1.0,25.0
+functional_programming_8,functional programming,3,LinUCB,22,D,1.0,1.0,137.4
+functional_programming_9,functional programming,2,LinUCB,22,A,1.0,1.0,48.0
+generators_and_iterators_10,generators_and_iterators,1,LinUCB,22,D,1.0,1.0,106.2
+generators_and_iterators_14,generators_and_iterators,3,LinUCB,22,A,1.0,1.0,33.0
+generators_and_iterators_17,generators_and_iterators,3,LinUCB,22,D,1.0,1.0,236.4
+generators_and_iterators_19,generators_and_iterators,3,LinUCB,22,D,1.0,1.0,150.0
+generators_and_iterators_2,generators_and_iterators,2,LinUCB,22,A,0.6,0.7333333333333333,27.8
+generators_and_iterators_23,generators_and_iterators,2,LinUCB,22,A,1.0,1.0,34.0
+generators_and_iterators_9,generators_and_iterators,2,LinUCB,22,D,1.0,1.0,108.0
+http_web_1,http_web,1,LinUCB,22,D,1.0,1.0,265.6
+http_web_21,http_web,2,LinUCB,22,A,1.0,1.0,63.2
+http_web_24,http_web,2,LinUCB,22,A,1.0,1.0,56.0
+http_web_25,http_web,1,LinUCB,22,A,1.0,1.0,39.2
+http_web_5,http_web,1,LinUCB,22,D,1.0,1.0,128.6
+http_web_6,http_web,1,LinUCB,22,D,1.0,1.0,111.0
+logging_module_1,logging_module,1,LinUCB,22,B,1.0,1.0,276.8
+logging_module_15,logging_module,3,LinUCB,22,C,1.0,1.0,274.4
+logging_module_18,logging_module,2,LinUCB,22,A,0.0,0.24000000000000005,130.8
+object_identity_18,object identity,3,LinUCB,22,A,1.0,1.0,45.0
+object_identity_23,object identity,2,LinUCB,22,D,0.8,0.8,141.4
+object_identity_29,object identity,2,LinUCB,22,D,1.0,1.0,185.0
+object_identity_9,object identity,1,LinUCB,22,D,1.0,1.0,139.4
+pathlib_module_15,pathlib_module,3,LinUCB,22,D,0.2,0.3333333333333333,246.4
+pathlib_module_18,pathlib_module,2,LinUCB,22,D,1.0,1.0,120.4
+pathlib_module_5,pathlib_module,1,LinUCB,22,A,0.4,0.4,52.0
+pathlib_module_7,pathlib_module,2,LinUCB,22,A,1.0,1.0,33.2
+primitive_data_types_1,primitive data types,1,LinUCB,22,D,1.0,1.0,122.4
+primitive_data_types_18,primitive data types,1,LinUCB,22,D,0.8,0.9,112.6
+primitive_data_types_19,primitive data types,1,LinUCB,22,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,LinUCB,22,D,0.6,0.6,97.0
+random_module_10,random module,1,LinUCB,22,D,1.0,1.0,146.8
+random_module_12,random module,2,LinUCB,22,B,0.2,0.2,169.8
+random_module_14,random module,1,LinUCB,22,D,1.0,1.0,96.2
+random_module_20,random module,3,LinUCB,22,B,0.6,0.7333333333333333,179.8
+random_module_3,random module,1,LinUCB,22,B,0.4,0.7,147.4
+random_module_6,random module,2,LinUCB,22,D,1.0,1.0,167.6
+random_module_8,random module,2,LinUCB,22,D,1.0,1.0,135.2
+sorting_12,sorting and slicing,2,LinUCB,22,D,1.0,1.0,105.2
+sorting_15,sorting and slicing,3,LinUCB,22,A,1.0,1.0,25.0
+sorting_17,sorting and slicing,1,LinUCB,22,A,1.0,1.0,25.6
+sorting_4,sorting and slicing,2,LinUCB,22,C,0.8,0.9,186.4
+typing_1,typing,2,LinUCB,22,C,0.0,0.6666666666666666,151.0
+typing_11,typing,2,LinUCB,22,A,1.0,1.0,21.8
+typing_15,typing,2,LinUCB,22,B,1.0,1.0,121.2
+typing_2,typing,2,LinUCB,22,C,0.4,0.7999999999999999,164.4
+typing_8,typing,1,LinUCB,22,C,1.0,1.0,132.0
+compound_data_types_13,compound data types,2,LinUCB,33,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,LinUCB,33,A,1.0,1.0,37.8
+compound_data_types_2,compound data types,1,LinUCB,33,B,1.0,1.0,244.0
+compound_data_types_24,compound data types,1,LinUCB,33,D,1.0,1.0,139.2
+compound_data_types_26,compound data types,2,LinUCB,33,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,LinUCB,33,C,1.0,1.0,83.6
+compound_data_types_6,compound data types,1,LinUCB,33,D,1.0,1.0,135.4
+compound_data_types_7,compound data types,1,LinUCB,33,D,0.0,0.3,190.6
+concurrency_18,concurrency,3,LinUCB,33,C,0.6,0.8,164.8
+concurrency_19,concurrency,3,LinUCB,33,C,1.0,1.0,139.4
+concurrency_20,concurrency,3,LinUCB,33,B,0.8,0.8666666666666666,280.2
+concurrency_22,concurrency,3,LinUCB,33,B,0.6,0.8,257.0
+data_structure_10,data structure,2,LinUCB,33,B,1.0,1.0,145.2
+data_structure_12,data structure,1,LinUCB,33,C,1.0,1.0,133.0
+data_structure_17,data structure,3,LinUCB,33,B,0.6,0.6,148.0
+data_structure_6,data structure,2,LinUCB,33,C,0.8,0.9,224.0
+data_structure_8,data structure,2,LinUCB,33,D,0.0,0.0,194.2
+datetime_module_15,datetime_module,2,LinUCB,33,C,0.8,0.8,442.4
+datetime_module_24,datetime_module,1,LinUCB,33,C,1.0,1.0,196.8
+datetime_module_9,datetime_module,1,LinUCB,33,C,1.0,1.0,153.8
+decorator_14,decorator,3,LinUCB,33,C,0.8,0.8,180.0
+decorator_15,decorator,3,LinUCB,33,C,1.0,1.0,282.2
+decorator_17,decorator,2,LinUCB,33,C,1.0,1.0,226.4
+decorator_2,decorator,3,LinUCB,33,A,1.0,1.0,57.0
+decorator_21,decorator,3,LinUCB,33,C,1.0,1.0,248.6
+decorator_5,decorator,3,LinUCB,33,A,1.0,1.0,51.0
+design_pattern_20,design_pattern,3,LinUCB,33,C,0.8,0.8,224.8
+design_pattern_22,design_pattern,3,LinUCB,33,C,1.0,1.0,189.6
+error_handling_16,error handling,1,LinUCB,33,A,0.0,0.5,25.8
+error_handling_2,error handling,1,LinUCB,33,A,1.0,1.0,37.0
+error_handling_9,error handling,3,LinUCB,33,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,LinUCB,33,D,1.0,1.0,167.2
+file_formats_3,file_formats,2,LinUCB,33,D,1.0,1.0,243.0
+file_formats_6,file_formats,2,LinUCB,33,D,1.0,1.0,244.6
+file_formats_7,file_formats,2,LinUCB,33,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,LinUCB,33,C,1.0,1.0,169.6
+function_argument_1,function argument,1,LinUCB,33,C,1.0,1.0,102.2
+function_argument_10,function argument,2,LinUCB,33,C,0.0,0.4,134.0
+function_argument_14,function argument,2,LinUCB,33,A,1.0,1.0,32.0
+function_argument_19,function argument,2,LinUCB,33,D,1.0,1.0,178.8
+function_argument_6,function argument,3,LinUCB,33,A,1.0,1.0,33.0
+function_argument_8,function argument,3,LinUCB,33,D,1.0,1.0,145.6
+functional_programming_10,functional programming,3,LinUCB,33,D,1.0,1.0,180.0
+functional_programming_17,functional programming,2,LinUCB,33,A,1.0,1.0,32.0
+functional_programming_2,functional programming,2,LinUCB,33,C,1.0,1.0,132.4
+functional_programming_8,functional programming,3,LinUCB,33,C,1.0,1.0,102.6
+functional_programming_9,functional programming,2,LinUCB,33,C,1.0,1.0,195.0
+generators_and_iterators_10,generators_and_iterators,1,LinUCB,33,C,1.0,1.0,91.6
+generators_and_iterators_14,generators_and_iterators,3,LinUCB,33,D,0.2,0.2,209.2
+generators_and_iterators_17,generators_and_iterators,3,LinUCB,33,C,0.4,0.5,327.4
+generators_and_iterators_19,generators_and_iterators,3,LinUCB,33,C,1.0,1.0,125.2
+generators_and_iterators_2,generators_and_iterators,2,LinUCB,33,C,0.8,0.8666666666666666,126.2
+generators_and_iterators_23,generators_and_iterators,2,LinUCB,33,C,1.0,1.0,154.4
+generators_and_iterators_9,generators_and_iterators,2,LinUCB,33,C,1.0,1.0,98.2
+http_web_1,http_web,1,LinUCB,33,C,1.0,1.0,217.2
+http_web_21,http_web,2,LinUCB,33,D,1.0,1.0,150.4
+http_web_24,http_web,2,LinUCB,33,D,1.0,1.0,176.2
+http_web_25,http_web,1,LinUCB,33,C,0.6,0.6666666666666666,175.4
+http_web_5,http_web,1,LinUCB,33,C,1.0,1.0,95.2
+http_web_6,http_web,1,LinUCB,33,C,0.8,0.8666666666666668,108.6
+logging_module_1,logging_module,1,LinUCB,33,C,1.0,1.0,283.0
+logging_module_15,logging_module,3,LinUCB,33,C,1.0,1.0,274.4
+logging_module_18,logging_module,2,LinUCB,33,D,0.4,0.48,246.4
+object_identity_18,object identity,3,LinUCB,33,D,1.0,1.0,109.2
+object_identity_23,object identity,2,LinUCB,33,C,0.2,0.2,203.0
+object_identity_29,object identity,2,LinUCB,33,C,1.0,1.0,142.0
+object_identity_9,object identity,1,LinUCB,33,C,1.0,1.0,118.4
+pathlib_module_15,pathlib_module,3,LinUCB,33,C,0.2,0.5333333333333333,168.6
+pathlib_module_18,pathlib_module,2,LinUCB,33,C,1.0,1.0,139.2
+pathlib_module_5,pathlib_module,1,LinUCB,33,D,1.0,1.0,135.8
+pathlib_module_7,pathlib_module,2,LinUCB,33,D,1.0,1.0,163.0
+primitive_data_types_1,primitive data types,1,LinUCB,33,C,1.0,1.0,161.2
+primitive_data_types_18,primitive data types,1,LinUCB,33,C,1.0,1.0,182.8
+primitive_data_types_19,primitive data types,1,LinUCB,33,D,1.0,1.0,105.4
+primitive_data_types_3,primitive data types,1,LinUCB,33,C,1.0,1.0,136.8
+random_module_10,random module,1,LinUCB,33,B,1.0,1.0,200.0
+random_module_12,random module,2,LinUCB,33,B,0.2,0.2,169.8
+random_module_14,random module,1,LinUCB,33,C,1.0,1.0,148.8
+random_module_20,random module,3,LinUCB,33,B,0.6,0.7333333333333333,179.8
+random_module_3,random module,1,LinUCB,33,B,0.4,0.7,147.4
+random_module_6,random module,2,LinUCB,33,B,1.0,1.0,270.0
+random_module_8,random module,2,LinUCB,33,B,1.0,1.0,240.2
+sorting_12,sorting and slicing,2,LinUCB,33,C,1.0,1.0,77.6
+sorting_15,sorting and slicing,3,LinUCB,33,C,1.0,1.0,141.8
+sorting_17,sorting and slicing,1,LinUCB,33,D,1.0,1.0,139.4
+sorting_4,sorting and slicing,2,LinUCB,33,C,0.8,0.9,186.4
+typing_1,typing,2,LinUCB,33,A,1.0,1.0,38.4
+typing_11,typing,2,LinUCB,33,D,1.0,1.0,109.2
+typing_15,typing,2,LinUCB,33,B,1.0,1.0,121.2
+typing_2,typing,2,LinUCB,33,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,LinUCB,33,C,1.0,1.0,132.0
+compound_data_types_13,compound data types,2,LinUCB,44,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,LinUCB,44,A,1.0,1.0,37.8
+compound_data_types_2,compound data types,1,LinUCB,44,C,1.0,1.0,220.8
+compound_data_types_24,compound data types,1,LinUCB,44,A,1.0,1.0,24.0
+compound_data_types_26,compound data types,2,LinUCB,44,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,LinUCB,44,A,1.0,1.0,38.2
+compound_data_types_6,compound data types,1,LinUCB,44,A,1.0,1.0,28.0
+compound_data_types_7,compound data types,1,LinUCB,44,A,0.0,0.5,21.0
+concurrency_18,concurrency,3,LinUCB,44,C,0.6,0.8,164.8
+concurrency_19,concurrency,3,LinUCB,44,C,1.0,1.0,139.4
+concurrency_20,concurrency,3,LinUCB,44,C,1.0,1.0,197.4
+concurrency_22,concurrency,3,LinUCB,44,C,0.8,0.9,302.4
+data_structure_10,data structure,2,LinUCB,44,C,1.0,1.0,104.0
+data_structure_12,data structure,1,LinUCB,44,D,1.0,1.0,137.0
+data_structure_17,data structure,3,LinUCB,44,C,0.8,0.9,101.4
+data_structure_6,data structure,2,LinUCB,44,C,0.8,0.9,224.0
+data_structure_8,data structure,2,LinUCB,44,A,0.0,0.0,119.8
+datetime_module_15,datetime_module,2,LinUCB,44,A,1.0,1.0,219.6
+datetime_module_24,datetime_module,1,LinUCB,44,A,1.0,1.0,45.0
+datetime_module_9,datetime_module,1,LinUCB,44,A,1.0,1.0,28.0
+decorator_14,decorator,3,LinUCB,44,C,0.8,0.8,180.0
+decorator_15,decorator,3,LinUCB,44,C,1.0,1.0,282.2
+decorator_17,decorator,2,LinUCB,44,C,1.0,1.0,226.4
+decorator_2,decorator,3,LinUCB,44,B,1.0,1.0,170.4
+decorator_21,decorator,3,LinUCB,44,C,1.0,1.0,248.6
+decorator_5,decorator,3,LinUCB,44,A,1.0,1.0,51.0
+design_pattern_20,design_pattern,3,LinUCB,44,C,0.8,0.8,224.8
+design_pattern_22,design_pattern,3,LinUCB,44,C,1.0,1.0,189.6
+error_handling_16,error handling,1,LinUCB,44,C,0.4,0.7,176.8
+error_handling_2,error handling,1,LinUCB,44,C,1.0,1.0,173.4
+error_handling_9,error handling,3,LinUCB,44,C,0.8,0.9,156.2
+file_formats_11,file_formats,2,LinUCB,44,D,1.0,1.0,167.2
+file_formats_3,file_formats,2,LinUCB,44,D,1.0,1.0,243.0
+file_formats_6,file_formats,2,LinUCB,44,D,1.0,1.0,244.6
+file_formats_7,file_formats,2,LinUCB,44,B,0.8,0.9,293.6
+file_formats_9,file_formats,1,LinUCB,44,C,1.0,1.0,169.6
+function_argument_1,function argument,1,LinUCB,44,A,1.0,1.0,18.0
+function_argument_10,function argument,2,LinUCB,44,A,0.0,0.0,31.0
+function_argument_14,function argument,2,LinUCB,44,B,1.0,1.0,197.2
+function_argument_19,function argument,2,LinUCB,44,D,1.0,1.0,178.8
+function_argument_6,function argument,3,LinUCB,44,B,1.0,1.0,211.8
+function_argument_8,function argument,3,LinUCB,44,A,1.0,1.0,31.0
+functional_programming_10,functional programming,3,LinUCB,44,A,1.0,1.0,22.4
+functional_programming_17,functional programming,2,LinUCB,44,B,1.0,1.0,202.6
+functional_programming_2,functional programming,2,LinUCB,44,D,1.0,1.0,166.2
+functional_programming_8,functional programming,3,LinUCB,44,A,1.0,1.0,25.0
+functional_programming_9,functional programming,2,LinUCB,44,D,1.0,1.0,148.6
+generators_and_iterators_10,generators_and_iterators,1,LinUCB,44,A,1.0,1.0,27.0
+generators_and_iterators_14,generators_and_iterators,3,LinUCB,44,A,1.0,1.0,33.0
+generators_and_iterators_17,generators_and_iterators,3,LinUCB,44,A,1.0,1.0,170.2
+generators_and_iterators_19,generators_and_iterators,3,LinUCB,44,A,1.0,1.0,25.0
+generators_and_iterators_2,generators_and_iterators,2,LinUCB,44,D,0.0,0.3333333333333333,145.2
+generators_and_iterators_23,generators_and_iterators,2,LinUCB,44,D,1.0,1.0,131.4
+generators_and_iterators_9,generators_and_iterators,2,LinUCB,44,A,1.0,1.0,18.0
+http_web_1,http_web,1,LinUCB,44,C,1.0,1.0,217.2
+http_web_21,http_web,2,LinUCB,44,D,1.0,1.0,150.4
+http_web_24,http_web,2,LinUCB,44,D,1.0,1.0,176.2
+http_web_25,http_web,1,LinUCB,44,C,0.6,0.6666666666666666,175.4
+http_web_5,http_web,1,LinUCB,44,C,1.0,1.0,95.2
+http_web_6,http_web,1,LinUCB,44,C,0.8,0.8666666666666668,108.6
+logging_module_1,logging_module,1,LinUCB,44,C,1.0,1.0,283.0
+logging_module_15,logging_module,3,LinUCB,44,C,1.0,1.0,274.4
+logging_module_18,logging_module,2,LinUCB,44,D,0.4,0.48,246.4
+object_identity_18,object identity,3,LinUCB,44,D,1.0,1.0,109.2
+object_identity_23,object identity,2,LinUCB,44,C,0.2,0.2,203.0
+object_identity_29,object identity,2,LinUCB,44,A,1.0,1.0,22.0
+object_identity_9,object identity,1,LinUCB,44,A,1.0,1.0,24.8
+pathlib_module_15,pathlib_module,3,LinUCB,44,A,0.2,0.3333333333333333,204.6
+pathlib_module_18,pathlib_module,2,LinUCB,44,A,1.0,1.0,26.0
+pathlib_module_5,pathlib_module,1,LinUCB,44,A,0.4,0.4,52.0
+pathlib_module_7,pathlib_module,2,LinUCB,44,A,1.0,1.0,33.2
+primitive_data_types_1,primitive data types,1,LinUCB,44,A,1.0,1.0,25.0
+primitive_data_types_18,primitive data types,1,LinUCB,44,A,1.0,1.0,27.0
+primitive_data_types_19,primitive data types,1,LinUCB,44,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,LinUCB,44,A,1.0,1.0,23.0
+random_module_10,random module,1,LinUCB,44,C,1.0,1.0,156.6
+random_module_12,random module,2,LinUCB,44,C,0.6,0.6,119.0
+random_module_14,random module,1,LinUCB,44,A,1.0,1.0,32.0
+random_module_20,random module,3,LinUCB,44,C,0.8,0.8666666666666666,165.6
+random_module_3,random module,1,LinUCB,44,C,1.0,1.0,103.8
+random_module_6,random module,2,LinUCB,44,C,1.0,1.0,137.6
+random_module_8,random module,2,LinUCB,44,C,1.0,1.0,199.8
+sorting_12,sorting and slicing,2,LinUCB,44,A,1.0,1.0,17.0
+sorting_15,sorting and slicing,3,LinUCB,44,D,1.0,1.0,145.6
+sorting_17,sorting and slicing,1,LinUCB,44,A,1.0,1.0,25.6
+sorting_4,sorting and slicing,2,LinUCB,44,D,1.0,1.0,154.0
+typing_1,typing,2,LinUCB,44,C,0.0,0.6666666666666666,151.0
+typing_11,typing,2,LinUCB,44,A,1.0,1.0,21.8
+typing_15,typing,2,LinUCB,44,C,1.0,1.0,101.0
+typing_2,typing,2,LinUCB,44,C,0.4,0.7999999999999999,164.4
+typing_8,typing,1,LinUCB,44,C,1.0,1.0,132.0
+compound_data_types_13,compound data types,2,LinUCB,55,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,LinUCB,55,A,1.0,1.0,37.8
+compound_data_types_2,compound data types,1,LinUCB,55,B,1.0,1.0,244.0
+compound_data_types_24,compound data types,1,LinUCB,55,A,1.0,1.0,24.0
+compound_data_types_26,compound data types,2,LinUCB,55,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,LinUCB,55,A,1.0,1.0,38.2
+compound_data_types_6,compound data types,1,LinUCB,55,A,1.0,1.0,28.0
+compound_data_types_7,compound data types,1,LinUCB,55,A,0.0,0.5,21.0
+concurrency_18,concurrency,3,LinUCB,55,D,1.0,1.0,161.2
+concurrency_19,concurrency,3,LinUCB,55,D,0.8,0.9,130.4
+concurrency_20,concurrency,3,LinUCB,55,B,0.8,0.8666666666666666,280.2
+concurrency_22,concurrency,3,LinUCB,55,B,0.6,0.8,257.0
+data_structure_10,data structure,2,LinUCB,55,B,1.0,1.0,145.2
+data_structure_12,data structure,1,LinUCB,55,C,1.0,1.0,133.0
+data_structure_17,data structure,3,LinUCB,55,A,0.6,0.6,54.6
+data_structure_6,data structure,2,LinUCB,55,D,1.0,1.0,175.2
+data_structure_8,data structure,2,LinUCB,55,D,0.0,0.0,194.2
+datetime_module_15,datetime_module,2,LinUCB,55,D,0.4,0.6,260.8
+datetime_module_24,datetime_module,1,LinUCB,55,D,1.0,1.0,169.6
+datetime_module_9,datetime_module,1,LinUCB,55,A,1.0,1.0,28.0
+decorator_14,decorator,3,LinUCB,55,C,0.8,0.8,180.0
+decorator_15,decorator,3,LinUCB,55,D,0.8,0.9,208.6
+decorator_17,decorator,2,LinUCB,55,C,1.0,1.0,226.4
+decorator_2,decorator,3,LinUCB,55,A,1.0,1.0,57.0
+decorator_21,decorator,3,LinUCB,55,D,1.0,1.0,258.2
+decorator_5,decorator,3,LinUCB,55,A,1.0,1.0,51.0
+design_pattern_20,design_pattern,3,LinUCB,55,C,0.8,0.8,224.8
+design_pattern_22,design_pattern,3,LinUCB,55,D,1.0,1.0,222.0
+error_handling_16,error handling,1,LinUCB,55,C,0.4,0.7,176.8
+error_handling_2,error handling,1,LinUCB,55,C,1.0,1.0,173.4
+error_handling_9,error handling,3,LinUCB,55,C,0.8,0.9,156.2
+file_formats_11,file_formats,2,LinUCB,55,D,1.0,1.0,167.2
+file_formats_3,file_formats,2,LinUCB,55,D,1.0,1.0,243.0
+file_formats_6,file_formats,2,LinUCB,55,D,1.0,1.0,244.6
+file_formats_7,file_formats,2,LinUCB,55,B,0.8,0.9,293.6
+file_formats_9,file_formats,1,LinUCB,55,D,1.0,1.0,155.4
+function_argument_1,function argument,1,LinUCB,55,A,1.0,1.0,18.0
+function_argument_10,function argument,2,LinUCB,55,A,0.0,0.0,31.0
+function_argument_14,function argument,2,LinUCB,55,B,1.0,1.0,197.2
+function_argument_19,function argument,2,LinUCB,55,D,1.0,1.0,178.8
+function_argument_6,function argument,3,LinUCB,55,B,1.0,1.0,211.8
+function_argument_8,function argument,3,LinUCB,55,A,1.0,1.0,31.0
+functional_programming_10,functional programming,3,LinUCB,55,A,1.0,1.0,22.4
+functional_programming_17,functional programming,2,LinUCB,55,A,1.0,1.0,32.0
+functional_programming_2,functional programming,2,LinUCB,55,C,1.0,1.0,132.4
+functional_programming_8,functional programming,3,LinUCB,55,A,1.0,1.0,25.0
+functional_programming_9,functional programming,2,LinUCB,55,C,1.0,1.0,195.0
+generators_and_iterators_10,generators_and_iterators,1,LinUCB,55,A,1.0,1.0,27.0
+generators_and_iterators_14,generators_and_iterators,3,LinUCB,55,A,1.0,1.0,33.0
+generators_and_iterators_17,generators_and_iterators,3,LinUCB,55,A,1.0,1.0,170.2
+generators_and_iterators_19,generators_and_iterators,3,LinUCB,55,A,1.0,1.0,25.0
+generators_and_iterators_2,generators_and_iterators,2,LinUCB,55,C,0.8,0.8666666666666666,126.2
+generators_and_iterators_23,generators_and_iterators,2,LinUCB,55,C,1.0,1.0,154.4
+generators_and_iterators_9,generators_and_iterators,2,LinUCB,55,A,1.0,1.0,18.0
+http_web_1,http_web,1,LinUCB,55,D,1.0,1.0,265.6
+http_web_21,http_web,2,LinUCB,55,D,1.0,1.0,150.4
+http_web_24,http_web,2,LinUCB,55,D,1.0,1.0,176.2
+http_web_25,http_web,1,LinUCB,55,D,1.0,1.0,157.8
+http_web_5,http_web,1,LinUCB,55,D,1.0,1.0,128.6
+http_web_6,http_web,1,LinUCB,55,D,1.0,1.0,111.0
+logging_module_1,logging_module,1,LinUCB,55,D,1.0,1.0,188.4
+logging_module_15,logging_module,3,LinUCB,55,C,1.0,1.0,274.4
+logging_module_18,logging_module,2,LinUCB,55,D,0.4,0.48,246.4
+object_identity_18,object identity,3,LinUCB,55,D,1.0,1.0,109.2
+object_identity_23,object identity,2,LinUCB,55,D,0.8,0.8,141.4
+object_identity_29,object identity,2,LinUCB,55,A,1.0,1.0,22.0
+object_identity_9,object identity,1,LinUCB,55,A,1.0,1.0,24.8
+pathlib_module_15,pathlib_module,3,LinUCB,55,A,0.2,0.3333333333333333,204.6
+pathlib_module_18,pathlib_module,2,LinUCB,55,A,1.0,1.0,26.0
+pathlib_module_5,pathlib_module,1,LinUCB,55,A,0.4,0.4,52.0
+pathlib_module_7,pathlib_module,2,LinUCB,55,A,1.0,1.0,33.2
+primitive_data_types_1,primitive data types,1,LinUCB,55,A,1.0,1.0,25.0
+primitive_data_types_18,primitive data types,1,LinUCB,55,A,1.0,1.0,27.0
+primitive_data_types_19,primitive data types,1,LinUCB,55,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,LinUCB,55,A,1.0,1.0,23.0
+random_module_10,random module,1,LinUCB,55,A,1.0,1.0,45.2
+random_module_12,random module,2,LinUCB,55,B,0.2,0.2,169.8
+random_module_14,random module,1,LinUCB,55,A,1.0,1.0,32.0
+random_module_20,random module,3,LinUCB,55,B,0.6,0.7333333333333333,179.8
+random_module_3,random module,1,LinUCB,55,A,0.2,0.6,29.2
+random_module_6,random module,2,LinUCB,55,A,1.0,1.0,38.0
+random_module_8,random module,2,LinUCB,55,A,1.0,1.0,40.2
+sorting_12,sorting and slicing,2,LinUCB,55,A,1.0,1.0,17.0
+sorting_15,sorting and slicing,3,LinUCB,55,C,1.0,1.0,141.8
+sorting_17,sorting and slicing,1,LinUCB,55,A,1.0,1.0,25.6
+sorting_4,sorting and slicing,2,LinUCB,55,C,0.8,0.9,186.4
+typing_1,typing,2,LinUCB,55,C,0.0,0.6666666666666666,151.0
+typing_11,typing,2,LinUCB,55,A,1.0,1.0,21.8
+typing_15,typing,2,LinUCB,55,B,1.0,1.0,121.2
+typing_2,typing,2,LinUCB,55,C,0.4,0.7999999999999999,164.4
+typing_8,typing,1,LinUCB,55,C,1.0,1.0,132.0
+compound_data_types_13,compound data types,2,REINFORCE,11,B,0.0,0.5,201.8
+compound_data_types_17,compound data types,1,REINFORCE,11,B,1.0,1.0,224.8
+compound_data_types_2,compound data types,1,REINFORCE,11,B,1.0,1.0,244.0
+compound_data_types_24,compound data types,1,REINFORCE,11,B,1.0,1.0,202.2
+compound_data_types_26,compound data types,2,REINFORCE,11,B,0.8,0.8,246.2
+compound_data_types_3,compound data types,1,REINFORCE,11,B,1.0,1.0,174.0
+compound_data_types_6,compound data types,1,REINFORCE,11,B,1.0,1.0,210.2
+compound_data_types_7,compound data types,1,REINFORCE,11,B,0.0,0.5,275.4
+concurrency_18,concurrency,3,REINFORCE,11,C,0.6,0.8,164.8
+concurrency_19,concurrency,3,REINFORCE,11,C,1.0,1.0,139.4
+concurrency_20,concurrency,3,REINFORCE,11,C,1.0,1.0,197.4
+concurrency_22,concurrency,3,REINFORCE,11,C,0.8,0.9,302.4
+data_structure_10,data structure,2,REINFORCE,11,D,1.0,1.0,155.8
+data_structure_12,data structure,1,REINFORCE,11,D,1.0,1.0,137.0
+data_structure_17,data structure,3,REINFORCE,11,D,0.8,0.8,156.6
+data_structure_6,data structure,2,REINFORCE,11,D,1.0,1.0,175.2
+data_structure_8,data structure,2,REINFORCE,11,D,0.0,0.0,194.2
+datetime_module_15,datetime_module,2,REINFORCE,11,C,0.8,0.8,442.4
+datetime_module_24,datetime_module,1,REINFORCE,11,C,1.0,1.0,196.8
+datetime_module_9,datetime_module,1,REINFORCE,11,C,1.0,1.0,153.8
+decorator_14,decorator,3,REINFORCE,11,C,0.8,0.8,180.0
+decorator_15,decorator,3,REINFORCE,11,C,1.0,1.0,282.2
+decorator_17,decorator,2,REINFORCE,11,C,1.0,1.0,226.4
+decorator_2,decorator,3,REINFORCE,11,C,0.8,0.9333333333333332,228.8
+decorator_21,decorator,3,REINFORCE,11,C,1.0,1.0,248.6
+decorator_5,decorator,3,REINFORCE,11,C,1.0,1.0,209.6
+design_pattern_20,design_pattern,3,REINFORCE,11,A,1.0,1.0,72.6
+design_pattern_22,design_pattern,3,REINFORCE,11,A,1.0,1.0,70.0
+error_handling_16,error handling,1,REINFORCE,11,A,0.0,0.5,25.8
+error_handling_2,error handling,1,REINFORCE,11,A,1.0,1.0,37.0
+error_handling_9,error handling,3,REINFORCE,11,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,REINFORCE,11,A,1.0,1.0,35.0
+file_formats_3,file_formats,2,REINFORCE,11,A,1.0,1.0,103.4
+file_formats_6,file_formats,2,REINFORCE,11,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,REINFORCE,11,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,REINFORCE,11,B,0.8,0.9,258.6
+function_argument_1,function argument,1,REINFORCE,11,D,1.0,1.0,89.4
+function_argument_10,function argument,2,REINFORCE,11,D,1.0,1.0,97.4
+function_argument_14,function argument,2,REINFORCE,11,A,1.0,1.0,32.0
+function_argument_19,function argument,2,REINFORCE,11,A,1.0,1.0,47.0
+function_argument_6,function argument,3,REINFORCE,11,A,1.0,1.0,33.0
+function_argument_8,function argument,3,REINFORCE,11,A,1.0,1.0,31.0
+functional_programming_10,functional programming,3,REINFORCE,11,C,1.0,1.0,158.0
+functional_programming_17,functional programming,2,REINFORCE,11,A,1.0,1.0,32.0
+functional_programming_2,functional programming,2,REINFORCE,11,A,1.0,1.0,25.0
+functional_programming_8,functional programming,3,REINFORCE,11,C,1.0,1.0,102.6
+functional_programming_9,functional programming,2,REINFORCE,11,A,1.0,1.0,48.0
+generators_and_iterators_10,generators_and_iterators,1,REINFORCE,11,C,1.0,1.0,91.6
+generators_and_iterators_14,generators_and_iterators,3,REINFORCE,11,C,1.0,1.0,184.4
+generators_and_iterators_17,generators_and_iterators,3,REINFORCE,11,C,0.4,0.5,327.4
+generators_and_iterators_19,generators_and_iterators,3,REINFORCE,11,C,1.0,1.0,125.2
+generators_and_iterators_2,generators_and_iterators,2,REINFORCE,11,C,0.8,0.8666666666666666,126.2
+generators_and_iterators_23,generators_and_iterators,2,REINFORCE,11,C,1.0,1.0,154.4
+generators_and_iterators_9,generators_and_iterators,2,REINFORCE,11,C,1.0,1.0,98.2
+http_web_1,http_web,1,REINFORCE,11,B,1.0,1.0,253.6
+http_web_21,http_web,2,REINFORCE,11,B,1.0,1.0,223.0
+http_web_24,http_web,2,REINFORCE,11,A,1.0,1.0,56.0
+http_web_25,http_web,1,REINFORCE,11,B,0.4,0.6,234.0
+http_web_5,http_web,1,REINFORCE,11,B,1.0,1.0,214.0
+http_web_6,http_web,1,REINFORCE,11,B,0.8,0.8666666666666666,228.8
+logging_module_1,logging_module,1,REINFORCE,11,A,1.0,1.0,119.8
+logging_module_15,logging_module,3,REINFORCE,11,C,1.0,1.0,274.4
+logging_module_18,logging_module,2,REINFORCE,11,A,0.0,0.24000000000000005,130.8
+object_identity_18,object identity,3,REINFORCE,11,A,1.0,1.0,45.0
+object_identity_23,object identity,2,REINFORCE,11,A,0.4,0.4,38.4
+object_identity_29,object identity,2,REINFORCE,11,A,1.0,1.0,22.0
+object_identity_9,object identity,1,REINFORCE,11,A,1.0,1.0,24.8
+pathlib_module_15,pathlib_module,3,REINFORCE,11,C,0.2,0.5333333333333333,168.6
+pathlib_module_18,pathlib_module,2,REINFORCE,11,D,1.0,1.0,120.4
+pathlib_module_5,pathlib_module,1,REINFORCE,11,C,1.0,1.0,197.6
+pathlib_module_7,pathlib_module,2,REINFORCE,11,D,1.0,1.0,163.0
+primitive_data_types_1,primitive data types,1,REINFORCE,11,C,1.0,1.0,161.2
+primitive_data_types_18,primitive data types,1,REINFORCE,11,C,1.0,1.0,182.8
+primitive_data_types_19,primitive data types,1,REINFORCE,11,C,1.0,1.0,133.0
+primitive_data_types_3,primitive data types,1,REINFORCE,11,C,1.0,1.0,136.8
+random_module_10,random module,1,REINFORCE,11,D,1.0,1.0,146.8
+random_module_12,random module,2,REINFORCE,11,D,0.8,0.8,165.4
+random_module_14,random module,1,REINFORCE,11,D,1.0,1.0,96.2
+random_module_20,random module,3,REINFORCE,11,C,0.8,0.8666666666666666,165.6
+random_module_3,random module,1,REINFORCE,11,D,0.4,0.7,113.8
+random_module_6,random module,2,REINFORCE,11,D,1.0,1.0,167.6
+random_module_8,random module,2,REINFORCE,11,D,1.0,1.0,135.2
+sorting_12,sorting and slicing,2,REINFORCE,11,A,1.0,1.0,17.0
+sorting_15,sorting and slicing,3,REINFORCE,11,C,1.0,1.0,141.8
+sorting_17,sorting and slicing,1,REINFORCE,11,C,0.4,0.5999999999999999,174.0
+sorting_4,sorting and slicing,2,REINFORCE,11,C,0.8,0.9,186.4
+typing_1,typing,2,REINFORCE,11,A,1.0,1.0,38.4
+typing_11,typing,2,REINFORCE,11,D,1.0,1.0,109.2
+typing_15,typing,2,REINFORCE,11,C,1.0,1.0,101.0
+typing_2,typing,2,REINFORCE,11,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,REINFORCE,11,D,1.0,1.0,111.4
+compound_data_types_13,compound data types,2,REINFORCE,22,B,0.0,0.5,201.8
+compound_data_types_17,compound data types,1,REINFORCE,22,B,1.0,1.0,224.8
+compound_data_types_2,compound data types,1,REINFORCE,22,B,1.0,1.0,244.0
+compound_data_types_24,compound data types,1,REINFORCE,22,B,1.0,1.0,202.2
+compound_data_types_26,compound data types,2,REINFORCE,22,B,0.8,0.8,246.2
+compound_data_types_3,compound data types,1,REINFORCE,22,B,1.0,1.0,174.0
+compound_data_types_6,compound data types,1,REINFORCE,22,B,1.0,1.0,210.2
+compound_data_types_7,compound data types,1,REINFORCE,22,B,0.0,0.5,275.4
+concurrency_18,concurrency,3,REINFORCE,22,B,1.0,1.0,289.8
+concurrency_19,concurrency,3,REINFORCE,22,B,0.4,0.6,217.6
+concurrency_20,concurrency,3,REINFORCE,22,B,0.8,0.8666666666666666,280.2
+concurrency_22,concurrency,3,REINFORCE,22,B,0.6,0.8,257.0
+data_structure_10,data structure,2,REINFORCE,22,D,1.0,1.0,155.8
+data_structure_12,data structure,1,REINFORCE,22,D,1.0,1.0,137.0
+data_structure_17,data structure,3,REINFORCE,22,D,0.8,0.8,156.6
+data_structure_6,data structure,2,REINFORCE,22,D,1.0,1.0,175.2
+data_structure_8,data structure,2,REINFORCE,22,D,0.0,0.0,194.2
+datetime_module_15,datetime_module,2,REINFORCE,22,C,0.8,0.8,442.4
+datetime_module_24,datetime_module,1,REINFORCE,22,C,1.0,1.0,196.8
+datetime_module_9,datetime_module,1,REINFORCE,22,C,1.0,1.0,153.8
+decorator_14,decorator,3,REINFORCE,22,A,1.0,1.0,73.0
+decorator_15,decorator,3,REINFORCE,22,C,1.0,1.0,282.2
+decorator_17,decorator,2,REINFORCE,22,C,1.0,1.0,226.4
+decorator_2,decorator,3,REINFORCE,22,C,0.8,0.9333333333333332,228.8
+decorator_21,decorator,3,REINFORCE,22,C,1.0,1.0,248.6
+decorator_5,decorator,3,REINFORCE,22,C,1.0,1.0,209.6
+design_pattern_20,design_pattern,3,REINFORCE,22,A,1.0,1.0,72.6
+design_pattern_22,design_pattern,3,REINFORCE,22,A,1.0,1.0,70.0
+error_handling_16,error handling,1,REINFORCE,22,A,0.0,0.5,25.8
+error_handling_2,error handling,1,REINFORCE,22,A,1.0,1.0,37.0
+error_handling_9,error handling,3,REINFORCE,22,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,REINFORCE,22,C,1.0,1.0,164.0
+file_formats_3,file_formats,2,REINFORCE,22,C,1.0,1.0,265.2
+file_formats_6,file_formats,2,REINFORCE,22,C,0.8,0.8,304.0
+file_formats_7,file_formats,2,REINFORCE,22,C,1.0,1.0,222.6
+file_formats_9,file_formats,1,REINFORCE,22,C,1.0,1.0,169.6
+function_argument_1,function argument,1,REINFORCE,22,B,1.0,1.0,195.4
+function_argument_10,function argument,2,REINFORCE,22,B,0.0,0.2,155.6
+function_argument_14,function argument,2,REINFORCE,22,B,1.0,1.0,197.2
+function_argument_19,function argument,2,REINFORCE,22,C,1.0,1.0,187.8
+function_argument_6,function argument,3,REINFORCE,22,B,1.0,1.0,211.8
+function_argument_8,function argument,3,REINFORCE,22,B,1.0,1.0,223.0
+functional_programming_10,functional programming,3,REINFORCE,22,C,1.0,1.0,158.0
+functional_programming_17,functional programming,2,REINFORCE,22,C,1.0,1.0,144.6
+functional_programming_2,functional programming,2,REINFORCE,22,B,0.2,0.8,238.0
+functional_programming_8,functional programming,3,REINFORCE,22,B,1.0,1.0,149.6
+functional_programming_9,functional programming,2,REINFORCE,22,B,1.0,1.0,305.6
+generators_and_iterators_10,generators_and_iterators,1,REINFORCE,22,C,1.0,1.0,91.6
+generators_and_iterators_14,generators_and_iterators,3,REINFORCE,22,C,1.0,1.0,184.4
+generators_and_iterators_17,generators_and_iterators,3,REINFORCE,22,C,0.4,0.5,327.4
+generators_and_iterators_19,generators_and_iterators,3,REINFORCE,22,C,1.0,1.0,125.2
+generators_and_iterators_2,generators_and_iterators,2,REINFORCE,22,A,0.6,0.7333333333333333,27.8
+generators_and_iterators_23,generators_and_iterators,2,REINFORCE,22,B,1.0,1.0,185.6
+generators_and_iterators_9,generators_and_iterators,2,REINFORCE,22,C,1.0,1.0,98.2
+http_web_1,http_web,1,REINFORCE,22,D,1.0,1.0,265.6
+http_web_21,http_web,2,REINFORCE,22,D,1.0,1.0,150.4
+http_web_24,http_web,2,REINFORCE,22,B,1.0,1.0,239.8
+http_web_25,http_web,1,REINFORCE,22,D,1.0,1.0,157.8
+http_web_5,http_web,1,REINFORCE,22,D,1.0,1.0,128.6
+http_web_6,http_web,1,REINFORCE,22,D,1.0,1.0,111.0
+logging_module_1,logging_module,1,REINFORCE,22,C,1.0,1.0,283.0
+logging_module_15,logging_module,3,REINFORCE,22,C,1.0,1.0,274.4
+logging_module_18,logging_module,2,REINFORCE,22,B,0.0,0.08,244.0
+object_identity_18,object identity,3,REINFORCE,22,D,1.0,1.0,109.2
+object_identity_23,object identity,2,REINFORCE,22,D,0.8,0.8,141.4
+object_identity_29,object identity,2,REINFORCE,22,D,1.0,1.0,185.0
+object_identity_9,object identity,1,REINFORCE,22,D,1.0,1.0,139.4
+pathlib_module_15,pathlib_module,3,REINFORCE,22,C,0.2,0.5333333333333333,168.6
+pathlib_module_18,pathlib_module,2,REINFORCE,22,C,1.0,1.0,139.2
+pathlib_module_5,pathlib_module,1,REINFORCE,22,C,1.0,1.0,197.6
+pathlib_module_7,pathlib_module,2,REINFORCE,22,C,0.8,0.8,206.8
+primitive_data_types_1,primitive data types,1,REINFORCE,22,C,1.0,1.0,161.2
+primitive_data_types_18,primitive data types,1,REINFORCE,22,C,1.0,1.0,182.8
+primitive_data_types_19,primitive data types,1,REINFORCE,22,C,1.0,1.0,133.0
+primitive_data_types_3,primitive data types,1,REINFORCE,22,C,1.0,1.0,136.8
+random_module_10,random module,1,REINFORCE,22,A,1.0,1.0,45.2
+random_module_12,random module,2,REINFORCE,22,A,0.8,0.8,23.4
+random_module_14,random module,1,REINFORCE,22,A,1.0,1.0,32.0
+random_module_20,random module,3,REINFORCE,22,C,0.8,0.8666666666666666,165.6
+random_module_3,random module,1,REINFORCE,22,A,0.2,0.6,29.2
+random_module_6,random module,2,REINFORCE,22,A,1.0,1.0,38.0
+random_module_8,random module,2,REINFORCE,22,A,1.0,1.0,40.2
+sorting_12,sorting and slicing,2,REINFORCE,22,D,1.0,1.0,105.2
+sorting_15,sorting and slicing,3,REINFORCE,22,D,1.0,1.0,145.6
+sorting_17,sorting and slicing,1,REINFORCE,22,D,1.0,1.0,139.4
+sorting_4,sorting and slicing,2,REINFORCE,22,C,0.8,0.9,186.4
+typing_1,typing,2,REINFORCE,22,A,1.0,1.0,38.4
+typing_11,typing,2,REINFORCE,22,D,1.0,1.0,109.2
+typing_15,typing,2,REINFORCE,22,C,1.0,1.0,101.0
+typing_2,typing,2,REINFORCE,22,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,REINFORCE,22,A,1.0,1.0,40.4
+compound_data_types_13,compound data types,2,REINFORCE,33,A,0.4,0.7,42.0
+compound_data_types_17,compound data types,1,REINFORCE,33,A,1.0,1.0,37.8
+compound_data_types_2,compound data types,1,REINFORCE,33,A,1.0,1.0,22.2
+compound_data_types_24,compound data types,1,REINFORCE,33,A,1.0,1.0,24.0
+compound_data_types_26,compound data types,2,REINFORCE,33,A,1.0,1.0,35.0
+compound_data_types_3,compound data types,1,REINFORCE,33,A,1.0,1.0,38.2
+compound_data_types_6,compound data types,1,REINFORCE,33,A,1.0,1.0,28.0
+compound_data_types_7,compound data types,1,REINFORCE,33,A,0.0,0.5,21.0
+concurrency_18,concurrency,3,REINFORCE,33,D,1.0,1.0,161.2
+concurrency_19,concurrency,3,REINFORCE,33,A,1.0,1.0,33.0
+concurrency_20,concurrency,3,REINFORCE,33,D,0.4,0.6,162.8
+concurrency_22,concurrency,3,REINFORCE,33,D,0.2,0.6,188.6
+data_structure_10,data structure,2,REINFORCE,33,D,1.0,1.0,155.8
+data_structure_12,data structure,1,REINFORCE,33,A,1.0,1.0,16.0
+data_structure_17,data structure,3,REINFORCE,33,D,0.8,0.8,156.6
+data_structure_6,data structure,2,REINFORCE,33,D,1.0,1.0,175.2
+data_structure_8,data structure,2,REINFORCE,33,D,0.0,0.0,194.2
+datetime_module_15,datetime_module,2,REINFORCE,33,C,0.8,0.8,442.4
+datetime_module_24,datetime_module,1,REINFORCE,33,A,1.0,1.0,45.0
+datetime_module_9,datetime_module,1,REINFORCE,33,A,1.0,1.0,28.0
+decorator_14,decorator,3,REINFORCE,33,C,0.8,0.8,180.0
+decorator_15,decorator,3,REINFORCE,33,C,1.0,1.0,282.2
+decorator_17,decorator,2,REINFORCE,33,C,1.0,1.0,226.4
+decorator_2,decorator,3,REINFORCE,33,C,0.8,0.9333333333333332,228.8
+decorator_21,decorator,3,REINFORCE,33,C,1.0,1.0,248.6
+decorator_5,decorator,3,REINFORCE,33,C,1.0,1.0,209.6
+design_pattern_20,design_pattern,3,REINFORCE,33,A,1.0,1.0,72.6
+design_pattern_22,design_pattern,3,REINFORCE,33,A,1.0,1.0,70.0
+error_handling_16,error handling,1,REINFORCE,33,B,0.0,0.5,168.4
+error_handling_2,error handling,1,REINFORCE,33,B,1.0,1.0,203.2
+error_handling_9,error handling,3,REINFORCE,33,B,0.8,0.9,204.0
+file_formats_11,file_formats,2,REINFORCE,33,A,1.0,1.0,35.0
+file_formats_3,file_formats,2,REINFORCE,33,A,1.0,1.0,103.4
+file_formats_6,file_formats,2,REINFORCE,33,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,REINFORCE,33,D,1.0,1.0,163.4
+file_formats_9,file_formats,1,REINFORCE,33,A,1.0,1.0,46.2
+function_argument_1,function argument,1,REINFORCE,33,C,1.0,1.0,102.2
+function_argument_10,function argument,2,REINFORCE,33,C,0.0,0.4,134.0
+function_argument_14,function argument,2,REINFORCE,33,D,1.0,1.0,105.6
+function_argument_19,function argument,2,REINFORCE,33,C,1.0,1.0,187.8
+function_argument_6,function argument,3,REINFORCE,33,B,1.0,1.0,211.8
+function_argument_8,function argument,3,REINFORCE,33,C,1.0,1.0,166.2
+functional_programming_10,functional programming,3,REINFORCE,33,A,1.0,1.0,22.4
+functional_programming_17,functional programming,2,REINFORCE,33,C,1.0,1.0,144.6
+functional_programming_2,functional programming,2,REINFORCE,33,C,1.0,1.0,132.4
+functional_programming_8,functional programming,3,REINFORCE,33,C,1.0,1.0,102.6
+functional_programming_9,functional programming,2,REINFORCE,33,C,1.0,1.0,195.0
+generators_and_iterators_10,generators_and_iterators,1,REINFORCE,33,A,1.0,1.0,27.0
+generators_and_iterators_14,generators_and_iterators,3,REINFORCE,33,A,1.0,1.0,33.0
+generators_and_iterators_17,generators_and_iterators,3,REINFORCE,33,A,1.0,1.0,170.2
+generators_and_iterators_19,generators_and_iterators,3,REINFORCE,33,A,1.0,1.0,25.0
+generators_and_iterators_2,generators_and_iterators,2,REINFORCE,33,A,0.6,0.7333333333333333,27.8
+generators_and_iterators_23,generators_and_iterators,2,REINFORCE,33,A,1.0,1.0,34.0
+generators_and_iterators_9,generators_and_iterators,2,REINFORCE,33,A,1.0,1.0,18.0
+http_web_1,http_web,1,REINFORCE,33,D,1.0,1.0,265.6
+http_web_21,http_web,2,REINFORCE,33,D,1.0,1.0,150.4
+http_web_24,http_web,2,REINFORCE,33,D,1.0,1.0,176.2
+http_web_25,http_web,1,REINFORCE,33,D,1.0,1.0,157.8
+http_web_5,http_web,1,REINFORCE,33,D,1.0,1.0,128.6
+http_web_6,http_web,1,REINFORCE,33,D,1.0,1.0,111.0
+logging_module_1,logging_module,1,REINFORCE,33,A,1.0,1.0,119.8
+logging_module_15,logging_module,3,REINFORCE,33,D,1.0,1.0,244.8
+logging_module_18,logging_module,2,REINFORCE,33,A,0.0,0.24000000000000005,130.8
+object_identity_18,object identity,3,REINFORCE,33,C,0.8,0.8,160.6
+object_identity_23,object identity,2,REINFORCE,33,C,0.2,0.2,203.0
+object_identity_29,object identity,2,REINFORCE,33,C,1.0,1.0,142.0
+object_identity_9,object identity,1,REINFORCE,33,C,1.0,1.0,118.4
+pathlib_module_15,pathlib_module,3,REINFORCE,33,D,0.2,0.3333333333333333,246.4
+pathlib_module_18,pathlib_module,2,REINFORCE,33,D,1.0,1.0,120.4
+pathlib_module_5,pathlib_module,1,REINFORCE,33,D,1.0,1.0,135.8
+pathlib_module_7,pathlib_module,2,REINFORCE,33,D,1.0,1.0,163.0
+primitive_data_types_1,primitive data types,1,REINFORCE,33,A,1.0,1.0,25.0
+primitive_data_types_18,primitive data types,1,REINFORCE,33,A,1.0,1.0,27.0
+primitive_data_types_19,primitive data types,1,REINFORCE,33,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,REINFORCE,33,A,1.0,1.0,23.0
+random_module_10,random module,1,REINFORCE,33,C,1.0,1.0,156.6
+random_module_12,random module,2,REINFORCE,33,C,0.6,0.6,119.0
+random_module_14,random module,1,REINFORCE,33,C,1.0,1.0,148.8
+random_module_20,random module,3,REINFORCE,33,C,0.8,0.8666666666666666,165.6
+random_module_3,random module,1,REINFORCE,33,C,1.0,1.0,103.8
+random_module_6,random module,2,REINFORCE,33,C,1.0,1.0,137.6
+random_module_8,random module,2,REINFORCE,33,C,1.0,1.0,199.8
+sorting_12,sorting and slicing,2,REINFORCE,33,C,1.0,1.0,77.6
+sorting_15,sorting and slicing,3,REINFORCE,33,C,1.0,1.0,141.8
+sorting_17,sorting and slicing,1,REINFORCE,33,C,0.4,0.5999999999999999,174.0
+sorting_4,sorting and slicing,2,REINFORCE,33,C,0.8,0.9,186.4
+typing_1,typing,2,REINFORCE,33,D,0.6,0.8666666666666666,102.2
+typing_11,typing,2,REINFORCE,33,D,1.0,1.0,109.2
+typing_15,typing,2,REINFORCE,33,D,1.0,1.0,99.2
+typing_2,typing,2,REINFORCE,33,D,0.6,0.8666666666666666,100.6
+typing_8,typing,1,REINFORCE,33,D,1.0,1.0,111.4
+compound_data_types_13,compound data types,2,REINFORCE,44,A,0.4,0.7,42.0
+compound_data_types_17,compound data types,1,REINFORCE,44,A,1.0,1.0,37.8
+compound_data_types_2,compound data types,1,REINFORCE,44,A,1.0,1.0,22.2
+compound_data_types_24,compound data types,1,REINFORCE,44,A,1.0,1.0,24.0
+compound_data_types_26,compound data types,2,REINFORCE,44,A,1.0,1.0,35.0
+compound_data_types_3,compound data types,1,REINFORCE,44,A,1.0,1.0,38.2
+compound_data_types_6,compound data types,1,REINFORCE,44,A,1.0,1.0,28.0
+compound_data_types_7,compound data types,1,REINFORCE,44,A,0.0,0.5,21.0
+concurrency_18,concurrency,3,REINFORCE,44,C,0.6,0.8,164.8
+concurrency_19,concurrency,3,REINFORCE,44,C,1.0,1.0,139.4
+concurrency_20,concurrency,3,REINFORCE,44,C,1.0,1.0,197.4
+concurrency_22,concurrency,3,REINFORCE,44,C,0.8,0.9,302.4
+data_structure_10,data structure,2,REINFORCE,44,C,1.0,1.0,104.0
+data_structure_12,data structure,1,REINFORCE,44,C,1.0,1.0,133.0
+data_structure_17,data structure,3,REINFORCE,44,C,0.8,0.9,101.4
+data_structure_6,data structure,2,REINFORCE,44,A,1.0,1.0,93.8
+data_structure_8,data structure,2,REINFORCE,44,C,0.0,0.0,176.6
+datetime_module_15,datetime_module,2,REINFORCE,44,B,0.8,0.8666666666666666,403.2
+datetime_module_24,datetime_module,1,REINFORCE,44,A,1.0,1.0,45.0
+datetime_module_9,datetime_module,1,REINFORCE,44,A,1.0,1.0,28.0
+decorator_14,decorator,3,REINFORCE,44,C,0.8,0.8,180.0
+decorator_15,decorator,3,REINFORCE,44,C,1.0,1.0,282.2
+decorator_17,decorator,2,REINFORCE,44,C,1.0,1.0,226.4
+decorator_2,decorator,3,REINFORCE,44,C,0.8,0.9333333333333332,228.8
+decorator_21,decorator,3,REINFORCE,44,C,1.0,1.0,248.6
+decorator_5,decorator,3,REINFORCE,44,C,1.0,1.0,209.6
+design_pattern_20,design_pattern,3,REINFORCE,44,B,0.6,0.7,208.0
+design_pattern_22,design_pattern,3,REINFORCE,44,B,1.0,1.0,196.6
+error_handling_16,error handling,1,REINFORCE,44,A,0.0,0.5,25.8
+error_handling_2,error handling,1,REINFORCE,44,A,1.0,1.0,37.0
+error_handling_9,error handling,3,REINFORCE,44,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,REINFORCE,44,A,1.0,1.0,35.0
+file_formats_3,file_formats,2,REINFORCE,44,A,1.0,1.0,103.4
+file_formats_6,file_formats,2,REINFORCE,44,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,REINFORCE,44,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,REINFORCE,44,A,1.0,1.0,46.2
+function_argument_1,function argument,1,REINFORCE,44,D,1.0,1.0,89.4
+function_argument_10,function argument,2,REINFORCE,44,D,1.0,1.0,97.4
+function_argument_14,function argument,2,REINFORCE,44,D,1.0,1.0,105.6
+function_argument_19,function argument,2,REINFORCE,44,D,1.0,1.0,178.8
+function_argument_6,function argument,3,REINFORCE,44,D,1.0,1.0,125.2
+function_argument_8,function argument,3,REINFORCE,44,D,1.0,1.0,145.6
+functional_programming_10,functional programming,3,REINFORCE,44,B,1.0,1.0,205.8
+functional_programming_17,functional programming,2,REINFORCE,44,C,1.0,1.0,144.6
+functional_programming_2,functional programming,2,REINFORCE,44,C,1.0,1.0,132.4
+functional_programming_8,functional programming,3,REINFORCE,44,C,1.0,1.0,102.6
+functional_programming_9,functional programming,2,REINFORCE,44,C,1.0,1.0,195.0
+generators_and_iterators_10,generators_and_iterators,1,REINFORCE,44,C,1.0,1.0,91.6
+generators_and_iterators_14,generators_and_iterators,3,REINFORCE,44,C,1.0,1.0,184.4
+generators_and_iterators_17,generators_and_iterators,3,REINFORCE,44,C,0.4,0.5,327.4
+generators_and_iterators_19,generators_and_iterators,3,REINFORCE,44,D,1.0,1.0,150.0
+generators_and_iterators_2,generators_and_iterators,2,REINFORCE,44,C,0.8,0.8666666666666666,126.2
+generators_and_iterators_23,generators_and_iterators,2,REINFORCE,44,C,1.0,1.0,154.4
+generators_and_iterators_9,generators_and_iterators,2,REINFORCE,44,C,1.0,1.0,98.2
+http_web_1,http_web,1,REINFORCE,44,A,1.0,1.0,75.2
+http_web_21,http_web,2,REINFORCE,44,A,1.0,1.0,63.2
+http_web_24,http_web,2,REINFORCE,44,A,1.0,1.0,56.0
+http_web_25,http_web,1,REINFORCE,44,A,1.0,1.0,39.2
+http_web_5,http_web,1,REINFORCE,44,A,1.0,1.0,22.6
+http_web_6,http_web,1,REINFORCE,44,A,1.0,1.0,21.2
+logging_module_1,logging_module,1,REINFORCE,44,D,1.0,1.0,188.4
+logging_module_15,logging_module,3,REINFORCE,44,B,0.8,0.9,228.6
+logging_module_18,logging_module,2,REINFORCE,44,D,0.4,0.48,246.4
+object_identity_18,object identity,3,REINFORCE,44,B,1.0,1.0,248.6
+object_identity_23,object identity,2,REINFORCE,44,B,0.8,0.8,218.6
+object_identity_29,object identity,2,REINFORCE,44,B,0.8,0.8800000000000001,231.8
+object_identity_9,object identity,1,REINFORCE,44,B,1.0,1.0,186.0
+pathlib_module_15,pathlib_module,3,REINFORCE,44,A,0.2,0.3333333333333333,204.6
+pathlib_module_18,pathlib_module,2,REINFORCE,44,A,1.0,1.0,26.0
+pathlib_module_5,pathlib_module,1,REINFORCE,44,A,0.4,0.4,52.0
+pathlib_module_7,pathlib_module,2,REINFORCE,44,A,1.0,1.0,33.2
+primitive_data_types_1,primitive data types,1,REINFORCE,44,A,1.0,1.0,25.0
+primitive_data_types_18,primitive data types,1,REINFORCE,44,C,1.0,1.0,182.8
+primitive_data_types_19,primitive data types,1,REINFORCE,44,C,1.0,1.0,133.0
+primitive_data_types_3,primitive data types,1,REINFORCE,44,A,1.0,1.0,23.0
+random_module_10,random module,1,REINFORCE,44,C,1.0,1.0,156.6
+random_module_12,random module,2,REINFORCE,44,C,0.6,0.6,119.0
+random_module_14,random module,1,REINFORCE,44,A,1.0,1.0,32.0
+random_module_20,random module,3,REINFORCE,44,B,0.6,0.7333333333333333,179.8
+random_module_3,random module,1,REINFORCE,44,C,1.0,1.0,103.8
+random_module_6,random module,2,REINFORCE,44,B,1.0,1.0,270.0
+random_module_8,random module,2,REINFORCE,44,C,1.0,1.0,199.8
+sorting_12,sorting and slicing,2,REINFORCE,44,B,1.0,1.0,158.4
+sorting_15,sorting and slicing,3,REINFORCE,44,C,1.0,1.0,141.8
+sorting_17,sorting and slicing,1,REINFORCE,44,C,0.4,0.5999999999999999,174.0
+sorting_4,sorting and slicing,2,REINFORCE,44,B,1.0,1.0,241.0
+typing_1,typing,2,REINFORCE,44,D,0.6,0.8666666666666666,102.2
+typing_11,typing,2,REINFORCE,44,D,1.0,1.0,109.2
+typing_15,typing,2,REINFORCE,44,B,1.0,1.0,121.2
+typing_2,typing,2,REINFORCE,44,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,REINFORCE,44,A,1.0,1.0,40.4
+compound_data_types_13,compound data types,2,REINFORCE,55,B,0.0,0.5,201.8
+compound_data_types_17,compound data types,1,REINFORCE,55,B,1.0,1.0,224.8
+compound_data_types_2,compound data types,1,REINFORCE,55,B,1.0,1.0,244.0
+compound_data_types_24,compound data types,1,REINFORCE,55,B,1.0,1.0,202.2
+compound_data_types_26,compound data types,2,REINFORCE,55,C,0.6,0.7333333333333333,214.0
+compound_data_types_3,compound data types,1,REINFORCE,55,B,1.0,1.0,174.0
+compound_data_types_6,compound data types,1,REINFORCE,55,B,1.0,1.0,210.2
+compound_data_types_7,compound data types,1,REINFORCE,55,B,0.0,0.5,275.4
+concurrency_18,concurrency,3,REINFORCE,55,B,1.0,1.0,289.8
+concurrency_19,concurrency,3,REINFORCE,55,B,0.4,0.6,217.6
+concurrency_20,concurrency,3,REINFORCE,55,B,0.8,0.8666666666666666,280.2
+concurrency_22,concurrency,3,REINFORCE,55,B,0.6,0.8,257.0
+data_structure_10,data structure,2,REINFORCE,55,D,1.0,1.0,155.8
+data_structure_12,data structure,1,REINFORCE,55,B,1.0,1.0,180.0
+data_structure_17,data structure,3,REINFORCE,55,B,0.6,0.6,148.0
+data_structure_6,data structure,2,REINFORCE,55,C,0.8,0.9,224.0
+data_structure_8,data structure,2,REINFORCE,55,D,0.0,0.0,194.2
+datetime_module_15,datetime_module,2,REINFORCE,55,A,1.0,1.0,219.6
+datetime_module_24,datetime_module,1,REINFORCE,55,A,1.0,1.0,45.0
+datetime_module_9,datetime_module,1,REINFORCE,55,A,1.0,1.0,28.0
+decorator_14,decorator,3,REINFORCE,55,B,1.0,1.0,259.8
+decorator_15,decorator,3,REINFORCE,55,C,1.0,1.0,282.2
+decorator_17,decorator,2,REINFORCE,55,C,1.0,1.0,226.4
+decorator_2,decorator,3,REINFORCE,55,B,1.0,1.0,170.4
+decorator_21,decorator,3,REINFORCE,55,B,1.0,1.0,242.8
+decorator_5,decorator,3,REINFORCE,55,B,0.8,0.8,230.0
+design_pattern_20,design_pattern,3,REINFORCE,55,C,0.8,0.8,224.8
+design_pattern_22,design_pattern,3,REINFORCE,55,C,1.0,1.0,189.6
+error_handling_16,error handling,1,REINFORCE,55,D,0.0,0.5,111.6
+error_handling_2,error handling,1,REINFORCE,55,D,1.0,1.0,106.8
+error_handling_9,error handling,3,REINFORCE,55,D,1.0,1.0,155.0
+file_formats_11,file_formats,2,REINFORCE,55,A,1.0,1.0,35.0
+file_formats_3,file_formats,2,REINFORCE,55,A,1.0,1.0,103.4
+file_formats_6,file_formats,2,REINFORCE,55,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,REINFORCE,55,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,REINFORCE,55,A,1.0,1.0,46.2
+function_argument_1,function argument,1,REINFORCE,55,D,1.0,1.0,89.4
+function_argument_10,function argument,2,REINFORCE,55,D,1.0,1.0,97.4
+function_argument_14,function argument,2,REINFORCE,55,C,1.0,1.0,126.2
+function_argument_19,function argument,2,REINFORCE,55,C,1.0,1.0,187.8
+function_argument_6,function argument,3,REINFORCE,55,C,1.0,1.0,106.4
+function_argument_8,function argument,3,REINFORCE,55,B,1.0,1.0,223.0
+functional_programming_10,functional programming,3,REINFORCE,55,A,1.0,1.0,22.4
+functional_programming_17,functional programming,2,REINFORCE,55,A,1.0,1.0,32.0
+functional_programming_2,functional programming,2,REINFORCE,55,A,1.0,1.0,25.0
+functional_programming_8,functional programming,3,REINFORCE,55,A,1.0,1.0,25.0
+functional_programming_9,functional programming,2,REINFORCE,55,A,1.0,1.0,48.0
+generators_and_iterators_10,generators_and_iterators,1,REINFORCE,55,D,1.0,1.0,106.2
+generators_and_iterators_14,generators_and_iterators,3,REINFORCE,55,D,0.2,0.2,209.2
+generators_and_iterators_17,generators_and_iterators,3,REINFORCE,55,D,1.0,1.0,236.4
+generators_and_iterators_19,generators_and_iterators,3,REINFORCE,55,D,1.0,1.0,150.0
+generators_and_iterators_2,generators_and_iterators,2,REINFORCE,55,D,0.0,0.3333333333333333,145.2
+generators_and_iterators_23,generators_and_iterators,2,REINFORCE,55,D,1.0,1.0,131.4
+generators_and_iterators_9,generators_and_iterators,2,REINFORCE,55,D,1.0,1.0,108.0
+http_web_1,http_web,1,REINFORCE,55,A,1.0,1.0,75.2
+http_web_21,http_web,2,REINFORCE,55,A,1.0,1.0,63.2
+http_web_24,http_web,2,REINFORCE,55,C,0.2,0.2,206.8
+http_web_25,http_web,1,REINFORCE,55,A,1.0,1.0,39.2
+http_web_5,http_web,1,REINFORCE,55,A,1.0,1.0,22.6
+http_web_6,http_web,1,REINFORCE,55,A,1.0,1.0,21.2
+logging_module_1,logging_module,1,REINFORCE,55,A,1.0,1.0,119.8
+logging_module_15,logging_module,3,REINFORCE,55,A,1.0,1.0,81.0
+logging_module_18,logging_module,2,REINFORCE,55,C,0.0,0.16,366.4
+object_identity_18,object identity,3,REINFORCE,55,C,0.8,0.8,160.6
+object_identity_23,object identity,2,REINFORCE,55,C,0.2,0.2,203.0
+object_identity_29,object identity,2,REINFORCE,55,C,1.0,1.0,142.0
+object_identity_9,object identity,1,REINFORCE,55,C,1.0,1.0,118.4
+pathlib_module_15,pathlib_module,3,REINFORCE,55,D,0.2,0.3333333333333333,246.4
+pathlib_module_18,pathlib_module,2,REINFORCE,55,D,1.0,1.0,120.4
+pathlib_module_5,pathlib_module,1,REINFORCE,55,D,1.0,1.0,135.8
+pathlib_module_7,pathlib_module,2,REINFORCE,55,D,1.0,1.0,163.0
+primitive_data_types_1,primitive data types,1,REINFORCE,55,A,1.0,1.0,25.0
+primitive_data_types_18,primitive data types,1,REINFORCE,55,A,1.0,1.0,27.0
+primitive_data_types_19,primitive data types,1,REINFORCE,55,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,REINFORCE,55,A,1.0,1.0,23.0
+random_module_10,random module,1,REINFORCE,55,B,1.0,1.0,200.0
+random_module_12,random module,2,REINFORCE,55,B,0.2,0.2,169.8
+random_module_14,random module,1,REINFORCE,55,B,1.0,1.0,177.0
+random_module_20,random module,3,REINFORCE,55,B,0.6,0.7333333333333333,179.8
+random_module_3,random module,1,REINFORCE,55,B,0.4,0.7,147.4
+random_module_6,random module,2,REINFORCE,55,B,1.0,1.0,270.0
+random_module_8,random module,2,REINFORCE,55,B,1.0,1.0,240.2
+sorting_12,sorting and slicing,2,REINFORCE,55,D,1.0,1.0,105.2
+sorting_15,sorting and slicing,3,REINFORCE,55,B,1.0,1.0,226.8
+sorting_17,sorting and slicing,1,REINFORCE,55,B,0.8,0.9199999999999999,243.0
+sorting_4,sorting and slicing,2,REINFORCE,55,A,1.0,1.0,42.4
+typing_1,typing,2,REINFORCE,55,D,0.6,0.8666666666666666,102.2
+typing_11,typing,2,REINFORCE,55,D,1.0,1.0,109.2
+typing_15,typing,2,REINFORCE,55,A,1.0,1.0,35.0
+typing_2,typing,2,REINFORCE,55,D,0.6,0.8666666666666666,100.6
+typing_8,typing,1,REINFORCE,55,D,1.0,1.0,111.4
+compound_data_types_13,compound data types,2,ActorCritic,11,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,ActorCritic,11,B,1.0,1.0,224.8
+compound_data_types_2,compound data types,1,ActorCritic,11,D,1.0,1.0,121.6
+compound_data_types_24,compound data types,1,ActorCritic,11,C,1.0,1.0,144.0
+compound_data_types_26,compound data types,2,ActorCritic,11,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,ActorCritic,11,C,1.0,1.0,83.6
+compound_data_types_6,compound data types,1,ActorCritic,11,C,1.0,1.0,99.0
+compound_data_types_7,compound data types,1,ActorCritic,11,C,0.0,0.5,166.4
+concurrency_18,concurrency,3,ActorCritic,11,B,1.0,1.0,289.8
+concurrency_19,concurrency,3,ActorCritic,11,C,1.0,1.0,139.4
+concurrency_20,concurrency,3,ActorCritic,11,B,0.8,0.8666666666666666,280.2
+concurrency_22,concurrency,3,ActorCritic,11,B,0.6,0.8,257.0
+data_structure_10,data structure,2,ActorCritic,11,C,1.0,1.0,104.0
+data_structure_12,data structure,1,ActorCritic,11,C,1.0,1.0,133.0
+data_structure_17,data structure,3,ActorCritic,11,C,0.8,0.9,101.4
+data_structure_6,data structure,2,ActorCritic,11,C,0.8,0.9,224.0
+data_structure_8,data structure,2,ActorCritic,11,D,0.0,0.0,194.2
+datetime_module_15,datetime_module,2,ActorCritic,11,C,0.8,0.8,442.4
+datetime_module_24,datetime_module,1,ActorCritic,11,C,1.0,1.0,196.8
+datetime_module_9,datetime_module,1,ActorCritic,11,C,1.0,1.0,153.8
+decorator_14,decorator,3,ActorCritic,11,C,0.8,0.8,180.0
+decorator_15,decorator,3,ActorCritic,11,B,0.2,0.4,286.0
+decorator_17,decorator,2,ActorCritic,11,C,1.0,1.0,226.4
+decorator_2,decorator,3,ActorCritic,11,B,1.0,1.0,170.4
+decorator_21,decorator,3,ActorCritic,11,C,1.0,1.0,248.6
+decorator_5,decorator,3,ActorCritic,11,B,0.8,0.8,230.0
+design_pattern_20,design_pattern,3,ActorCritic,11,C,0.8,0.8,224.8
+design_pattern_22,design_pattern,3,ActorCritic,11,C,1.0,1.0,189.6
+error_handling_16,error handling,1,ActorCritic,11,A,0.0,0.5,25.8
+error_handling_2,error handling,1,ActorCritic,11,A,1.0,1.0,37.0
+error_handling_9,error handling,3,ActorCritic,11,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,ActorCritic,11,D,1.0,1.0,167.2
+file_formats_3,file_formats,2,ActorCritic,11,D,1.0,1.0,243.0
+file_formats_6,file_formats,2,ActorCritic,11,D,1.0,1.0,244.6
+file_formats_7,file_formats,2,ActorCritic,11,B,0.8,0.9,293.6
+file_formats_9,file_formats,1,ActorCritic,11,C,1.0,1.0,169.6
+function_argument_1,function argument,1,ActorCritic,11,C,1.0,1.0,102.2
+function_argument_10,function argument,2,ActorCritic,11,C,0.0,0.4,134.0
+function_argument_14,function argument,2,ActorCritic,11,B,1.0,1.0,197.2
+function_argument_19,function argument,2,ActorCritic,11,D,1.0,1.0,178.8
+function_argument_6,function argument,3,ActorCritic,11,B,1.0,1.0,211.8
+function_argument_8,function argument,3,ActorCritic,11,D,1.0,1.0,145.6
+functional_programming_10,functional programming,3,ActorCritic,11,C,1.0,1.0,158.0
+functional_programming_17,functional programming,2,ActorCritic,11,B,1.0,1.0,202.6
+functional_programming_2,functional programming,2,ActorCritic,11,C,1.0,1.0,132.4
+functional_programming_8,functional programming,3,ActorCritic,11,C,1.0,1.0,102.6
+functional_programming_9,functional programming,2,ActorCritic,11,C,1.0,1.0,195.0
+generators_and_iterators_10,generators_and_iterators,1,ActorCritic,11,C,1.0,1.0,91.6
+generators_and_iterators_14,generators_and_iterators,3,ActorCritic,11,C,1.0,1.0,184.4
+generators_and_iterators_17,generators_and_iterators,3,ActorCritic,11,C,0.4,0.5,327.4
+generators_and_iterators_19,generators_and_iterators,3,ActorCritic,11,C,1.0,1.0,125.2
+generators_and_iterators_2,generators_and_iterators,2,ActorCritic,11,C,0.8,0.8666666666666666,126.2
+generators_and_iterators_23,generators_and_iterators,2,ActorCritic,11,C,1.0,1.0,154.4
+generators_and_iterators_9,generators_and_iterators,2,ActorCritic,11,C,1.0,1.0,98.2
+http_web_1,http_web,1,ActorCritic,11,C,1.0,1.0,217.2
+http_web_21,http_web,2,ActorCritic,11,D,1.0,1.0,150.4
+http_web_24,http_web,2,ActorCritic,11,D,1.0,1.0,176.2
+http_web_25,http_web,1,ActorCritic,11,C,0.6,0.6666666666666666,175.4
+http_web_5,http_web,1,ActorCritic,11,C,1.0,1.0,95.2
+http_web_6,http_web,1,ActorCritic,11,C,0.8,0.8666666666666668,108.6
+logging_module_1,logging_module,1,ActorCritic,11,B,1.0,1.0,276.8
+logging_module_15,logging_module,3,ActorCritic,11,B,0.8,0.9,228.6
+logging_module_18,logging_module,2,ActorCritic,11,D,0.4,0.48,246.4
+object_identity_18,object identity,3,ActorCritic,11,D,1.0,1.0,109.2
+object_identity_23,object identity,2,ActorCritic,11,C,0.2,0.2,203.0
+object_identity_29,object identity,2,ActorCritic,11,C,1.0,1.0,142.0
+object_identity_9,object identity,1,ActorCritic,11,C,1.0,1.0,118.4
+pathlib_module_15,pathlib_module,3,ActorCritic,11,C,0.2,0.5333333333333333,168.6
+pathlib_module_18,pathlib_module,2,ActorCritic,11,C,1.0,1.0,139.2
+pathlib_module_5,pathlib_module,1,ActorCritic,11,C,1.0,1.0,197.6
+pathlib_module_7,pathlib_module,2,ActorCritic,11,C,0.8,0.8,206.8
+primitive_data_types_1,primitive data types,1,ActorCritic,11,C,1.0,1.0,161.2
+primitive_data_types_18,primitive data types,1,ActorCritic,11,C,1.0,1.0,182.8
+primitive_data_types_19,primitive data types,1,ActorCritic,11,C,1.0,1.0,133.0
+primitive_data_types_3,primitive data types,1,ActorCritic,11,C,1.0,1.0,136.8
+random_module_10,random module,1,ActorCritic,11,C,1.0,1.0,156.6
+random_module_12,random module,2,ActorCritic,11,C,0.6,0.6,119.0
+random_module_14,random module,1,ActorCritic,11,C,1.0,1.0,148.8
+random_module_20,random module,3,ActorCritic,11,C,0.8,0.8666666666666666,165.6
+random_module_3,random module,1,ActorCritic,11,C,1.0,1.0,103.8
+random_module_6,random module,2,ActorCritic,11,C,1.0,1.0,137.6
+random_module_8,random module,2,ActorCritic,11,C,1.0,1.0,199.8
+sorting_12,sorting and slicing,2,ActorCritic,11,C,1.0,1.0,77.6
+sorting_15,sorting and slicing,3,ActorCritic,11,C,1.0,1.0,141.8
+sorting_17,sorting and slicing,1,ActorCritic,11,D,1.0,1.0,139.4
+sorting_4,sorting and slicing,2,ActorCritic,11,B,1.0,1.0,241.0
+typing_1,typing,2,ActorCritic,11,B,0.6,0.8666666666666666,230.2
+typing_11,typing,2,ActorCritic,11,C,1.0,1.0,101.6
+typing_15,typing,2,ActorCritic,11,C,1.0,1.0,101.0
+typing_2,typing,2,ActorCritic,11,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,ActorCritic,11,C,1.0,1.0,132.0
+compound_data_types_13,compound data types,2,ActorCritic,22,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,ActorCritic,22,D,1.0,1.0,124.0
+compound_data_types_2,compound data types,1,ActorCritic,22,B,1.0,1.0,244.0
+compound_data_types_24,compound data types,1,ActorCritic,22,D,1.0,1.0,139.2
+compound_data_types_26,compound data types,2,ActorCritic,22,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,ActorCritic,22,C,1.0,1.0,83.6
+compound_data_types_6,compound data types,1,ActorCritic,22,D,1.0,1.0,135.4
+compound_data_types_7,compound data types,1,ActorCritic,22,D,0.0,0.3,190.6
+concurrency_18,concurrency,3,ActorCritic,22,C,0.6,0.8,164.8
+concurrency_19,concurrency,3,ActorCritic,22,C,1.0,1.0,139.4
+concurrency_20,concurrency,3,ActorCritic,22,C,1.0,1.0,197.4
+concurrency_22,concurrency,3,ActorCritic,22,C,0.8,0.9,302.4
+data_structure_10,data structure,2,ActorCritic,22,C,1.0,1.0,104.0
+data_structure_12,data structure,1,ActorCritic,22,A,1.0,1.0,16.0
+data_structure_17,data structure,3,ActorCritic,22,C,0.8,0.9,101.4
+data_structure_6,data structure,2,ActorCritic,22,C,0.8,0.9,224.0
+data_structure_8,data structure,2,ActorCritic,22,D,0.0,0.0,194.2
+datetime_module_15,datetime_module,2,ActorCritic,22,C,0.8,0.8,442.4
+datetime_module_24,datetime_module,1,ActorCritic,22,C,1.0,1.0,196.8
+datetime_module_9,datetime_module,1,ActorCritic,22,C,1.0,1.0,153.8
+decorator_14,decorator,3,ActorCritic,22,C,0.8,0.8,180.0
+decorator_15,decorator,3,ActorCritic,22,C,1.0,1.0,282.2
+decorator_17,decorator,2,ActorCritic,22,C,1.0,1.0,226.4
+decorator_2,decorator,3,ActorCritic,22,D,1.0,1.0,131.6
+decorator_21,decorator,3,ActorCritic,22,C,1.0,1.0,248.6
+decorator_5,decorator,3,ActorCritic,22,D,1.0,1.0,117.0
+design_pattern_20,design_pattern,3,ActorCritic,22,C,0.8,0.8,224.8
+design_pattern_22,design_pattern,3,ActorCritic,22,C,1.0,1.0,189.6
+error_handling_16,error handling,1,ActorCritic,22,D,0.0,0.5,111.6
+error_handling_2,error handling,1,ActorCritic,22,D,1.0,1.0,106.8
+error_handling_9,error handling,3,ActorCritic,22,D,1.0,1.0,155.0
+file_formats_11,file_formats,2,ActorCritic,22,D,1.0,1.0,167.2
+file_formats_3,file_formats,2,ActorCritic,22,D,1.0,1.0,243.0
+file_formats_6,file_formats,2,ActorCritic,22,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,ActorCritic,22,D,1.0,1.0,163.4
+file_formats_9,file_formats,1,ActorCritic,22,C,1.0,1.0,169.6
+function_argument_1,function argument,1,ActorCritic,22,C,1.0,1.0,102.2
+function_argument_10,function argument,2,ActorCritic,22,C,0.0,0.4,134.0
+function_argument_14,function argument,2,ActorCritic,22,A,1.0,1.0,32.0
+function_argument_19,function argument,2,ActorCritic,22,D,1.0,1.0,178.8
+function_argument_6,function argument,3,ActorCritic,22,D,1.0,1.0,125.2
+function_argument_8,function argument,3,ActorCritic,22,D,1.0,1.0,145.6
+functional_programming_10,functional programming,3,ActorCritic,22,D,1.0,1.0,180.0
+functional_programming_17,functional programming,2,ActorCritic,22,D,1.0,1.0,136.8
+functional_programming_2,functional programming,2,ActorCritic,22,A,1.0,1.0,25.0
+functional_programming_8,functional programming,3,ActorCritic,22,C,1.0,1.0,102.6
+functional_programming_9,functional programming,2,ActorCritic,22,A,1.0,1.0,48.0
+generators_and_iterators_10,generators_and_iterators,1,ActorCritic,22,C,1.0,1.0,91.6
+generators_and_iterators_14,generators_and_iterators,3,ActorCritic,22,D,0.2,0.2,209.2
+generators_and_iterators_17,generators_and_iterators,3,ActorCritic,22,C,0.4,0.5,327.4
+generators_and_iterators_19,generators_and_iterators,3,ActorCritic,22,C,1.0,1.0,125.2
+generators_and_iterators_2,generators_and_iterators,2,ActorCritic,22,A,0.6,0.7333333333333333,27.8
+generators_and_iterators_23,generators_and_iterators,2,ActorCritic,22,A,1.0,1.0,34.0
+generators_and_iterators_9,generators_and_iterators,2,ActorCritic,22,C,1.0,1.0,98.2
+http_web_1,http_web,1,ActorCritic,22,C,1.0,1.0,217.2
+http_web_21,http_web,2,ActorCritic,22,D,1.0,1.0,150.4
+http_web_24,http_web,2,ActorCritic,22,A,1.0,1.0,56.0
+http_web_25,http_web,1,ActorCritic,22,C,0.6,0.6666666666666666,175.4
+http_web_5,http_web,1,ActorCritic,22,C,1.0,1.0,95.2
+http_web_6,http_web,1,ActorCritic,22,C,0.8,0.8666666666666668,108.6
+logging_module_1,logging_module,1,ActorCritic,22,C,1.0,1.0,283.0
+logging_module_15,logging_module,3,ActorCritic,22,C,1.0,1.0,274.4
+logging_module_18,logging_module,2,ActorCritic,22,A,0.0,0.24000000000000005,130.8
+object_identity_18,object identity,3,ActorCritic,22,A,1.0,1.0,45.0
+object_identity_23,object identity,2,ActorCritic,22,C,0.2,0.2,203.0
+object_identity_29,object identity,2,ActorCritic,22,C,1.0,1.0,142.0
+object_identity_9,object identity,1,ActorCritic,22,C,1.0,1.0,118.4
+pathlib_module_15,pathlib_module,3,ActorCritic,22,C,0.2,0.5333333333333333,168.6
+pathlib_module_18,pathlib_module,2,ActorCritic,22,C,1.0,1.0,139.2
+pathlib_module_5,pathlib_module,1,ActorCritic,22,D,1.0,1.0,135.8
+pathlib_module_7,pathlib_module,2,ActorCritic,22,D,1.0,1.0,163.0
+primitive_data_types_1,primitive data types,1,ActorCritic,22,C,1.0,1.0,161.2
+primitive_data_types_18,primitive data types,1,ActorCritic,22,C,1.0,1.0,182.8
+primitive_data_types_19,primitive data types,1,ActorCritic,22,D,1.0,1.0,105.4
+primitive_data_types_3,primitive data types,1,ActorCritic,22,C,1.0,1.0,136.8
+random_module_10,random module,1,ActorCritic,22,C,1.0,1.0,156.6
+random_module_12,random module,2,ActorCritic,22,C,0.6,0.6,119.0
+random_module_14,random module,1,ActorCritic,22,C,1.0,1.0,148.8
+random_module_20,random module,3,ActorCritic,22,C,0.8,0.8666666666666666,165.6
+random_module_3,random module,1,ActorCritic,22,C,1.0,1.0,103.8
+random_module_6,random module,2,ActorCritic,22,C,1.0,1.0,137.6
+random_module_8,random module,2,ActorCritic,22,C,1.0,1.0,199.8
+sorting_12,sorting and slicing,2,ActorCritic,22,C,1.0,1.0,77.6
+sorting_15,sorting and slicing,3,ActorCritic,22,A,1.0,1.0,25.0
+sorting_17,sorting and slicing,1,ActorCritic,22,D,1.0,1.0,139.4
+sorting_4,sorting and slicing,2,ActorCritic,22,A,1.0,1.0,42.4
+typing_1,typing,2,ActorCritic,22,D,0.6,0.8666666666666666,102.2
+typing_11,typing,2,ActorCritic,22,D,1.0,1.0,109.2
+typing_15,typing,2,ActorCritic,22,C,1.0,1.0,101.0
+typing_2,typing,2,ActorCritic,22,D,0.6,0.8666666666666666,100.6
+typing_8,typing,1,ActorCritic,22,C,1.0,1.0,132.0
+compound_data_types_13,compound data types,2,ActorCritic,33,C,0.6,0.8,217.4
+compound_data_types_17,compound data types,1,ActorCritic,33,A,1.0,1.0,37.8
+compound_data_types_2,compound data types,1,ActorCritic,33,D,1.0,1.0,121.6
+compound_data_types_24,compound data types,1,ActorCritic,33,A,1.0,1.0,24.0
+compound_data_types_26,compound data types,2,ActorCritic,33,C,0.6,0.7333333333333333,214.0
+compound_data_types_3,compound data types,1,ActorCritic,33,A,1.0,1.0,38.2
+compound_data_types_6,compound data types,1,ActorCritic,33,A,1.0,1.0,28.0
+compound_data_types_7,compound data types,1,ActorCritic,33,A,0.0,0.5,21.0
+concurrency_18,concurrency,3,ActorCritic,33,C,0.6,0.8,164.8
+concurrency_19,concurrency,3,ActorCritic,33,A,1.0,1.0,33.0
+concurrency_20,concurrency,3,ActorCritic,33,A,1.0,1.0,76.2
+concurrency_22,concurrency,3,ActorCritic,33,C,0.8,0.9,302.4
+data_structure_10,data structure,2,ActorCritic,33,A,1.0,1.0,27.0
+data_structure_12,data structure,1,ActorCritic,33,A,1.0,1.0,16.0
+data_structure_17,data structure,3,ActorCritic,33,A,0.6,0.6,54.6
+data_structure_6,data structure,2,ActorCritic,33,C,0.8,0.9,224.0
+data_structure_8,data structure,2,ActorCritic,33,C,0.0,0.0,176.6
+datetime_module_15,datetime_module,2,ActorCritic,33,A,1.0,1.0,219.6
+datetime_module_24,datetime_module,1,ActorCritic,33,A,1.0,1.0,45.0
+datetime_module_9,datetime_module,1,ActorCritic,33,A,1.0,1.0,28.0
+decorator_14,decorator,3,ActorCritic,33,C,0.8,0.8,180.0
+decorator_15,decorator,3,ActorCritic,33,C,1.0,1.0,282.2
+decorator_17,decorator,2,ActorCritic,33,C,1.0,1.0,226.4
+decorator_2,decorator,3,ActorCritic,33,A,1.0,1.0,57.0
+decorator_21,decorator,3,ActorCritic,33,A,1.0,1.0,93.0
+decorator_5,decorator,3,ActorCritic,33,A,1.0,1.0,51.0
+design_pattern_20,design_pattern,3,ActorCritic,33,C,0.8,0.8,224.8
+design_pattern_22,design_pattern,3,ActorCritic,33,A,1.0,1.0,70.0
+error_handling_16,error handling,1,ActorCritic,33,A,0.0,0.5,25.8
+error_handling_2,error handling,1,ActorCritic,33,C,1.0,1.0,173.4
+error_handling_9,error handling,3,ActorCritic,33,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,ActorCritic,33,C,1.0,1.0,164.0
+file_formats_3,file_formats,2,ActorCritic,33,C,1.0,1.0,265.2
+file_formats_6,file_formats,2,ActorCritic,33,C,0.8,0.8,304.0
+file_formats_7,file_formats,2,ActorCritic,33,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,ActorCritic,33,C,1.0,1.0,169.6
+function_argument_1,function argument,1,ActorCritic,33,A,1.0,1.0,18.0
+function_argument_10,function argument,2,ActorCritic,33,A,0.0,0.0,31.0
+function_argument_14,function argument,2,ActorCritic,33,A,1.0,1.0,32.0
+function_argument_19,function argument,2,ActorCritic,33,C,1.0,1.0,187.8
+function_argument_6,function argument,3,ActorCritic,33,A,1.0,1.0,33.0
+function_argument_8,function argument,3,ActorCritic,33,C,1.0,1.0,166.2
+functional_programming_10,functional programming,3,ActorCritic,33,A,1.0,1.0,22.4
+functional_programming_17,functional programming,2,ActorCritic,33,A,1.0,1.0,32.0
+functional_programming_2,functional programming,2,ActorCritic,33,A,1.0,1.0,25.0
+functional_programming_8,functional programming,3,ActorCritic,33,A,1.0,1.0,25.0
+functional_programming_9,functional programming,2,ActorCritic,33,A,1.0,1.0,48.0
+generators_and_iterators_10,generators_and_iterators,1,ActorCritic,33,A,1.0,1.0,27.0
+generators_and_iterators_14,generators_and_iterators,3,ActorCritic,33,A,1.0,1.0,33.0
+generators_and_iterators_17,generators_and_iterators,3,ActorCritic,33,A,1.0,1.0,170.2
+generators_and_iterators_19,generators_and_iterators,3,ActorCritic,33,A,1.0,1.0,25.0
+generators_and_iterators_2,generators_and_iterators,2,ActorCritic,33,A,0.6,0.7333333333333333,27.8
+generators_and_iterators_23,generators_and_iterators,2,ActorCritic,33,A,1.0,1.0,34.0
+generators_and_iterators_9,generators_and_iterators,2,ActorCritic,33,A,1.0,1.0,18.0
+http_web_1,http_web,1,ActorCritic,33,C,1.0,1.0,217.2
+http_web_21,http_web,2,ActorCritic,33,C,1.0,1.0,202.6
+http_web_24,http_web,2,ActorCritic,33,C,0.2,0.2,206.8
+http_web_25,http_web,1,ActorCritic,33,C,0.6,0.6666666666666666,175.4
+http_web_5,http_web,1,ActorCritic,33,A,1.0,1.0,22.6
+http_web_6,http_web,1,ActorCritic,33,A,1.0,1.0,21.2
+logging_module_1,logging_module,1,ActorCritic,33,C,1.0,1.0,283.0
+logging_module_15,logging_module,3,ActorCritic,33,C,1.0,1.0,274.4
+logging_module_18,logging_module,2,ActorCritic,33,C,0.0,0.16,366.4
+object_identity_18,object identity,3,ActorCritic,33,C,0.8,0.8,160.6
+object_identity_23,object identity,2,ActorCritic,33,C,0.2,0.2,203.0
+object_identity_29,object identity,2,ActorCritic,33,A,1.0,1.0,22.0
+object_identity_9,object identity,1,ActorCritic,33,A,1.0,1.0,24.8
+pathlib_module_15,pathlib_module,3,ActorCritic,33,A,0.2,0.3333333333333333,204.6
+pathlib_module_18,pathlib_module,2,ActorCritic,33,A,1.0,1.0,26.0
+pathlib_module_5,pathlib_module,1,ActorCritic,33,A,0.4,0.4,52.0
+pathlib_module_7,pathlib_module,2,ActorCritic,33,A,1.0,1.0,33.2
+primitive_data_types_1,primitive data types,1,ActorCritic,33,A,1.0,1.0,25.0
+primitive_data_types_18,primitive data types,1,ActorCritic,33,A,1.0,1.0,27.0
+primitive_data_types_19,primitive data types,1,ActorCritic,33,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,ActorCritic,33,A,1.0,1.0,23.0
+random_module_10,random module,1,ActorCritic,33,A,1.0,1.0,45.2
+random_module_12,random module,2,ActorCritic,33,A,0.8,0.8,23.4
+random_module_14,random module,1,ActorCritic,33,A,1.0,1.0,32.0
+random_module_20,random module,3,ActorCritic,33,A,0.4,0.6,86.0
+random_module_3,random module,1,ActorCritic,33,A,0.2,0.6,29.2
+random_module_6,random module,2,ActorCritic,33,A,1.0,1.0,38.0
+random_module_8,random module,2,ActorCritic,33,A,1.0,1.0,40.2
+sorting_12,sorting and slicing,2,ActorCritic,33,A,1.0,1.0,17.0
+sorting_15,sorting and slicing,3,ActorCritic,33,A,1.0,1.0,25.0
+sorting_17,sorting and slicing,1,ActorCritic,33,A,1.0,1.0,25.6
+sorting_4,sorting and slicing,2,ActorCritic,33,A,1.0,1.0,42.4
+typing_1,typing,2,ActorCritic,33,A,1.0,1.0,38.4
+typing_11,typing,2,ActorCritic,33,A,1.0,1.0,21.8
+typing_15,typing,2,ActorCritic,33,A,1.0,1.0,35.0
+typing_2,typing,2,ActorCritic,33,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,ActorCritic,33,C,1.0,1.0,132.0
+compound_data_types_13,compound data types,2,ActorCritic,44,A,0.4,0.7,42.0
+compound_data_types_17,compound data types,1,ActorCritic,44,A,1.0,1.0,37.8
+compound_data_types_2,compound data types,1,ActorCritic,44,A,1.0,1.0,22.2
+compound_data_types_24,compound data types,1,ActorCritic,44,C,1.0,1.0,144.0
+compound_data_types_26,compound data types,2,ActorCritic,44,A,1.0,1.0,35.0
+compound_data_types_3,compound data types,1,ActorCritic,44,C,1.0,1.0,83.6
+compound_data_types_6,compound data types,1,ActorCritic,44,C,1.0,1.0,99.0
+compound_data_types_7,compound data types,1,ActorCritic,44,C,0.0,0.5,166.4
+concurrency_18,concurrency,3,ActorCritic,44,D,1.0,1.0,161.2
+concurrency_19,concurrency,3,ActorCritic,44,C,1.0,1.0,139.4
+concurrency_20,concurrency,3,ActorCritic,44,C,1.0,1.0,197.4
+concurrency_22,concurrency,3,ActorCritic,44,A,0.8,0.9,92.6
+data_structure_10,data structure,2,ActorCritic,44,C,1.0,1.0,104.0
+data_structure_12,data structure,1,ActorCritic,44,C,1.0,1.0,133.0
+data_structure_17,data structure,3,ActorCritic,44,C,0.8,0.9,101.4
+data_structure_6,data structure,2,ActorCritic,44,D,1.0,1.0,175.2
+data_structure_8,data structure,2,ActorCritic,44,A,0.0,0.0,119.8
+datetime_module_15,datetime_module,2,ActorCritic,44,C,0.8,0.8,442.4
+datetime_module_24,datetime_module,1,ActorCritic,44,C,1.0,1.0,196.8
+datetime_module_9,datetime_module,1,ActorCritic,44,C,1.0,1.0,153.8
+decorator_14,decorator,3,ActorCritic,44,A,1.0,1.0,73.0
+decorator_15,decorator,3,ActorCritic,44,D,0.8,0.9,208.6
+decorator_17,decorator,2,ActorCritic,44,A,1.0,1.0,56.2
+decorator_2,decorator,3,ActorCritic,44,A,1.0,1.0,57.0
+decorator_21,decorator,3,ActorCritic,44,C,1.0,1.0,248.6
+decorator_5,decorator,3,ActorCritic,44,A,1.0,1.0,51.0
+design_pattern_20,design_pattern,3,ActorCritic,44,A,1.0,1.0,72.6
+design_pattern_22,design_pattern,3,ActorCritic,44,C,1.0,1.0,189.6
+error_handling_16,error handling,1,ActorCritic,44,A,0.0,0.5,25.8
+error_handling_2,error handling,1,ActorCritic,44,A,1.0,1.0,37.0
+error_handling_9,error handling,3,ActorCritic,44,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,ActorCritic,44,A,1.0,1.0,35.0
+file_formats_3,file_formats,2,ActorCritic,44,A,1.0,1.0,103.4
+file_formats_6,file_formats,2,ActorCritic,44,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,ActorCritic,44,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,ActorCritic,44,D,1.0,1.0,155.4
+function_argument_1,function argument,1,ActorCritic,44,C,1.0,1.0,102.2
+function_argument_10,function argument,2,ActorCritic,44,C,0.0,0.4,134.0
+function_argument_14,function argument,2,ActorCritic,44,A,1.0,1.0,32.0
+function_argument_19,function argument,2,ActorCritic,44,A,1.0,1.0,47.0
+function_argument_6,function argument,3,ActorCritic,44,A,1.0,1.0,33.0
+function_argument_8,function argument,3,ActorCritic,44,A,1.0,1.0,31.0
+functional_programming_10,functional programming,3,ActorCritic,44,C,1.0,1.0,158.0
+functional_programming_17,functional programming,2,ActorCritic,44,A,1.0,1.0,32.0
+functional_programming_2,functional programming,2,ActorCritic,44,D,1.0,1.0,166.2
+functional_programming_8,functional programming,3,ActorCritic,44,C,1.0,1.0,102.6
+functional_programming_9,functional programming,2,ActorCritic,44,D,1.0,1.0,148.6
+generators_and_iterators_10,generators_and_iterators,1,ActorCritic,44,C,1.0,1.0,91.6
+generators_and_iterators_14,generators_and_iterators,3,ActorCritic,44,C,1.0,1.0,184.4
+generators_and_iterators_17,generators_and_iterators,3,ActorCritic,44,C,0.4,0.5,327.4
+generators_and_iterators_19,generators_and_iterators,3,ActorCritic,44,C,1.0,1.0,125.2
+generators_and_iterators_2,generators_and_iterators,2,ActorCritic,44,D,0.0,0.3333333333333333,145.2
+generators_and_iterators_23,generators_and_iterators,2,ActorCritic,44,D,1.0,1.0,131.4
+generators_and_iterators_9,generators_and_iterators,2,ActorCritic,44,C,1.0,1.0,98.2
+http_web_1,http_web,1,ActorCritic,44,D,1.0,1.0,265.6
+http_web_21,http_web,2,ActorCritic,44,A,1.0,1.0,63.2
+http_web_24,http_web,2,ActorCritic,44,A,1.0,1.0,56.0
+http_web_25,http_web,1,ActorCritic,44,D,1.0,1.0,157.8
+http_web_5,http_web,1,ActorCritic,44,C,1.0,1.0,95.2
+http_web_6,http_web,1,ActorCritic,44,C,0.8,0.8666666666666668,108.6
+logging_module_1,logging_module,1,ActorCritic,44,D,1.0,1.0,188.4
+logging_module_15,logging_module,3,ActorCritic,44,A,1.0,1.0,81.0
+logging_module_18,logging_module,2,ActorCritic,44,D,0.4,0.48,246.4
+object_identity_18,object identity,3,ActorCritic,44,D,1.0,1.0,109.2
+object_identity_23,object identity,2,ActorCritic,44,D,0.8,0.8,141.4
+object_identity_29,object identity,2,ActorCritic,44,C,1.0,1.0,142.0
+object_identity_9,object identity,1,ActorCritic,44,C,1.0,1.0,118.4
+pathlib_module_15,pathlib_module,3,ActorCritic,44,C,0.2,0.5333333333333333,168.6
+pathlib_module_18,pathlib_module,2,ActorCritic,44,C,1.0,1.0,139.2
+pathlib_module_5,pathlib_module,1,ActorCritic,44,C,1.0,1.0,197.6
+pathlib_module_7,pathlib_module,2,ActorCritic,44,C,0.8,0.8,206.8
+primitive_data_types_1,primitive data types,1,ActorCritic,44,C,1.0,1.0,161.2
+primitive_data_types_18,primitive data types,1,ActorCritic,44,C,1.0,1.0,182.8
+primitive_data_types_19,primitive data types,1,ActorCritic,44,C,1.0,1.0,133.0
+primitive_data_types_3,primitive data types,1,ActorCritic,44,C,1.0,1.0,136.8
+random_module_10,random module,1,ActorCritic,44,C,1.0,1.0,156.6
+random_module_12,random module,2,ActorCritic,44,C,0.6,0.6,119.0
+random_module_14,random module,1,ActorCritic,44,C,1.0,1.0,148.8
+random_module_20,random module,3,ActorCritic,44,C,0.8,0.8666666666666666,165.6
+random_module_3,random module,1,ActorCritic,44,C,1.0,1.0,103.8
+random_module_6,random module,2,ActorCritic,44,C,1.0,1.0,137.6
+random_module_8,random module,2,ActorCritic,44,C,1.0,1.0,199.8
+sorting_12,sorting and slicing,2,ActorCritic,44,C,1.0,1.0,77.6
+sorting_15,sorting and slicing,3,ActorCritic,44,D,1.0,1.0,145.6
+sorting_17,sorting and slicing,1,ActorCritic,44,C,0.4,0.5999999999999999,174.0
+sorting_4,sorting and slicing,2,ActorCritic,44,D,1.0,1.0,154.0
+typing_1,typing,2,ActorCritic,44,A,1.0,1.0,38.4
+typing_11,typing,2,ActorCritic,44,C,1.0,1.0,101.6
+typing_15,typing,2,ActorCritic,44,C,1.0,1.0,101.0
+typing_2,typing,2,ActorCritic,44,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,ActorCritic,44,A,1.0,1.0,40.4
+compound_data_types_13,compound data types,2,ActorCritic,55,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,ActorCritic,55,B,1.0,1.0,224.8
+compound_data_types_2,compound data types,1,ActorCritic,55,B,1.0,1.0,244.0
+compound_data_types_24,compound data types,1,ActorCritic,55,A,1.0,1.0,24.0
+compound_data_types_26,compound data types,2,ActorCritic,55,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,ActorCritic,55,C,1.0,1.0,83.6
+compound_data_types_6,compound data types,1,ActorCritic,55,A,1.0,1.0,28.0
+compound_data_types_7,compound data types,1,ActorCritic,55,A,0.0,0.5,21.0
+concurrency_18,concurrency,3,ActorCritic,55,D,1.0,1.0,161.2
+concurrency_19,concurrency,3,ActorCritic,55,D,0.8,0.9,130.4
+concurrency_20,concurrency,3,ActorCritic,55,D,0.4,0.6,162.8
+concurrency_22,concurrency,3,ActorCritic,55,A,0.8,0.9,92.6
+data_structure_10,data structure,2,ActorCritic,55,C,1.0,1.0,104.0
+data_structure_12,data structure,1,ActorCritic,55,A,1.0,1.0,16.0
+data_structure_17,data structure,3,ActorCritic,55,C,0.8,0.9,101.4
+data_structure_6,data structure,2,ActorCritic,55,D,1.0,1.0,175.2
+data_structure_8,data structure,2,ActorCritic,55,D,0.0,0.0,194.2
+datetime_module_15,datetime_module,2,ActorCritic,55,C,0.8,0.8,442.4
+datetime_module_24,datetime_module,1,ActorCritic,55,C,1.0,1.0,196.8
+datetime_module_9,datetime_module,1,ActorCritic,55,C,1.0,1.0,153.8
+decorator_14,decorator,3,ActorCritic,55,A,1.0,1.0,73.0
+decorator_15,decorator,3,ActorCritic,55,D,0.8,0.9,208.6
+decorator_17,decorator,2,ActorCritic,55,A,1.0,1.0,56.2
+decorator_2,decorator,3,ActorCritic,55,B,1.0,1.0,170.4
+decorator_21,decorator,3,ActorCritic,55,D,1.0,1.0,258.2
+decorator_5,decorator,3,ActorCritic,55,B,0.8,0.8,230.0
+design_pattern_20,design_pattern,3,ActorCritic,55,A,1.0,1.0,72.6
+design_pattern_22,design_pattern,3,ActorCritic,55,D,1.0,1.0,222.0
+error_handling_16,error handling,1,ActorCritic,55,B,0.0,0.5,168.4
+error_handling_2,error handling,1,ActorCritic,55,B,1.0,1.0,203.2
+error_handling_9,error handling,3,ActorCritic,55,B,0.8,0.9,204.0
+file_formats_11,file_formats,2,ActorCritic,55,D,1.0,1.0,167.2
+file_formats_3,file_formats,2,ActorCritic,55,D,1.0,1.0,243.0
+file_formats_6,file_formats,2,ActorCritic,55,D,1.0,1.0,244.6
+file_formats_7,file_formats,2,ActorCritic,55,B,0.8,0.9,293.6
+file_formats_9,file_formats,1,ActorCritic,55,D,1.0,1.0,155.4
+function_argument_1,function argument,1,ActorCritic,55,C,1.0,1.0,102.2
+function_argument_10,function argument,2,ActorCritic,55,A,0.0,0.0,31.0
+function_argument_14,function argument,2,ActorCritic,55,B,1.0,1.0,197.2
+function_argument_19,function argument,2,ActorCritic,55,D,1.0,1.0,178.8
+function_argument_6,function argument,3,ActorCritic,55,B,1.0,1.0,211.8
+function_argument_8,function argument,3,ActorCritic,55,B,1.0,1.0,223.0
+functional_programming_10,functional programming,3,ActorCritic,55,A,1.0,1.0,22.4
+functional_programming_17,functional programming,2,ActorCritic,55,B,1.0,1.0,202.6
+functional_programming_2,functional programming,2,ActorCritic,55,A,1.0,1.0,25.0
+functional_programming_8,functional programming,3,ActorCritic,55,C,1.0,1.0,102.6
+functional_programming_9,functional programming,2,ActorCritic,55,A,1.0,1.0,48.0
+generators_and_iterators_10,generators_and_iterators,1,ActorCritic,55,C,1.0,1.0,91.6
+generators_and_iterators_14,generators_and_iterators,3,ActorCritic,55,A,1.0,1.0,33.0
+generators_and_iterators_17,generators_and_iterators,3,ActorCritic,55,C,0.4,0.5,327.4
+generators_and_iterators_19,generators_and_iterators,3,ActorCritic,55,C,1.0,1.0,125.2
+generators_and_iterators_2,generators_and_iterators,2,ActorCritic,55,A,0.6,0.7333333333333333,27.8
+generators_and_iterators_23,generators_and_iterators,2,ActorCritic,55,A,1.0,1.0,34.0
+generators_and_iterators_9,generators_and_iterators,2,ActorCritic,55,A,1.0,1.0,18.0
+http_web_1,http_web,1,ActorCritic,55,D,1.0,1.0,265.6
+http_web_21,http_web,2,ActorCritic,55,D,1.0,1.0,150.4
+http_web_24,http_web,2,ActorCritic,55,D,1.0,1.0,176.2
+http_web_25,http_web,1,ActorCritic,55,D,1.0,1.0,157.8
+http_web_5,http_web,1,ActorCritic,55,D,1.0,1.0,128.6
+http_web_6,http_web,1,ActorCritic,55,D,1.0,1.0,111.0
+logging_module_1,logging_module,1,ActorCritic,55,D,1.0,1.0,188.4
+logging_module_15,logging_module,3,ActorCritic,55,D,1.0,1.0,244.8
+logging_module_18,logging_module,2,ActorCritic,55,D,0.4,0.48,246.4
+object_identity_18,object identity,3,ActorCritic,55,D,1.0,1.0,109.2
+object_identity_23,object identity,2,ActorCritic,55,D,0.8,0.8,141.4
+object_identity_29,object identity,2,ActorCritic,55,A,1.0,1.0,22.0
+object_identity_9,object identity,1,ActorCritic,55,C,1.0,1.0,118.4
+pathlib_module_15,pathlib_module,3,ActorCritic,55,C,0.2,0.5333333333333333,168.6
+pathlib_module_18,pathlib_module,2,ActorCritic,55,C,1.0,1.0,139.2
+pathlib_module_5,pathlib_module,1,ActorCritic,55,A,0.4,0.4,52.0
+pathlib_module_7,pathlib_module,2,ActorCritic,55,A,1.0,1.0,33.2
+primitive_data_types_1,primitive data types,1,ActorCritic,55,C,1.0,1.0,161.2
+primitive_data_types_18,primitive data types,1,ActorCritic,55,C,1.0,1.0,182.8
+primitive_data_types_19,primitive data types,1,ActorCritic,55,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,ActorCritic,55,C,1.0,1.0,136.8
+random_module_10,random module,1,ActorCritic,55,C,1.0,1.0,156.6
+random_module_12,random module,2,ActorCritic,55,C,0.6,0.6,119.0
+random_module_14,random module,1,ActorCritic,55,C,1.0,1.0,148.8
+random_module_20,random module,3,ActorCritic,55,C,0.8,0.8666666666666666,165.6
+random_module_3,random module,1,ActorCritic,55,C,1.0,1.0,103.8
+random_module_6,random module,2,ActorCritic,55,C,1.0,1.0,137.6
+random_module_8,random module,2,ActorCritic,55,C,1.0,1.0,199.8
+sorting_12,sorting and slicing,2,ActorCritic,55,C,1.0,1.0,77.6
+sorting_15,sorting and slicing,3,ActorCritic,55,A,1.0,1.0,25.0
+sorting_17,sorting and slicing,1,ActorCritic,55,D,1.0,1.0,139.4
+sorting_4,sorting and slicing,2,ActorCritic,55,A,1.0,1.0,42.4
+typing_1,typing,2,ActorCritic,55,B,0.6,0.8666666666666666,230.2
+typing_11,typing,2,ActorCritic,55,A,1.0,1.0,21.8
+typing_15,typing,2,ActorCritic,55,C,1.0,1.0,101.0
+typing_2,typing,2,ActorCritic,55,B,0.6,0.8666666666666666,220.6
+typing_8,typing,1,ActorCritic,55,A,1.0,1.0,40.4
+compound_data_types_13,compound data types,2,PPO,11,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,PPO,11,D,1.0,1.0,124.0
+compound_data_types_2,compound data types,1,PPO,11,D,1.0,1.0,121.6
+compound_data_types_24,compound data types,1,PPO,11,D,1.0,1.0,139.2
+compound_data_types_26,compound data types,2,PPO,11,B,0.8,0.8,246.2
+compound_data_types_3,compound data types,1,PPO,11,D,1.0,1.0,131.6
+compound_data_types_6,compound data types,1,PPO,11,D,1.0,1.0,135.4
+compound_data_types_7,compound data types,1,PPO,11,D,0.0,0.3,190.6
+concurrency_18,concurrency,3,PPO,11,B,1.0,1.0,289.8
+concurrency_19,concurrency,3,PPO,11,B,0.4,0.6,217.6
+concurrency_20,concurrency,3,PPO,11,B,0.8,0.8666666666666666,280.2
+concurrency_22,concurrency,3,PPO,11,B,0.6,0.8,257.0
+data_structure_10,data structure,2,PPO,11,C,1.0,1.0,104.0
+data_structure_12,data structure,1,PPO,11,B,1.0,1.0,180.0
+data_structure_17,data structure,3,PPO,11,C,0.8,0.9,101.4
+data_structure_6,data structure,2,PPO,11,B,1.0,1.0,232.8
+data_structure_8,data structure,2,PPO,11,B,0.0,0.0,280.2
+datetime_module_15,datetime_module,2,PPO,11,C,0.8,0.8,442.4
+datetime_module_24,datetime_module,1,PPO,11,A,1.0,1.0,45.0
+datetime_module_9,datetime_module,1,PPO,11,A,1.0,1.0,28.0
+decorator_14,decorator,3,PPO,11,D,0.6,0.6,185.0
+decorator_15,decorator,3,PPO,11,B,0.2,0.4,286.0
+decorator_17,decorator,2,PPO,11,D,1.0,1.0,173.6
+decorator_2,decorator,3,PPO,11,C,0.8,0.9333333333333332,228.8
+decorator_21,decorator,3,PPO,11,B,1.0,1.0,242.8
+decorator_5,decorator,3,PPO,11,C,1.0,1.0,209.6
+design_pattern_20,design_pattern,3,PPO,11,A,1.0,1.0,72.6
+design_pattern_22,design_pattern,3,PPO,11,A,1.0,1.0,70.0
+error_handling_16,error handling,1,PPO,11,A,0.0,0.5,25.8
+error_handling_2,error handling,1,PPO,11,A,1.0,1.0,37.0
+error_handling_9,error handling,3,PPO,11,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,PPO,11,B,1.0,1.0,300.0
+file_formats_3,file_formats,2,PPO,11,B,1.0,1.0,396.8
+file_formats_6,file_formats,2,PPO,11,B,0.8,0.8,383.2
+file_formats_7,file_formats,2,PPO,11,B,0.8,0.9,293.6
+file_formats_9,file_formats,1,PPO,11,B,0.8,0.9,258.6
+function_argument_1,function argument,1,PPO,11,D,1.0,1.0,89.4
+function_argument_10,function argument,2,PPO,11,C,0.0,0.4,134.0
+function_argument_14,function argument,2,PPO,11,B,1.0,1.0,197.2
+function_argument_19,function argument,2,PPO,11,D,1.0,1.0,178.8
+function_argument_6,function argument,3,PPO,11,B,1.0,1.0,211.8
+function_argument_8,function argument,3,PPO,11,D,1.0,1.0,145.6
+functional_programming_10,functional programming,3,PPO,11,C,1.0,1.0,158.0
+functional_programming_17,functional programming,2,PPO,11,C,1.0,1.0,144.6
+functional_programming_2,functional programming,2,PPO,11,C,1.0,1.0,132.4
+functional_programming_8,functional programming,3,PPO,11,C,1.0,1.0,102.6
+functional_programming_9,functional programming,2,PPO,11,C,1.0,1.0,195.0
+generators_and_iterators_10,generators_and_iterators,1,PPO,11,D,1.0,1.0,106.2
+generators_and_iterators_14,generators_and_iterators,3,PPO,11,C,1.0,1.0,184.4
+generators_and_iterators_17,generators_and_iterators,3,PPO,11,D,1.0,1.0,236.4
+generators_and_iterators_19,generators_and_iterators,3,PPO,11,D,1.0,1.0,150.0
+generators_and_iterators_2,generators_and_iterators,2,PPO,11,C,0.8,0.8666666666666666,126.2
+generators_and_iterators_23,generators_and_iterators,2,PPO,11,D,1.0,1.0,131.4
+generators_and_iterators_9,generators_and_iterators,2,PPO,11,C,1.0,1.0,98.2
+http_web_1,http_web,1,PPO,11,B,1.0,1.0,253.6
+http_web_21,http_web,2,PPO,11,B,1.0,1.0,223.0
+http_web_24,http_web,2,PPO,11,B,1.0,1.0,239.8
+http_web_25,http_web,1,PPO,11,B,0.4,0.6,234.0
+http_web_5,http_web,1,PPO,11,B,1.0,1.0,214.0
+http_web_6,http_web,1,PPO,11,B,0.8,0.8666666666666666,228.8
+logging_module_1,logging_module,1,PPO,11,A,1.0,1.0,119.8
+logging_module_15,logging_module,3,PPO,11,A,1.0,1.0,81.0
+logging_module_18,logging_module,2,PPO,11,A,0.0,0.24000000000000005,130.8
+object_identity_18,object identity,3,PPO,11,B,1.0,1.0,248.6
+object_identity_23,object identity,2,PPO,11,C,0.2,0.2,203.0
+object_identity_29,object identity,2,PPO,11,C,1.0,1.0,142.0
+object_identity_9,object identity,1,PPO,11,C,1.0,1.0,118.4
+pathlib_module_15,pathlib_module,3,PPO,11,A,0.2,0.3333333333333333,204.6
+pathlib_module_18,pathlib_module,2,PPO,11,A,1.0,1.0,26.0
+pathlib_module_5,pathlib_module,1,PPO,11,A,0.4,0.4,52.0
+pathlib_module_7,pathlib_module,2,PPO,11,A,1.0,1.0,33.2
+primitive_data_types_1,primitive data types,1,PPO,11,B,1.0,1.0,177.6
+primitive_data_types_18,primitive data types,1,PPO,11,C,1.0,1.0,182.8
+primitive_data_types_19,primitive data types,1,PPO,11,C,1.0,1.0,133.0
+primitive_data_types_3,primitive data types,1,PPO,11,B,1.0,1.0,154.8
+random_module_10,random module,1,PPO,11,C,1.0,1.0,156.6
+random_module_12,random module,2,PPO,11,C,0.6,0.6,119.0
+random_module_14,random module,1,PPO,11,C,1.0,1.0,148.8
+random_module_20,random module,3,PPO,11,C,0.8,0.8666666666666666,165.6
+random_module_3,random module,1,PPO,11,C,1.0,1.0,103.8
+random_module_6,random module,2,PPO,11,C,1.0,1.0,137.6
+random_module_8,random module,2,PPO,11,C,1.0,1.0,199.8
+sorting_12,sorting and slicing,2,PPO,11,A,1.0,1.0,17.0
+sorting_15,sorting and slicing,3,PPO,11,A,1.0,1.0,25.0
+sorting_17,sorting and slicing,1,PPO,11,A,1.0,1.0,25.6
+sorting_4,sorting and slicing,2,PPO,11,A,1.0,1.0,42.4
+typing_1,typing,2,PPO,11,C,0.0,0.6666666666666666,151.0
+typing_11,typing,2,PPO,11,D,1.0,1.0,109.2
+typing_15,typing,2,PPO,11,D,1.0,1.0,99.2
+typing_2,typing,2,PPO,11,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,PPO,11,A,1.0,1.0,40.4
+compound_data_types_13,compound data types,2,PPO,22,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,PPO,22,B,1.0,1.0,224.8
+compound_data_types_2,compound data types,1,PPO,22,A,1.0,1.0,22.2
+compound_data_types_24,compound data types,1,PPO,22,D,1.0,1.0,139.2
+compound_data_types_26,compound data types,2,PPO,22,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,PPO,22,D,1.0,1.0,131.6
+compound_data_types_6,compound data types,1,PPO,22,D,1.0,1.0,135.4
+compound_data_types_7,compound data types,1,PPO,22,D,0.0,0.3,190.6
+concurrency_18,concurrency,3,PPO,22,B,1.0,1.0,289.8
+concurrency_19,concurrency,3,PPO,22,B,0.4,0.6,217.6
+concurrency_20,concurrency,3,PPO,22,B,0.8,0.8666666666666666,280.2
+concurrency_22,concurrency,3,PPO,22,B,0.6,0.8,257.0
+data_structure_10,data structure,2,PPO,22,C,1.0,1.0,104.0
+data_structure_12,data structure,1,PPO,22,D,1.0,1.0,137.0
+data_structure_17,data structure,3,PPO,22,C,0.8,0.9,101.4
+data_structure_6,data structure,2,PPO,22,D,1.0,1.0,175.2
+data_structure_8,data structure,2,PPO,22,D,0.0,0.0,194.2
+datetime_module_15,datetime_module,2,PPO,22,C,0.8,0.8,442.4
+datetime_module_24,datetime_module,1,PPO,22,C,1.0,1.0,196.8
+datetime_module_9,datetime_module,1,PPO,22,C,1.0,1.0,153.8
+decorator_14,decorator,3,PPO,22,A,1.0,1.0,73.0
+decorator_15,decorator,3,PPO,22,B,0.2,0.4,286.0
+decorator_17,decorator,2,PPO,22,C,1.0,1.0,226.4
+decorator_2,decorator,3,PPO,22,B,1.0,1.0,170.4
+decorator_21,decorator,3,PPO,22,B,1.0,1.0,242.8
+decorator_5,decorator,3,PPO,22,B,0.8,0.8,230.0
+design_pattern_20,design_pattern,3,PPO,22,A,1.0,1.0,72.6
+design_pattern_22,design_pattern,3,PPO,22,A,1.0,1.0,70.0
+error_handling_16,error handling,1,PPO,22,B,0.0,0.5,168.4
+error_handling_2,error handling,1,PPO,22,B,1.0,1.0,203.2
+error_handling_9,error handling,3,PPO,22,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,PPO,22,A,1.0,1.0,35.0
+file_formats_3,file_formats,2,PPO,22,A,1.0,1.0,103.4
+file_formats_6,file_formats,2,PPO,22,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,PPO,22,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,PPO,22,A,1.0,1.0,46.2
+function_argument_1,function argument,1,PPO,22,C,1.0,1.0,102.2
+function_argument_10,function argument,2,PPO,22,C,0.0,0.4,134.0
+function_argument_14,function argument,2,PPO,22,D,1.0,1.0,105.6
+function_argument_19,function argument,2,PPO,22,C,1.0,1.0,187.8
+function_argument_6,function argument,3,PPO,22,D,1.0,1.0,125.2
+function_argument_8,function argument,3,PPO,22,C,1.0,1.0,166.2
+functional_programming_10,functional programming,3,PPO,22,B,1.0,1.0,205.8
+functional_programming_17,functional programming,2,PPO,22,B,1.0,1.0,202.6
+functional_programming_2,functional programming,2,PPO,22,C,1.0,1.0,132.4
+functional_programming_8,functional programming,3,PPO,22,B,1.0,1.0,149.6
+functional_programming_9,functional programming,2,PPO,22,C,1.0,1.0,195.0
+generators_and_iterators_10,generators_and_iterators,1,PPO,22,C,1.0,1.0,91.6
+generators_and_iterators_14,generators_and_iterators,3,PPO,22,D,0.2,0.2,209.2
+generators_and_iterators_17,generators_and_iterators,3,PPO,22,C,0.4,0.5,327.4
+generators_and_iterators_19,generators_and_iterators,3,PPO,22,C,1.0,1.0,125.2
+generators_and_iterators_2,generators_and_iterators,2,PPO,22,C,0.8,0.8666666666666666,126.2
+generators_and_iterators_23,generators_and_iterators,2,PPO,22,C,1.0,1.0,154.4
+generators_and_iterators_9,generators_and_iterators,2,PPO,22,C,1.0,1.0,98.2
+http_web_1,http_web,1,PPO,22,D,1.0,1.0,265.6
+http_web_21,http_web,2,PPO,22,D,1.0,1.0,150.4
+http_web_24,http_web,2,PPO,22,D,1.0,1.0,176.2
+http_web_25,http_web,1,PPO,22,D,1.0,1.0,157.8
+http_web_5,http_web,1,PPO,22,D,1.0,1.0,128.6
+http_web_6,http_web,1,PPO,22,D,1.0,1.0,111.0
+logging_module_1,logging_module,1,PPO,22,A,1.0,1.0,119.8
+logging_module_15,logging_module,3,PPO,22,A,1.0,1.0,81.0
+logging_module_18,logging_module,2,PPO,22,A,0.0,0.24000000000000005,130.8
+object_identity_18,object identity,3,PPO,22,D,1.0,1.0,109.2
+object_identity_23,object identity,2,PPO,22,D,0.8,0.8,141.4
+object_identity_29,object identity,2,PPO,22,D,1.0,1.0,185.0
+object_identity_9,object identity,1,PPO,22,D,1.0,1.0,139.4
+pathlib_module_15,pathlib_module,3,PPO,22,A,0.2,0.3333333333333333,204.6
+pathlib_module_18,pathlib_module,2,PPO,22,C,1.0,1.0,139.2
+pathlib_module_5,pathlib_module,1,PPO,22,A,0.4,0.4,52.0
+pathlib_module_7,pathlib_module,2,PPO,22,C,0.8,0.8,206.8
+primitive_data_types_1,primitive data types,1,PPO,22,D,1.0,1.0,122.4
+primitive_data_types_18,primitive data types,1,PPO,22,D,0.8,0.9,112.6
+primitive_data_types_19,primitive data types,1,PPO,22,D,1.0,1.0,105.4
+primitive_data_types_3,primitive data types,1,PPO,22,D,0.6,0.6,97.0
+random_module_10,random module,1,PPO,22,A,1.0,1.0,45.2
+random_module_12,random module,2,PPO,22,A,0.8,0.8,23.4
+random_module_14,random module,1,PPO,22,A,1.0,1.0,32.0
+random_module_20,random module,3,PPO,22,A,0.4,0.6,86.0
+random_module_3,random module,1,PPO,22,A,0.2,0.6,29.2
+random_module_6,random module,2,PPO,22,A,1.0,1.0,38.0
+random_module_8,random module,2,PPO,22,A,1.0,1.0,40.2
+sorting_12,sorting and slicing,2,PPO,22,D,1.0,1.0,105.2
+sorting_15,sorting and slicing,3,PPO,22,D,1.0,1.0,145.6
+sorting_17,sorting and slicing,1,PPO,22,D,1.0,1.0,139.4
+sorting_4,sorting and slicing,2,PPO,22,D,1.0,1.0,154.0
+typing_1,typing,2,PPO,22,B,0.6,0.8666666666666666,230.2
+typing_11,typing,2,PPO,22,D,1.0,1.0,109.2
+typing_15,typing,2,PPO,22,B,1.0,1.0,121.2
+typing_2,typing,2,PPO,22,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,PPO,22,A,1.0,1.0,40.4
+compound_data_types_13,compound data types,2,PPO,33,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,PPO,33,D,1.0,1.0,124.0
+compound_data_types_2,compound data types,1,PPO,33,D,1.0,1.0,121.6
+compound_data_types_24,compound data types,1,PPO,33,D,1.0,1.0,139.2
+compound_data_types_26,compound data types,2,PPO,33,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,PPO,33,D,1.0,1.0,131.6
+compound_data_types_6,compound data types,1,PPO,33,D,1.0,1.0,135.4
+compound_data_types_7,compound data types,1,PPO,33,D,0.0,0.3,190.6
+concurrency_18,concurrency,3,PPO,33,D,1.0,1.0,161.2
+concurrency_19,concurrency,3,PPO,33,C,1.0,1.0,139.4
+concurrency_20,concurrency,3,PPO,33,B,0.8,0.8666666666666666,280.2
+concurrency_22,concurrency,3,PPO,33,C,0.8,0.9,302.4
+data_structure_10,data structure,2,PPO,33,C,1.0,1.0,104.0
+data_structure_12,data structure,1,PPO,33,C,1.0,1.0,133.0
+data_structure_17,data structure,3,PPO,33,C,0.8,0.9,101.4
+data_structure_6,data structure,2,PPO,33,C,0.8,0.9,224.0
+data_structure_8,data structure,2,PPO,33,C,0.0,0.0,176.6
+datetime_module_15,datetime_module,2,PPO,33,D,0.4,0.6,260.8
+datetime_module_24,datetime_module,1,PPO,33,A,1.0,1.0,45.0
+datetime_module_9,datetime_module,1,PPO,33,A,1.0,1.0,28.0
+decorator_14,decorator,3,PPO,33,B,1.0,1.0,259.8
+decorator_15,decorator,3,PPO,33,B,0.2,0.4,286.0
+decorator_17,decorator,2,PPO,33,B,1.0,1.0,175.8
+decorator_2,decorator,3,PPO,33,B,1.0,1.0,170.4
+decorator_21,decorator,3,PPO,33,B,1.0,1.0,242.8
+decorator_5,decorator,3,PPO,33,B,0.8,0.8,230.0
+design_pattern_20,design_pattern,3,PPO,33,B,0.6,0.7,208.0
+design_pattern_22,design_pattern,3,PPO,33,B,1.0,1.0,196.6
+error_handling_16,error handling,1,PPO,33,C,0.4,0.7,176.8
+error_handling_2,error handling,1,PPO,33,C,1.0,1.0,173.4
+error_handling_9,error handling,3,PPO,33,C,0.8,0.9,156.2
+file_formats_11,file_formats,2,PPO,33,A,1.0,1.0,35.0
+file_formats_3,file_formats,2,PPO,33,A,1.0,1.0,103.4
+file_formats_6,file_formats,2,PPO,33,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,PPO,33,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,PPO,33,A,1.0,1.0,46.2
+function_argument_1,function argument,1,PPO,33,C,1.0,1.0,102.2
+function_argument_10,function argument,2,PPO,33,C,0.0,0.4,134.0
+function_argument_14,function argument,2,PPO,33,C,1.0,1.0,126.2
+function_argument_19,function argument,2,PPO,33,C,1.0,1.0,187.8
+function_argument_6,function argument,3,PPO,33,C,1.0,1.0,106.4
+function_argument_8,function argument,3,PPO,33,C,1.0,1.0,166.2
+functional_programming_10,functional programming,3,PPO,33,D,1.0,1.0,180.0
+functional_programming_17,functional programming,2,PPO,33,B,1.0,1.0,202.6
+functional_programming_2,functional programming,2,PPO,33,D,1.0,1.0,166.2
+functional_programming_8,functional programming,3,PPO,33,A,1.0,1.0,25.0
+functional_programming_9,functional programming,2,PPO,33,D,1.0,1.0,148.6
+generators_and_iterators_10,generators_and_iterators,1,PPO,33,A,1.0,1.0,27.0
+generators_and_iterators_14,generators_and_iterators,3,PPO,33,A,1.0,1.0,33.0
+generators_and_iterators_17,generators_and_iterators,3,PPO,33,B,1.0,1.0,330.6
+generators_and_iterators_19,generators_and_iterators,3,PPO,33,A,1.0,1.0,25.0
+generators_and_iterators_2,generators_and_iterators,2,PPO,33,A,0.6,0.7333333333333333,27.8
+generators_and_iterators_23,generators_and_iterators,2,PPO,33,D,1.0,1.0,131.4
+generators_and_iterators_9,generators_and_iterators,2,PPO,33,A,1.0,1.0,18.0
+http_web_1,http_web,1,PPO,33,D,1.0,1.0,265.6
+http_web_21,http_web,2,PPO,33,D,1.0,1.0,150.4
+http_web_24,http_web,2,PPO,33,D,1.0,1.0,176.2
+http_web_25,http_web,1,PPO,33,D,1.0,1.0,157.8
+http_web_5,http_web,1,PPO,33,D,1.0,1.0,128.6
+http_web_6,http_web,1,PPO,33,D,1.0,1.0,111.0
+logging_module_1,logging_module,1,PPO,33,C,1.0,1.0,283.0
+logging_module_15,logging_module,3,PPO,33,C,1.0,1.0,274.4
+logging_module_18,logging_module,2,PPO,33,C,0.0,0.16,366.4
+object_identity_18,object identity,3,PPO,33,C,0.8,0.8,160.6
+object_identity_23,object identity,2,PPO,33,C,0.2,0.2,203.0
+object_identity_29,object identity,2,PPO,33,A,1.0,1.0,22.0
+object_identity_9,object identity,1,PPO,33,A,1.0,1.0,24.8
+pathlib_module_15,pathlib_module,3,PPO,33,D,0.2,0.3333333333333333,246.4
+pathlib_module_18,pathlib_module,2,PPO,33,C,1.0,1.0,139.2
+pathlib_module_5,pathlib_module,1,PPO,33,C,1.0,1.0,197.6
+pathlib_module_7,pathlib_module,2,PPO,33,C,0.8,0.8,206.8
+primitive_data_types_1,primitive data types,1,PPO,33,D,1.0,1.0,122.4
+primitive_data_types_18,primitive data types,1,PPO,33,A,1.0,1.0,27.0
+primitive_data_types_19,primitive data types,1,PPO,33,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,PPO,33,D,0.6,0.6,97.0
+random_module_10,random module,1,PPO,33,A,1.0,1.0,45.2
+random_module_12,random module,2,PPO,33,B,0.2,0.2,169.8
+random_module_14,random module,1,PPO,33,A,1.0,1.0,32.0
+random_module_20,random module,3,PPO,33,D,0.8,0.8666666666666666,244.4
+random_module_3,random module,1,PPO,33,A,0.2,0.6,29.2
+random_module_6,random module,2,PPO,33,B,1.0,1.0,270.0
+random_module_8,random module,2,PPO,33,B,1.0,1.0,240.2
+sorting_12,sorting and slicing,2,PPO,33,A,1.0,1.0,17.0
+sorting_15,sorting and slicing,3,PPO,33,A,1.0,1.0,25.0
+sorting_17,sorting and slicing,1,PPO,33,A,1.0,1.0,25.6
+sorting_4,sorting and slicing,2,PPO,33,D,1.0,1.0,154.0
+typing_1,typing,2,PPO,33,C,0.0,0.6666666666666666,151.0
+typing_11,typing,2,PPO,33,A,1.0,1.0,21.8
+typing_15,typing,2,PPO,33,D,1.0,1.0,99.2
+typing_2,typing,2,PPO,33,C,0.4,0.7999999999999999,164.4
+typing_8,typing,1,PPO,33,C,1.0,1.0,132.0
+compound_data_types_13,compound data types,2,PPO,44,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,PPO,44,D,1.0,1.0,124.0
+compound_data_types_2,compound data types,1,PPO,44,D,1.0,1.0,121.6
+compound_data_types_24,compound data types,1,PPO,44,D,1.0,1.0,139.2
+compound_data_types_26,compound data types,2,PPO,44,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,PPO,44,D,1.0,1.0,131.6
+compound_data_types_6,compound data types,1,PPO,44,D,1.0,1.0,135.4
+compound_data_types_7,compound data types,1,PPO,44,D,0.0,0.3,190.6
+concurrency_18,concurrency,3,PPO,44,A,1.0,1.0,72.8
+concurrency_19,concurrency,3,PPO,44,A,1.0,1.0,33.0
+concurrency_20,concurrency,3,PPO,44,A,1.0,1.0,76.2
+concurrency_22,concurrency,3,PPO,44,A,0.8,0.9,92.6
+data_structure_10,data structure,2,PPO,44,C,1.0,1.0,104.0
+data_structure_12,data structure,1,PPO,44,C,1.0,1.0,133.0
+data_structure_17,data structure,3,PPO,44,C,0.8,0.9,101.4
+data_structure_6,data structure,2,PPO,44,D,1.0,1.0,175.2
+data_structure_8,data structure,2,PPO,44,C,0.0,0.0,176.6
+datetime_module_15,datetime_module,2,PPO,44,A,1.0,1.0,219.6
+datetime_module_24,datetime_module,1,PPO,44,A,1.0,1.0,45.0
+datetime_module_9,datetime_module,1,PPO,44,A,1.0,1.0,28.0
+decorator_14,decorator,3,PPO,44,D,0.6,0.6,185.0
+decorator_15,decorator,3,PPO,44,C,1.0,1.0,282.2
+decorator_17,decorator,2,PPO,44,C,1.0,1.0,226.4
+decorator_2,decorator,3,PPO,44,C,0.8,0.9333333333333332,228.8
+decorator_21,decorator,3,PPO,44,D,1.0,1.0,258.2
+decorator_5,decorator,3,PPO,44,C,1.0,1.0,209.6
+design_pattern_20,design_pattern,3,PPO,44,A,1.0,1.0,72.6
+design_pattern_22,design_pattern,3,PPO,44,D,1.0,1.0,222.0
+error_handling_16,error handling,1,PPO,44,A,0.0,0.5,25.8
+error_handling_2,error handling,1,PPO,44,A,1.0,1.0,37.0
+error_handling_9,error handling,3,PPO,44,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,PPO,44,A,1.0,1.0,35.0
+file_formats_3,file_formats,2,PPO,44,D,1.0,1.0,243.0
+file_formats_6,file_formats,2,PPO,44,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,PPO,44,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,PPO,44,D,1.0,1.0,155.4
+function_argument_1,function argument,1,PPO,44,B,1.0,1.0,195.4
+function_argument_10,function argument,2,PPO,44,C,0.0,0.4,134.0
+function_argument_14,function argument,2,PPO,44,D,1.0,1.0,105.6
+function_argument_19,function argument,2,PPO,44,B,1.0,1.0,205.0
+function_argument_6,function argument,3,PPO,44,D,1.0,1.0,125.2
+function_argument_8,function argument,3,PPO,44,B,1.0,1.0,223.0
+functional_programming_10,functional programming,3,PPO,44,B,1.0,1.0,205.8
+functional_programming_17,functional programming,2,PPO,44,B,1.0,1.0,202.6
+functional_programming_2,functional programming,2,PPO,44,B,0.2,0.8,238.0
+functional_programming_8,functional programming,3,PPO,44,C,1.0,1.0,102.6
+functional_programming_9,functional programming,2,PPO,44,C,1.0,1.0,195.0
+generators_and_iterators_10,generators_and_iterators,1,PPO,44,C,1.0,1.0,91.6
+generators_and_iterators_14,generators_and_iterators,3,PPO,44,C,1.0,1.0,184.4
+generators_and_iterators_17,generators_and_iterators,3,PPO,44,C,0.4,0.5,327.4
+generators_and_iterators_19,generators_and_iterators,3,PPO,44,C,1.0,1.0,125.2
+generators_and_iterators_2,generators_and_iterators,2,PPO,44,C,0.8,0.8666666666666666,126.2
+generators_and_iterators_23,generators_and_iterators,2,PPO,44,C,1.0,1.0,154.4
+generators_and_iterators_9,generators_and_iterators,2,PPO,44,C,1.0,1.0,98.2
+http_web_1,http_web,1,PPO,44,B,1.0,1.0,253.6
+http_web_21,http_web,2,PPO,44,B,1.0,1.0,223.0
+http_web_24,http_web,2,PPO,44,B,1.0,1.0,239.8
+http_web_25,http_web,1,PPO,44,B,0.4,0.6,234.0
+http_web_5,http_web,1,PPO,44,B,1.0,1.0,214.0
+http_web_6,http_web,1,PPO,44,B,0.8,0.8666666666666666,228.8
+logging_module_1,logging_module,1,PPO,44,D,1.0,1.0,188.4
+logging_module_15,logging_module,3,PPO,44,B,0.8,0.9,228.6
+logging_module_18,logging_module,2,PPO,44,D,0.4,0.48,246.4
+object_identity_18,object identity,3,PPO,44,D,1.0,1.0,109.2
+object_identity_23,object identity,2,PPO,44,D,0.8,0.8,141.4
+object_identity_29,object identity,2,PPO,44,D,1.0,1.0,185.0
+object_identity_9,object identity,1,PPO,44,D,1.0,1.0,139.4
+pathlib_module_15,pathlib_module,3,PPO,44,B,0.0,0.06666666666666667,302.0
+pathlib_module_18,pathlib_module,2,PPO,44,A,1.0,1.0,26.0
+pathlib_module_5,pathlib_module,1,PPO,44,A,0.4,0.4,52.0
+pathlib_module_7,pathlib_module,2,PPO,44,A,1.0,1.0,33.2
+primitive_data_types_1,primitive data types,1,PPO,44,A,1.0,1.0,25.0
+primitive_data_types_18,primitive data types,1,PPO,44,C,1.0,1.0,182.8
+primitive_data_types_19,primitive data types,1,PPO,44,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,PPO,44,A,1.0,1.0,23.0
+random_module_10,random module,1,PPO,44,B,1.0,1.0,200.0
+random_module_12,random module,2,PPO,44,C,0.6,0.6,119.0
+random_module_14,random module,1,PPO,44,B,1.0,1.0,177.0
+random_module_20,random module,3,PPO,44,B,0.6,0.7333333333333333,179.8
+random_module_3,random module,1,PPO,44,C,1.0,1.0,103.8
+random_module_6,random module,2,PPO,44,D,1.0,1.0,167.6
+random_module_8,random module,2,PPO,44,B,1.0,1.0,240.2
+sorting_12,sorting and slicing,2,PPO,44,B,1.0,1.0,158.4
+sorting_15,sorting and slicing,3,PPO,44,B,1.0,1.0,226.8
+sorting_17,sorting and slicing,1,PPO,44,B,0.8,0.9199999999999999,243.0
+sorting_4,sorting and slicing,2,PPO,44,B,1.0,1.0,241.0
+typing_1,typing,2,PPO,44,A,1.0,1.0,38.4
+typing_11,typing,2,PPO,44,D,1.0,1.0,109.2
+typing_15,typing,2,PPO,44,B,1.0,1.0,121.2
+typing_2,typing,2,PPO,44,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,PPO,44,A,1.0,1.0,40.4
+compound_data_types_13,compound data types,2,PPO,55,D,0.2,0.6,194.6
+compound_data_types_17,compound data types,1,PPO,55,D,1.0,1.0,124.0
+compound_data_types_2,compound data types,1,PPO,55,D,1.0,1.0,121.6
+compound_data_types_24,compound data types,1,PPO,55,D,1.0,1.0,139.2
+compound_data_types_26,compound data types,2,PPO,55,D,0.2,0.4666666666666666,212.4
+compound_data_types_3,compound data types,1,PPO,55,D,1.0,1.0,131.6
+compound_data_types_6,compound data types,1,PPO,55,D,1.0,1.0,135.4
+compound_data_types_7,compound data types,1,PPO,55,D,0.0,0.3,190.6
+concurrency_18,concurrency,3,PPO,55,D,1.0,1.0,161.2
+concurrency_19,concurrency,3,PPO,55,D,0.8,0.9,130.4
+concurrency_20,concurrency,3,PPO,55,D,0.4,0.6,162.8
+concurrency_22,concurrency,3,PPO,55,D,0.2,0.6,188.6
+data_structure_10,data structure,2,PPO,55,C,1.0,1.0,104.0
+data_structure_12,data structure,1,PPO,55,C,1.0,1.0,133.0
+data_structure_17,data structure,3,PPO,55,C,0.8,0.9,101.4
+data_structure_6,data structure,2,PPO,55,C,0.8,0.9,224.0
+data_structure_8,data structure,2,PPO,55,C,0.0,0.0,176.6
+datetime_module_15,datetime_module,2,PPO,55,C,0.8,0.8,442.4
+datetime_module_24,datetime_module,1,PPO,55,C,1.0,1.0,196.8
+datetime_module_9,datetime_module,1,PPO,55,C,1.0,1.0,153.8
+decorator_14,decorator,3,PPO,55,B,1.0,1.0,259.8
+decorator_15,decorator,3,PPO,55,B,0.2,0.4,286.0
+decorator_17,decorator,2,PPO,55,C,1.0,1.0,226.4
+decorator_2,decorator,3,PPO,55,B,1.0,1.0,170.4
+decorator_21,decorator,3,PPO,55,B,1.0,1.0,242.8
+decorator_5,decorator,3,PPO,55,B,0.8,0.8,230.0
+design_pattern_20,design_pattern,3,PPO,55,B,0.6,0.7,208.0
+design_pattern_22,design_pattern,3,PPO,55,C,1.0,1.0,189.6
+error_handling_16,error handling,1,PPO,55,A,0.0,0.5,25.8
+error_handling_2,error handling,1,PPO,55,B,1.0,1.0,203.2
+error_handling_9,error handling,3,PPO,55,A,1.0,1.0,42.0
+file_formats_11,file_formats,2,PPO,55,C,1.0,1.0,164.0
+file_formats_3,file_formats,2,PPO,55,A,1.0,1.0,103.4
+file_formats_6,file_formats,2,PPO,55,A,1.0,1.0,108.0
+file_formats_7,file_formats,2,PPO,55,A,1.0,1.0,95.2
+file_formats_9,file_formats,1,PPO,55,A,1.0,1.0,46.2
+function_argument_1,function argument,1,PPO,55,C,1.0,1.0,102.2
+function_argument_10,function argument,2,PPO,55,C,0.0,0.4,134.0
+function_argument_14,function argument,2,PPO,55,B,1.0,1.0,197.2
+function_argument_19,function argument,2,PPO,55,B,1.0,1.0,205.0
+function_argument_6,function argument,3,PPO,55,B,1.0,1.0,211.8
+function_argument_8,function argument,3,PPO,55,B,1.0,1.0,223.0
+functional_programming_10,functional programming,3,PPO,55,A,1.0,1.0,22.4
+functional_programming_17,functional programming,2,PPO,55,A,1.0,1.0,32.0
+functional_programming_2,functional programming,2,PPO,55,A,1.0,1.0,25.0
+functional_programming_8,functional programming,3,PPO,55,A,1.0,1.0,25.0
+functional_programming_9,functional programming,2,PPO,55,A,1.0,1.0,48.0
+generators_and_iterators_10,generators_and_iterators,1,PPO,55,A,1.0,1.0,27.0
+generators_and_iterators_14,generators_and_iterators,3,PPO,55,A,1.0,1.0,33.0
+generators_and_iterators_17,generators_and_iterators,3,PPO,55,A,1.0,1.0,170.2
+generators_and_iterators_19,generators_and_iterators,3,PPO,55,A,1.0,1.0,25.0
+generators_and_iterators_2,generators_and_iterators,2,PPO,55,A,0.6,0.7333333333333333,27.8
+generators_and_iterators_23,generators_and_iterators,2,PPO,55,A,1.0,1.0,34.0
+generators_and_iterators_9,generators_and_iterators,2,PPO,55,A,1.0,1.0,18.0
+http_web_1,http_web,1,PPO,55,A,1.0,1.0,75.2
+http_web_21,http_web,2,PPO,55,A,1.0,1.0,63.2
+http_web_24,http_web,2,PPO,55,B,1.0,1.0,239.8
+http_web_25,http_web,1,PPO,55,A,1.0,1.0,39.2
+http_web_5,http_web,1,PPO,55,A,1.0,1.0,22.6
+http_web_6,http_web,1,PPO,55,A,1.0,1.0,21.2
+logging_module_1,logging_module,1,PPO,55,D,1.0,1.0,188.4
+logging_module_15,logging_module,3,PPO,55,D,1.0,1.0,244.8
+logging_module_18,logging_module,2,PPO,55,B,0.0,0.08,244.0
+object_identity_18,object identity,3,PPO,55,D,1.0,1.0,109.2
+object_identity_23,object identity,2,PPO,55,D,0.8,0.8,141.4
+object_identity_29,object identity,2,PPO,55,D,1.0,1.0,185.0
+object_identity_9,object identity,1,PPO,55,D,1.0,1.0,139.4
+pathlib_module_15,pathlib_module,3,PPO,55,C,0.2,0.5333333333333333,168.6
+pathlib_module_18,pathlib_module,2,PPO,55,C,1.0,1.0,139.2
+pathlib_module_5,pathlib_module,1,PPO,55,C,1.0,1.0,197.6
+pathlib_module_7,pathlib_module,2,PPO,55,C,0.8,0.8,206.8
+primitive_data_types_1,primitive data types,1,PPO,55,A,1.0,1.0,25.0
+primitive_data_types_18,primitive data types,1,PPO,55,A,1.0,1.0,27.0
+primitive_data_types_19,primitive data types,1,PPO,55,A,1.0,1.0,21.0
+primitive_data_types_3,primitive data types,1,PPO,55,A,1.0,1.0,23.0
+random_module_10,random module,1,PPO,55,C,1.0,1.0,156.6
+random_module_12,random module,2,PPO,55,C,0.6,0.6,119.0
+random_module_14,random module,1,PPO,55,C,1.0,1.0,148.8
+random_module_20,random module,3,PPO,55,C,0.8,0.8666666666666666,165.6
+random_module_3,random module,1,PPO,55,C,1.0,1.0,103.8
+random_module_6,random module,2,PPO,55,C,1.0,1.0,137.6
+random_module_8,random module,2,PPO,55,C,1.0,1.0,199.8
+sorting_12,sorting and slicing,2,PPO,55,A,1.0,1.0,17.0
+sorting_15,sorting and slicing,3,PPO,55,A,1.0,1.0,25.0
+sorting_17,sorting and slicing,1,PPO,55,C,0.4,0.5999999999999999,174.0
+sorting_4,sorting and slicing,2,PPO,55,A,1.0,1.0,42.4
+typing_1,typing,2,PPO,55,A,1.0,1.0,38.4
+typing_11,typing,2,PPO,55,A,1.0,1.0,21.8
+typing_15,typing,2,PPO,55,A,1.0,1.0,35.0
+typing_2,typing,2,PPO,55,A,0.8,0.9333333333333333,34.6
+typing_8,typing,1,PPO,55,A,1.0,1.0,40.4

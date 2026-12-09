@@ -1,0 +1,91 @@
+variant,setting,seed,main_seed,switch_at_50,switch_at_200,share_of_epochs_switching,share_in_last_50,changes
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",11,1,1,1,0.9139072847682119,1.0,14
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",22,1,1,1,0.9735099337748344,0.96,4
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",33,1,1,1,0.9668874172185431,0.96,8
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",44,1,1,1,0.9006622516556292,0.86,16
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",55,1,1,1,0.8410596026490066,0.82,36
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",66,0,1,1,0.9602649006622517,0.96,12
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",77,0,1,0,0.8741721854304636,0.92,23
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",88,0,1,1,1.0,1.0,0
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",99,0,1,1,0.8609271523178808,0.96,24
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",110,0,1,1,0.9933774834437086,1.0,2
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",121,0,1,1,0.9867549668874173,0.98,4
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",132,0,1,1,0.9735099337748344,1.0,6
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",143,0,1,1,0.9933774834437086,0.98,2
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",154,0,1,1,1.0,1.0,0
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",165,0,1,1,0.8145695364238411,0.8,26
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",11,1,0,0,0.0,0.0,0
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",22,1,0,1,0.7350993377483444,0.82,23
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",33,1,1,0,0.0728476821192053,0.16,13
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",44,1,0,0,0.0,0.0,0
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",55,1,0,0,0.0,0.0,0
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",66,0,0,1,0.17218543046357615,0.52,15
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",77,0,0,0,0.13245033112582782,0.0,18
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",88,0,0,1,0.4304635761589404,0.98,11
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",99,0,0,0,0.0,0.0,0
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",110,0,0,0,0.0,0.0,0
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",121,0,0,0,0.0,0.0,0
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",132,0,0,0,0.0,0.0,0
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",143,0,0,0,0.0,0.0,0
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",154,0,0,0,0.0,0.0,0
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",165,0,0,0,0.0,0.0,0
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",11,1,1,1,0.6622516556291391,1.0,4
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",22,1,1,1,0.9470198675496688,1.0,4
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",33,1,1,0,0.12582781456953643,0.0,1
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",44,1,0,1,0.9403973509933775,1.0,1
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",55,1,1,0,0.48344370860927155,0.0,5
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",66,0,1,1,0.6490066225165563,1.0,14
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",77,0,0,0,0.039735099337748346,0.0,4
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",88,0,0,1,0.2582781456953642,0.46,13
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",99,0,1,1,0.1986754966887417,0.58,4
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",110,0,0,0,0.17218543046357615,0.52,6
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",121,0,0,0,0.0,0.0,0
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",132,0,0,1,0.7615894039735099,1.0,3
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",143,0,0,0,0.1986754966887417,0.06,12
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",154,0,0,1,0.006622516556291391,0.02,1
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",165,0,0,1,0.4768211920529801,0.76,5
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",11,1,0,1,0.9867549668874173,1.0,1
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",22,1,1,0,0.8609271523178808,0.72,9
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",33,1,1,1,0.7218543046357616,0.7,14
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",44,1,0,0,0.0,0.0,0
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",55,1,1,1,0.9536423841059603,0.9,10
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",66,0,0,1,0.5099337748344371,0.62,15
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",77,0,0,0,0.0,0.0,0
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",88,0,0,1,0.6622516556291391,1.0,19
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",99,0,0,0,0.0,0.0,0
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",110,0,1,1,0.6423841059602649,0.32,20
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",121,0,0,1,0.2980132450331126,0.48,9
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",132,0,0,0,0.543046357615894,0.4,18
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",143,0,0,1,0.11258278145695365,0.24,7
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",154,0,0,0,0.0,0.0,0
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",165,0,0,1,0.5629139072847682,0.98,5
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",11,1,0,1,0.8874172185430463,1.0,9
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",22,1,0,0,0.0,0.0,0
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",33,1,1,1,0.5894039735099338,1.0,2
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",44,1,1,1,0.6887417218543046,1.0,2
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",55,1,1,1,1.0,1.0,0
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",66,0,0,0,0.152317880794702,0.38,10
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",77,0,1,0,0.152317880794702,0.08,15
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",88,0,0,1,0.45695364238410596,1.0,3
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",99,0,1,1,0.23178807947019867,0.22,4
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",110,0,0,0,0.026490066225165563,0.08,4
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",121,0,0,1,0.9072847682119205,1.0,1
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",132,0,0,1,0.39072847682119205,1.0,5
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",143,0,0,0,0.0,0.0,0
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",154,0,0,1,0.31788079470198677,0.92,5
+PPO lambda=0,"{""clip"": 0.1, ""gae_lambda"": 0.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",165,0,0,1,0.3509933774834437,0.4,15
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",11,1,0,1,0.9470198675496688,0.98,5
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",22,1,0,1,0.2251655629139073,0.24,23
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",33,1,0,0,0.17218543046357615,0.0,4
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",44,1,0,1,0.4105960264900662,0.5,11
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",55,1,1,1,0.9867549668874173,1.0,4
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",66,0,0,1,0.9337748344370861,1.0,1
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",77,0,0,0,0.45695364238410596,0.52,4
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",88,0,0,0,0.0,0.0,0
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",99,0,1,1,0.07947019867549669,0.1,6
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",110,0,0,0,0.4900662251655629,0.22,20
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",121,0,0,0,0.2251655629139073,0.26,10
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",132,0,0,0,0.1390728476821192,0.04,12
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",143,0,0,0,0.4304635761589404,0.62,6
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",154,0,0,1,0.5894039735099338,1.0,3
+PPO lambda=1,"{""clip"": 0.1, ""gae_lambda"": 1.0, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",165,0,0,0,0.2582781456953642,0.58,26

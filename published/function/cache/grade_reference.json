@@ -1,0 +1,9 @@
+{
+  "scope": "full",
+  "image": "sha256:22dc76c96e6fc8cb57f402f755baca6133f2ae7f1c3871e465398aff40eb0452",
+  "grader_sha256": "90e89eacc26409c8896bdc5e7467a672cb063cf72467535420595c52b86dac59",
+  "n": 303,
+  "passed": 303,
+  "failed_reference": [],
+  "runner_errors": []
+}

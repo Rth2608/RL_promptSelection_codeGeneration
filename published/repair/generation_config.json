@@ -1,0 +1,23 @@
+{
+  "schema": 2,
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "chat_template_hash": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+  "config_sha256": "ab3a18060b2fa09c7eb7f6cdb1333fdca44677fc20c9c385b9fb82ab7bd730e9",
+  "sampling": {
+    "samples_per_arm": 3,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.1,
+    "max_new_tokens": 1024,
+    "seed": 20261206,
+    "note": "same sampling as config.json; samples_per_arm is the number of repairs generated per failed parent"
+  },
+  "pad_token_id": 151643,
+  "padding_side": "left",
+  "dtype": "torch.bfloat16",
+  "device": "cuda",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.56.2"
+}

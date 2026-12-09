@@ -1,0 +1,12 @@
+# The build context is the official checkout's runcodeeval/ subdirectory.
+# 기반 이미지와 패키지 버전은 본실험 채점 이미지에서 확인한 값으로 고정한다.
+FROM python:3.11-slim@sha256:cdbd05fb6f457ca275ff51ce00d93d865ca0b6a25f5ffb08262d94f6835771e5
+WORKDIR /opt/runcodeeval
+COPY requirements.txt .
+RUN python -m pip install --no-cache-dir -r requirements.txt \
+    python-dateutil==4.0.0 typing_extensions==4.16.0 tzdata==2026.6
+COPY . .
+RUN python run_tests.py
+ENV PYTHONDONTWRITEBYTECODE=1 MPLBACKEND=Agg OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+USER 65534:65534
+WORKDIR /tmp

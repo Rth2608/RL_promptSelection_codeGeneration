@@ -1,0 +1,55 @@
+{
+  "schema": 2,
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "question": "Can a state that is available without the hidden tests carry the problem-by-strategy information that the diagnostic probe (scores of a cached response, 5.4) carried, and can the six algorithms use it to beat the simple rule?",
+  "arms": {
+    "S": "Do not implement `{name}`. Instead, write a short Python script that calls `{name}` on five different inputs allowed by this specification, from typical cases to edge cases, so that the behaviour of an implementation can be observed. Put the script in one ```python code block: first any setup the calls need (imports, variables, helper objects or files), then one top-level expression per input whose value shows the result, for example a call of `{name}` or of a function that it returns or decorates. If `{name}` is a coroutine function, wrap each call in asyncio.run(...). Do not write expected results, assert statements or print calls."
+  },
+  "answer_format": "",
+  "prompt": "user message = the generator's problem text (problem + function interface, generate.problem_text) + blank line + arms.S with {name} replaced by the function name. No strategy instruction and no test content.",
+  "sampling": {
+    "samples_per_arm": 1,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.1,
+    "max_new_tokens": 512,
+    "seed": 20261207,
+    "note": "same sampling as config.json; one input script per problem"
+  },
+  "probe": {
+    "drafts": "samples 0 and 1 of every strategy in the main cache (8 drafts per problem, code as extracted in the main experiment)",
+    "reward_samples": "samples 2, 3 and 4 of every strategy: learning, selection, references and evaluation all use only these, so the probe drafts never enter the reward",
+    "script": "the last python (or untagged) code block of the response; if there is none, the whole response when it parses; otherwise the problem has no steps",
+    "steps": "every top-level statement of the script in order (parsed with top-level await allowed), except definitions of the target name, at most the first 20",
+    "execution": "each draft runs in its own Python process: the draft code is executed in a fresh namespace (__name__ = 'solution'), then each step in the same namespace with random.seed(0) before the step, stdout captured, a 3-second limit per step (5 seconds for the definition), 90 seconds per process and a 384 MB address-space limit. One Docker container per problem with the grader image and the grader's flags (no network, read-only root, 1 CPU, 512 MB).",
+    "signature": "per step: kind (ok, exception name, timeout, killed, or no definition) + canonical value of the expression (expression statements) + canonical values of the names the step bound or rebound + captured stdout + paths and content hashes of the files in the working folder. Canonical value: None/bool/int/str/bytes by repr; float to 6 significant digits; list/tuple/dict/set recursively (dict and set order ignored, first 50 items, depth 4); coroutines are run with asyncio.run and iterators are consumed up to 50 items when they are the value of an expression statement (not when bound to a name, so later steps can still use them); callables by their type; other objects by type name and repr with memory addresses removed. A draft whose code raises gives every step the signature (no definition, exception name).",
+    "features": "per strategy a: within = share of steps where its two drafts have the same signature; consensus = share of (own draft, other-strategy draft, step) triples with the same signature; ok = share of (own draft, step) pairs that returned normally. SC = [1, no-steps flag, within x4, consensus x4, ok x4]; problems without steps get 0 for all twelve. Standardised on the training split.",
+    "cost": "8 extra responses, 1 input script and up to 160 step executions per problem before the strategy is chosen; the comparison is about information, not cost"
+  },
+  "learning": {
+    "algorithms": "the main experiment's six algorithms and grids (learn.grids), 6 epochs, seeds 11/22/33/44/55, partial-score reward drawn from samples 2-4",
+    "feature_sets": [
+      "F1",
+      "SC",
+      "F1+SC"
+    ],
+    "selection": "per method the setting with the highest mean validation expected success (ties by partial score); representative = the best contextual method on validation; baseline (best fixed) and rule (exclude the worst fixed strategy, expected) chosen on validation; the test split is read once at the end"
+  },
+  "comparisons": {
+    "primary": "representative SC-environment policy vs the simple rule, expected success on the 91 test problems",
+    "secondary": [
+      "each of the six methods vs the rule (95% and Bonferroni-adjusted 99.17% intervals), vs the baseline and vs uniform random (expected)",
+      "each method vs the same method selected among F1 settings only (does SC add information to F1?)",
+      "no-learning SC rule: choose the strategy with the highest consensus (ties: expected over the tied strategies)",
+      "same-cost reference without learning: submit the probe draft with the highest agreement with the other seven (ties: expected over the tied drafts)",
+      "diagnostic positive control in the same environment: state P2 = mean partial score of samples 0 and 1 per strategy (uses the tests, not deployable), feature sets F1, P2, F1+P2, same selection",
+      "information check: 10-fold cross-validated R^2 (train+val problems, ridge lambda 1/10/100) of predicting each strategy's success minus A's from F1, SC and F1+SC"
+    ],
+    "interval": "paired bootstrap over problem groups, 2,000 draws, seed 602 (Bonferroni: 100,000 draws)",
+    "power_before_running": "the diagnostic probe of 5.4 gave +3.0%p [+0.8, +5.4] against the rule on the same 91 test problems, a paired standard error of about 1.2%p, so the 80%-power minimum detectable difference is about 3.3%p"
+  },
+  "reporting": "README 5.4 (state-information contrast) and the deck's state-information slide, whatever the result; the main experiment's selection and result files are not changed",
+  "format_check": "Before this file was fixed, the prompt and executor were tried on 16 pilot (training) problems in a separate folder; only script extraction (16 of 16 fenced), step counts and executor errors (none) were looked at, not outcomes. That check led to three format changes: the values of names bound by a step and the working-folder file digest are recorded (the scripts mostly assign results to variables or write files), the step limit went from 12 to 20, and the per-step limit from 2 to 3 seconds (some scripts call time.sleep(2) in helpers).",
+  "note": "Designed after seeing all earlier results (main, diagnostic probe, repair MDP). This file was fixed, and its sha256 recorded, before any input script was generated for the experiment; its results are reported whatever they are."
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "tokenizer_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "tokenizer": "Qwen2TokenizerFast",
+  "chat_template_hash": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+  "arms": {
+    "B2": "Before coding, briefly list the boundary and special cases implied by the specification (for example empty inputs, single elements, duplicates, invalid arguments, or required exceptions) and state how each must be handled. Keep this under 120 words. Then write the implementation so that it handles them. Do not add input validation or raise exceptions that the specification does not require."
+  },
+  "answer_format": "Put the complete implementation, including any imports it needs, in one ```python code block at the end of your answer. The code block must contain only the implementation: no tests, prints, or example usage.",
+  "sampling": {
+    "samples_per_arm": 5,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.1,
+    "max_new_tokens": 1024,
+    "seed": 20261204,
+    "note": "temperature/top_p/top_k/repetition_penalty are the model card defaults of Qwen2.5-Coder-7B-Instruct, set explicitly"
+  },
+  "pad_token_id": 151643,
+  "padding_side": "left",
+  "dtype": "torch.bfloat16",
+  "device": "cuda",
+  "cuda": "12.8",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.56.2",
+  "tokenizers": "0.22.2",
+  "python": "3.11.15"
+}

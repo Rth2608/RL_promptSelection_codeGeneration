@@ -1,0 +1,60 @@
+{
+  "config_sha256": "eaee2910e7720b220ab43a13b60ecbdd2c076cb0f94a2f042af1d5ef203ae642",
+  "config": {
+    "schema": 2,
+    "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "data": {
+      "objects": [
+        "function"
+      ],
+      "complexity": [
+        1,
+        2,
+        3
+      ],
+      "scope_rule": "function problems of all difficulty levels; class problems would be added only if fewer than 300 distinct function problems remained after deduplication (308 remained)"
+    },
+    "split": {
+      "seed": 2026,
+      "pattern": [
+        "train",
+        "test",
+        "val",
+        "train",
+        "test",
+        "train",
+        "val",
+        "train",
+        "test",
+        "train"
+      ],
+      "pattern_note": "systematic 50/20/30 allocation over tasks sorted by (topic, complexity, seeded random key)",
+      "pilot_size": 40
+    },
+    "arms": {
+      "A": "Write the implementation directly. Respond with the code block only, without any explanation.",
+      "B": "Before coding, briefly list the boundary and special cases implied by the specification (for example empty inputs, single elements, duplicates, invalid arguments, or required exceptions) and state how each must be handled. Keep this under 120 words. Then write the implementation so that it handles them.",
+      "C": "Before coding, write a short numbered plan of the algorithm, including the data structures and standard-library modules you will use. Keep this under 120 words. Then write the implementation following the plan.",
+      "D": "Before coding, write two or three concrete example calls with the exact results the specification requires, and use them to check your approach. Keep this under 120 words. Then write the implementation so that it produces exactly those results."
+    },
+    "arm_labels": {
+      "A": "direct",
+      "B": "boundary cases",
+      "C": "step-by-step plan",
+      "D": "worked examples"
+    },
+    "answer_format": "Put the complete implementation, including any imports it needs, in one ```python code block at the end of your answer. The code block must contain only the implementation: no tests, prints, or example usage.",
+    "sampling": {
+      "samples_per_arm": 5,
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "repetition_penalty": 1.1,
+      "max_new_tokens": 1024,
+      "seed": 20261204,
+      "note": "temperature/top_p/top_k/repetition_penalty are the model card defaults of Qwen2.5-Coder-7B-Instruct, set explicitly"
+    }
+  },
+  "pilot_sha256": "007277fe716dc8b3cd429f255b049e767a91346e2824c30d9a82bd2995aef576",
+  "frozen_utc": "2026-12-04T17:07:07.022606+00:00"
+}

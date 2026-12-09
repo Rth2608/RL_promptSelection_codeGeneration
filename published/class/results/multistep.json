@@ -1,0 +1,455 @@
+{
+  "horizon": 3,
+  "gamma": 0.9,
+  "epochs": 50,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "state": {
+    "history": "전략별 실패 횟수 + 직전 제출이 통과한 테스트 비율",
+    "F1+history": "문제 특징 F1 + 제출 이력"
+  },
+  "selection": "검증 분할의 할인 반환",
+  "selected": {
+    "QLearning": {
+      "epsilon": 0.2,
+      "lr": 0.01,
+      "state": "F1+history"
+    },
+    "REINFORCE": {
+      "lr": 0.01,
+      "state": "F1+history"
+    },
+    "ActorCritic": {
+      "lr": 0.05,
+      "value_lr": 0.03,
+      "state": "history"
+    },
+    "PPO": {
+      "clip": 0.2,
+      "lr": 0.04,
+      "value_lr": 0.03,
+      "state": "F1+history"
+    }
+  },
+  "val_return": {
+    "QLearning": 0.8624836666666666,
+    "REINFORCE": 0.8759453333333334,
+    "ActorCritic": 0.8696433333333333,
+    "PPO": 0.8711522222222223
+  },
+  "baseline_repeat": "RepeatC",
+  "baseline_sequence": "SequenceCCC",
+  "val_return_repeat": 0.8861388888888889,
+  "val_return_sequence": 0.8861388888888889,
+  "representative": "REINFORCE",
+  "test": {
+    "RepeatA": {
+      "solved_rate": 0.920754716981132,
+      "ci_low": 0.8433962264150944,
+      "ci_high": 0.9792452830188679,
+      "first_attempt_rate": 0.8754716981132077,
+      "avg_attempts": 1.2169811320754715,
+      "discounted_return": 0.9150377358490566,
+      "switch_after_failure": 0.0
+    },
+    "RepeatB": {
+      "solved_rate": 0.9018867924528303,
+      "ci_low": 0.8207547169811321,
+      "ci_high": 0.9660377358490566,
+      "first_attempt_rate": 0.7811320754716979,
+      "avg_attempts": 1.349056603773585,
+      "discounted_return": 0.8869245283018866,
+      "switch_after_failure": 0.0
+    },
+    "RepeatC": {
+      "solved_rate": 0.8735849056603774,
+      "ci_low": 0.7867924528301887,
+      "ci_high": 0.9471698113207547,
+      "first_attempt_rate": 0.7849056603773584,
+      "avg_attempts": 1.369811320754717,
+      "discounted_return": 0.8621698113207548,
+      "switch_after_failure": 0.0
+    },
+    "RepeatD": {
+      "solved_rate": 0.9150943396226415,
+      "ci_low": 0.8339622641509434,
+      "ci_high": 0.9792452830188679,
+      "first_attempt_rate": 0.8528301886792451,
+      "avg_attempts": 1.2433962264150942,
+      "discounted_return": 0.9078490566037736,
+      "switch_after_failure": 0.0
+    },
+    "SequenceCCC": {
+      "solved_rate": 0.8735849056603774,
+      "ci_low": 0.7867924528301887,
+      "ci_high": 0.9471698113207547,
+      "first_attempt_rate": 0.7849056603773584,
+      "avg_attempts": 1.369811320754717,
+      "discounted_return": 0.8621698113207548,
+      "switch_after_failure": 0.0
+    },
+    "Uniform": {
+      "solved_rate": 0.9149787735849058,
+      "ci_low": 0.8435937205188682,
+      "ci_high": 0.9730951945754716,
+      "first_attempt_rate": 0.8235849056603775,
+      "avg_attempts": 1.280919811320765,
+      "discounted_return": 0.9040858726415091,
+      "switch_after_failure": 0.75
+    },
+    "QLearning": {
+      "solved_rate": 0.9146716981132076,
+      "ci_low": 0.8450237735849055,
+      "ci_high": 0.9733049056603775,
+      "first_attempt_rate": 0.8475471698113208,
+      "avg_attempts": 1.2538867924528303,
+      "discounted_return": 0.9065097358490568,
+      "switch_after_failure": 0.8465346534653466
+    },
+    "REINFORCE": {
+      "solved_rate": 0.8963773584905661,
+      "ci_low": 0.8133471698113207,
+      "ci_high": 0.9631698113207547,
+      "first_attempt_rate": 0.8301886792452833,
+      "avg_attempts": 1.2906415094339618,
+      "discounted_return": 0.8882098113207546,
+      "switch_after_failure": 0.12888888888888872
+    },
+    "ActorCritic": {
+      "solved_rate": 0.905433962264151,
+      "ci_low": 0.8257339622641509,
+      "ci_high": 0.9707169811320755,
+      "first_attempt_rate": 0.8120754716981132,
+      "avg_attempts": 1.303320754716981,
+      "discounted_return": 0.894223396226415,
+      "switch_after_failure": 0.6827309236947792
+    },
+    "PPO": {
+      "solved_rate": 0.8893333333333333,
+      "ci_low": 0.8044974842767295,
+      "ci_high": 0.960579245283019,
+      "first_attempt_rate": 0.8135849056603774,
+      "avg_attempts": 1.316679245283019,
+      "discounted_return": 0.879994716981132,
+      "switch_after_failure": 0.11740890688259109
+    },
+    "OraclePlan": {
+      "solved_rate": 0.9509433962264151,
+      "ci_low": 0.8924056603773584,
+      "ci_high": 0.9962264150943396,
+      "first_attempt_rate": 0.9132075471698113,
+      "avg_attempts": 1.1490566037735848,
+      "discounted_return": 0.9459811320754717,
+      "switch_after_failure": 0.0
+    }
+  },
+  "primary": {
+    "method": "REINFORCE",
+    "vs_repeat": {
+      "solved": {
+        "difference": 0.02279245283018866,
+        "ci_low": 0.007698113207547152,
+        "ci_high": 0.040905660377358474
+      },
+      "return": {
+        "difference": 0.026039999999999997,
+        "ci_low": 0.010244716981132086,
+        "ci_high": 0.045069811320754674
+      },
+      "attempts": {
+        "difference": -0.0791698113207547,
+        "ci_low": -0.13199999999999998,
+        "ci_high": -0.03298113207547172
+      }
+    },
+    "vs_sequence": {
+      "solved": {
+        "difference": 0.02279245283018866,
+        "ci_low": 0.007698113207547152,
+        "ci_high": 0.040905660377358474
+      },
+      "return": {
+        "difference": 0.026039999999999997,
+        "ci_low": 0.010244716981132086,
+        "ci_high": 0.045069811320754674
+      },
+      "attempts": {
+        "difference": -0.0791698113207547,
+        "ci_low": -0.13199999999999998,
+        "ci_high": -0.03298113207547172
+      }
+    }
+  },
+  "moves_after_failure": {
+    "QLearning": [
+      [
+        0.6,
+        1.0000000000000002,
+        0.8000000000000002,
+        1.28
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.9600000000000003,
+        0.0,
+        0.43999999999999995,
+        1.6000000000000003
+      ],
+      [
+        0.52,
+        0.0,
+        0.6799999999999999,
+        0.2
+      ]
+    ],
+    "REINFORCE": [
+      [
+        1.8799999999999997,
+        0.0,
+        0.12000000000000002,
+        0.48
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        4.280000000000001,
+        0.24
+      ],
+      [
+        0.0,
+        0.0,
+        0.32,
+        1.6800000000000002
+      ]
+    ],
+    "ActorCritic": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        2.2799999999999985,
+        4.559999999999997
+      ],
+      [
+        0.0,
+        0.0,
+        2.240000000000001,
+        0.8800000000000002
+      ]
+    ],
+    "PPO": [
+      [
+        1.6800000000000002,
+        0.0,
+        0.12000000000000002,
+        0.0
+      ],
+      [
+        0.2,
+        2.3200000000000007,
+        0.16,
+        0.0
+      ],
+      [
+        0.24,
+        0.0,
+        3.6000000000000014,
+        0.36
+      ],
+      [
+        0.0,
+        0.0,
+        0.08,
+        1.1200000000000003
+      ]
+    ]
+  },
+  "after_failure_all_problems": [
+    {
+      "first": 0,
+      "fail_rate": 0.2598870056497175,
+      "repeat": 0.15,
+      "switch": {
+        "1": 0.1356521739130435,
+        "2": 0.23130434782608697,
+        "3": 0.2339130434782609
+      }
+    },
+    {
+      "first": 1,
+      "fail_rate": 0.3502824858757062,
+      "repeat": 0.25161290322580643,
+      "switch": {
+        "0": 0.3587096774193549,
+        "2": 0.3883870967741936,
+        "3": 0.38193548387096776
+      }
+    },
+    {
+      "first": 2,
+      "fail_rate": 0.28135593220338984,
+      "repeat": 0.23895582329317266,
+      "switch": {
+        "0": 0.2899598393574297,
+        "1": 0.23855421686746991,
+        "3": 0.32610441767068277
+      }
+    },
+    {
+      "first": 3,
+      "fail_rate": 0.2655367231638418,
+      "repeat": 0.20425531914893616,
+      "switch": {
+        "0": 0.2502127659574468,
+        "1": 0.18468085106382978,
+        "2": 0.28595744680851065
+      }
+    }
+  ],
+  "switch_gain_train": {
+    "A": {
+      "repeat_solved": 0.7090909090909091,
+      "best_sequence": "ACD",
+      "best_solved": 0.7539090909090909,
+      "gain_solved": 0.04481818181818183,
+      "gain_return": 0.039248181818181856
+    },
+    "B": {
+      "repeat_solved": 0.678409090909091,
+      "best_sequence": "BCD",
+      "best_solved": 0.7538181818181818,
+      "gain_solved": 0.07540909090909093,
+      "gain_return": 0.06721772727272736
+    },
+    "C": {
+      "repeat_solved": 0.7386363636363636,
+      "best_sequence": "CDD",
+      "best_solved": 0.7640909090909092,
+      "gain_solved": 0.025454545454545455,
+      "gain_return": 0.02282727272727275
+    },
+    "D": {
+      "repeat_solved": 0.7375,
+      "best_sequence": "DCD",
+      "best_solved": 0.7640909090909092,
+      "gain_solved": 0.026590909090909085,
+      "gain_return": 0.024156818181818217
+    }
+  },
+  "training_length_check": {
+    "epochs": 200,
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55,
+      66,
+      77,
+      88,
+      99,
+      110,
+      121,
+      132,
+      143,
+      154,
+      165
+    ],
+    "split": "train",
+    "window": [
+      50,
+      200
+    ],
+    "gae_lambda": 0.95,
+    "variants": {
+      "QLearning": {
+        "share_of_epochs_switching": 0.9620309050772627,
+        "min": 0.9271523178807947,
+        "max": 1.0,
+        "share_in_last_50": 0.9826666666666668,
+        "seeds_switching_at_50": 15,
+        "seeds_switching_at_200": 15,
+        "seeds_that_changed": 14
+      },
+      "REINFORCE": {
+        "share_of_epochs_switching": 0.3011037527593819,
+        "min": 0.0,
+        "max": 0.8874172185430463,
+        "share_in_last_50": 0.4679999999999999,
+        "seeds_switching_at_50": 1,
+        "seeds_switching_at_200": 7,
+        "seeds_that_changed": 13
+      },
+      "ActorCritic": {
+        "share_of_epochs_switching": 0.9774834437086092,
+        "min": 0.9006622516556292,
+        "max": 1.0,
+        "share_in_last_50": 1.0,
+        "seeds_switching_at_50": 13,
+        "seeds_switching_at_200": 15,
+        "seeds_that_changed": 7
+      },
+      "PPO": {
+        "share_of_epochs_switching": 0.3858719646799117,
+        "min": 0.0,
+        "max": 0.6887417218543046,
+        "share_in_last_50": 0.5666666666666667,
+        "seeds_switching_at_50": 0,
+        "seeds_switching_at_200": 9,
+        "seeds_that_changed": 14
+      },
+      "PPO lambda=0": {
+        "share_of_epochs_switching": 0.6830022075055188,
+        "min": 0.059602649006622516,
+        "max": 1.0,
+        "share_in_last_50": 0.8399999999999999,
+        "seeds_switching_at_50": 6,
+        "seeds_switching_at_200": 13,
+        "seeds_that_changed": 14
+      },
+      "PPO lambda=1": {
+        "share_of_epochs_switching": 0.5350993377483444,
+        "min": 0.052980132450331126,
+        "max": 0.9536423841059603,
+        "share_in_last_50": 0.6880000000000001,
+        "seeds_switching_at_50": 1,
+        "seeds_switching_at_200": 9,
+        "seeds_that_changed": 15
+      }
+    },
+    "seeds_where_td_switches_more": 10
+  }
+}

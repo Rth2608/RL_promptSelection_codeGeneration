@@ -1,0 +1,193 @@
+{
+  "method": "OfflineIPS",
+  "logging_policy": "uniform over 4 arms",
+  "logging_seed": 731,
+  "propensity": 0.25,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "epochs": 6,
+  "selected": {
+    "features": "F3",
+    "lr": 0.01
+  },
+  "selection": "validation-log IPS success, then IPS partial",
+  "training_objective": "IPS estimate of expected partial reward of the stochastic policy",
+  "evaluation_policy": "greedy argmax of learned logits",
+  "estimators": "IPS, self-normalised IPS, doubly robust (ridge reward model fit on the train log)",
+  "test_reference": "true expected success from the full cache, opened only after selection",
+  "split_counts": {
+    "train": 151,
+    "val": 61,
+    "test": 91
+  },
+  "validation": [
+    {
+      "features": "F1",
+      "lr": 0.01,
+      "val_ips_success": 0.9836065573770492,
+      "val_ips_partial": 1.0327868852459017
+    },
+    {
+      "features": "F1",
+      "lr": 0.05,
+      "val_ips_success": 0.9967213114754099,
+      "val_ips_partial": 1.039344262295082
+    },
+    {
+      "features": "F2",
+      "lr": 0.01,
+      "val_ips_success": 0.7737704918032786,
+      "val_ips_partial": 0.7737704918032786
+    },
+    {
+      "features": "F2",
+      "lr": 0.05,
+      "val_ips_success": 0.839344262295082,
+      "val_ips_partial": 0.8524590163934427
+    },
+    {
+      "features": "F3",
+      "lr": 0.01,
+      "val_ips_success": 1.140983606557377,
+      "val_ips_partial": 1.140983606557377
+    },
+    {
+      "features": "F3",
+      "lr": 0.05,
+      "val_ips_success": 0.8524590163934427,
+      "val_ips_partial": 0.8655737704918034
+    }
+  ],
+  "test": {
+    "match_rate": 0.2835164835164835,
+    "ips_success": 0.8967032967032967,
+    "snips_success": 0.790940170940171,
+    "dr_success": 0.6547344263643788,
+    "ips_partial": 0.9728937728937728,
+    "true_success": 0.8408791208791208,
+    "true_partial": 0.889230769230769,
+    "n": 91
+  },
+  "per_seed": [
+    {
+      "seed": 11,
+      "n": 91,
+      "matches": 27,
+      "match_rate": 0.2967032967032967,
+      "ips_success": 0.9230769230769231,
+      "snips_success": 0.7777777777777778,
+      "dr_success": 0.6370923540159622,
+      "ips_partial": 1.0139194139194139,
+      "true_success": 0.8417582417582417,
+      "true_partial": 0.890989010989011
+    },
+    {
+      "seed": 22,
+      "n": 91,
+      "matches": 25,
+      "match_rate": 0.27472527472527475,
+      "ips_success": 0.8791208791208791,
+      "snips_success": 0.8,
+      "dr_success": 0.6878618963144834,
+      "ips_partial": 0.947985347985348,
+      "true_success": 0.8351648351648352,
+      "true_partial": 0.8840293040293039
+    },
+    {
+      "seed": 33,
+      "n": 91,
+      "matches": 26,
+      "match_rate": 0.2857142857142857,
+      "ips_success": 0.9230769230769231,
+      "snips_success": 0.8076923076923077,
+      "dr_success": 0.6579183361592151,
+      "ips_partial": 0.9846153846153846,
+      "true_success": 0.8483516483516482,
+      "true_partial": 0.895018315018315
+    },
+    {
+      "seed": 44,
+      "n": 91,
+      "matches": 26,
+      "match_rate": 0.2857142857142857,
+      "ips_success": 0.8791208791208791,
+      "snips_success": 0.7692307692307693,
+      "dr_success": 0.5993377962563177,
+      "ips_partial": 0.96996336996337,
+      "true_success": 0.8417582417582417,
+      "true_partial": 0.890989010989011
+    },
+    {
+      "seed": 55,
+      "n": 91,
+      "matches": 25,
+      "match_rate": 0.27472527472527475,
+      "ips_success": 0.8791208791208791,
+      "snips_success": 0.8,
+      "dr_success": 0.6914617490759161,
+      "ips_partial": 0.947985347985348,
+      "true_success": 0.8373626373626373,
+      "true_partial": 0.8851282051282051
+    }
+  ],
+  "test_comparison": {
+    "success": 0.8408791208791209,
+    "ci_low": 0.7819670329670328,
+    "ci_high": 0.8975934065934066,
+    "differences": {
+      "FixedA": {
+        "reference_success": 0.8835164835164836,
+        "difference": -0.04263736263736263,
+        "ci_low": -0.07253846153846152,
+        "ci_high": -0.014065934065934064
+      },
+      "FixedB": {
+        "reference_success": 0.7670329670329669,
+        "difference": 0.07384615384615385,
+        "ci_low": 0.026813186813186816,
+        "ci_high": 0.12616483516483512
+      },
+      "FixedC": {
+        "reference_success": 0.8373626373626374,
+        "difference": 0.0035164835164835134,
+        "ci_low": -0.04395604395604396,
+        "ci_high": 0.05363736263736258
+      },
+      "FixedD": {
+        "reference_success": 0.8461538461538461,
+        "difference": -0.005274725274725275,
+        "ci_low": -0.053637362637362636,
+        "ci_high": 0.04616483516483511
+      },
+      "UniformExpected": {
+        "reference_success": 0.8335164835164834,
+        "difference": 0.007362637362637366,
+        "ci_low": -0.02242032967032966,
+        "ci_high": 0.038796703296703275
+      }
+    },
+    "arm_rates": {
+      "A": 0.3252747252747253,
+      "B": 0.25054945054945055,
+      "C": 0.14285714285714285,
+      "D": 0.2813186813186813
+    }
+  },
+  "fixed": {
+    "arm": "A",
+    "n": 91,
+    "matches": 21,
+    "match_rate": 0.23076923076923078,
+    "ips_success": 0.7912087912087912,
+    "snips_success": 0.8571428571428571,
+    "dr_success": 0.7258843098809659,
+    "ips_partial": 0.7912087912087912,
+    "true_success": 0.8835164835164836,
+    "true_partial": 0.9136263736263738
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "n_tasks": 40,
+  "samples_per_arm": 5,
+  "per_arm": {
+    "A": {
+      "expected_success": 0.725,
+      "partial": 0.8058333333333334,
+      "mean_tokens": 56.2,
+      "truncated_rate": 0.0,
+      "extract_methods": {
+        "fence_named": 198,
+        "fence_last": 2
+      },
+      "error_types": {
+        "none": 145,
+        "AssertionError": 30,
+        "Error": 24,
+        "ExecutionError": 1
+      }
+    },
+    "B": {
+      "expected_success": 0.72,
+      "partial": 0.8106666666666666,
+      "mean_tokens": 250.74,
+      "truncated_rate": 0.0,
+      "extract_methods": {
+        "fence_named": 199,
+        "fence_last": 1
+      },
+      "error_types": {
+        "none": 144,
+        "AssertionError": 35,
+        "Error": 16,
+        "TypeError": 3,
+        "NameError": 1,
+        "SyntaxError": 1
+      }
+    },
+    "C": {
+      "expected_success": 0.725,
+      "partial": 0.795666666666667,
+      "mean_tokens": 193.31,
+      "truncated_rate": 0.0,
+      "extract_methods": {
+        "fence_named": 200
+      },
+      "error_types": {
+        "none": 145,
+        "Error": 27,
+        "AssertionError": 27,
+        "ExecutionError": 1
+      }
+    },
+    "D": {
+      "expected_success": 0.71,
+      "partial": 0.7987500000000002,
+      "mean_tokens": 178.37,
+      "truncated_rate": 0.0,
+      "extract_methods": {
+        "fence_named": 198,
+        "fence_last": 2
+      },
+      "error_types": {
+        "none": 142,
+        "AssertionError": 32,
+        "Error": 24,
+        "ExecutionError": 2
+      }
+    }
+  },
+  "best_fixed_arm": "A",
+  "best_fixed_success": 0.725,
+  "oracle_success": 0.8,
+  "headroom_pp": 7.500000000000007,
+  "tasks_where_arm_is_strictly_best": {
+    "A": 1,
+    "B": 2,
+    "C": 3,
+    "D": 1
+  },
+  "tasks_with_spread_ge_0.4": 11,
+  "pilot_seconds": 565.7457505939528,
+  "estimated_full_minutes": 71.4
+}

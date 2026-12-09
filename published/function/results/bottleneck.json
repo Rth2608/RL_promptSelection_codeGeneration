@@ -1,0 +1,42 @@
+{
+  "note": "added after seeing the main results; nothing here changes the main selection or results",
+  "fractions": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "subsets_per_fraction": 20,
+  "subset_unit": "problem group, without replacement",
+  "configs": "F: the main experiment's selected settings; probe: selected on validation in the probe environment",
+  "probe": {
+    "state": "partial score of sample 0 for every strategy (not available in practice)",
+    "reward_samples": "samples 1-4 of every strategy",
+    "representative": "EpsilonGreedy",
+    "probe_rule_success": 0.8621794871794871,
+    "probe_rule_vs": {
+      "rule": {
+        "difference": 0.007783882783882787,
+        "ci_low": -0.015338827838827836,
+        "ci_high": 0.032051282051282055
+      },
+      "baseline": {
+        "difference": 0.016025641025641024,
+        "ci_low": -0.0331959706959707,
+        "ci_high": 0.06547619047619048
+      }
+    },
+    "baseline_success": 0.8461538461538461,
+    "rule_success": 0.8543956043956044,
+    "uniform_success": 0.8324175824175825,
+    "baseline": "C",
+    "rule_excludes": "B"
+  },
+  "main_state": {
+    "baseline_success": 0.8373626373626374,
+    "rule_success": 0.8556776556776556,
+    "uniform_success": 0.8335164835164834,
+    "baseline": "C",
+    "rule_excludes": "B"
+  }
+}

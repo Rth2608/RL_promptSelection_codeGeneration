@@ -1,0 +1,102 @@
+{
+  "note": "added after seeing the main results; nothing here changes the main selection or results",
+  "avoidance": {
+    "replicates": 200,
+    "null": "arm labels permuted within each training problem",
+    "bootstrap": "training problem groups resampled with replacement",
+    "statistic": "validation share of the validation-worst strategy, mean of 5 training seeds"
+  },
+  "selection": {
+    "draws": 2000,
+    "representative_share": {
+      "EpsilonGreedy": 0.6525,
+      "LinUCB": 0.24,
+      "REINFORCE": 0.061,
+      "ActorCritic": 0.0455,
+      "PPO": 0.001
+    },
+    "actual_representative": "EpsilonGreedy"
+  },
+  "draft": {
+    "feature_names": [
+      "parsed",
+      "log1p_lines",
+      "log1p_tokens",
+      "log1p_branches",
+      "log1p_loops",
+      "log1p_raise",
+      "log1p_try",
+      "log1p_isinstance",
+      "log1p_return",
+      "log1p_functions",
+      "log1p_classes",
+      "log1p_comprehensions",
+      "log1p_calls",
+      "log1p_imports",
+      "imports_datetime",
+      "imports_re",
+      "imports_collections",
+      "imports_itertools",
+      "imports_math",
+      "imports_json",
+      "imports_os",
+      "imports_typing",
+      "imports_random",
+      "imports_string",
+      "imports_functools",
+      "imports_asyncio",
+      "imports_threading",
+      "imports_concurrent",
+      "imports_heapq"
+    ],
+    "draft": "arm A, sample 0",
+    "reward_samples": "samples 1-4 of every arm (sample 0 is excluded because arm A's sample 0 is the draft)",
+    "baseline": "FixedC",
+    "rule_excludes": "FixedB",
+    "baseline_success": 0.7924528301886793,
+    "uniform_success": 0.8290094339622641,
+    "rule_success": 0.8411949685534592,
+    "representative": "EpsilonGreedy",
+    "cv_best": {
+      "F1": {
+        "features": "F1",
+        "lambda": 100.0,
+        "n_problems": 124,
+        "cv_r2_B-A": -0.08293560659418553,
+        "cv_r2_C-A": -0.02901780623627226,
+        "cv_r2_D-A": 0.00655752495866424
+      },
+      "D": {
+        "features": "D",
+        "lambda": 100.0,
+        "n_problems": 124,
+        "cv_r2_B-A": -0.41872049064385086,
+        "cv_r2_C-A": -0.4467118102936818,
+        "cv_r2_D-A": -0.39079616358958424
+      },
+      "F1+D": {
+        "features": "F1+D",
+        "lambda": 100.0,
+        "n_problems": 124,
+        "cv_r2_B-A": -0.43749660343148045,
+        "cv_r2_C-A": -0.4599706370081049,
+        "cv_r2_D-A": -0.38166024352901395
+      }
+    }
+  },
+  "feedback": {
+    "error_kinds": [
+      "wrong_output",
+      "exception",
+      "timeout_or_resource",
+      "required_construct_missing"
+    ],
+    "representative": "ActorCritic",
+    "representative_without_error": "REINFORCE",
+    "references": {
+      "RepeatC": 0.8735849056603774,
+      "SequenceCCC": 0.8735849056603774,
+      "Uniform": 0.9149787735849058
+    }
+  }
+}

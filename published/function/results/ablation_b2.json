@@ -1,0 +1,45 @@
+{
+  "note": "added after seeing the main results; B2 = B plus one sentence (config_ablation.json)",
+  "all": {
+    "uniform_with_B": 0.8105610561056106,
+    "uniform_with_B2": 0.8207920792079207,
+    "best_fixed_with_B2": 0.8277227722772278
+  },
+  "test": {
+    "uniform_with_B": 0.8335164835164834,
+    "uniform_with_B2": 0.85,
+    "best_fixed_with_B2": 0.8835164835164836
+  },
+  "defensive_code": {
+    "A": {
+      "responses": 1515,
+      "with_raise": 0.09966996699669967,
+      "raise_per_response": 0.11551155115511551,
+      "isinstance_per_response": 0.12145214521452145
+    },
+    "B": {
+      "responses": 1515,
+      "with_raise": 0.6913417052214144,
+      "raise_per_response": 1.0,
+      "isinstance_per_response": 0.8089887640449438
+    },
+    "C": {
+      "responses": 1515,
+      "with_raise": 0.1096433289299868,
+      "raise_per_response": 0.1380449141347424,
+      "isinstance_per_response": 0.13408190224570674
+    },
+    "D": {
+      "responses": 1515,
+      "with_raise": 0.09253139458030403,
+      "raise_per_response": 0.10112359550561797,
+      "isinstance_per_response": 0.11764705882352941
+    },
+    "B2": {
+      "responses": 1515,
+      "with_raise": 0.08976897689768977,
+      "raise_per_response": 0.11089108910891089,
+      "isinstance_per_response": 0.19867986798679868
+    }
+  }
+}

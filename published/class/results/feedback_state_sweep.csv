@@ -1,0 +1,17 @@
+method,setting,state,val_return
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""history""}",history+error,0.8485375555555557
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.05, ""state"": ""history""}",history+error,0.8593822222222223
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.01, ""state"": ""F1+history""}",F1+history+error,0.8577055555555557
+QLearning,"{""epsilon"": 0.2, ""lr"": 0.05, ""state"": ""F1+history""}",F1+history+error,0.8585073333333334
+REINFORCE,"{""lr"": 0.01, ""state"": ""history""}",history+error,0.8531255555555557
+REINFORCE,"{""lr"": 0.05, ""state"": ""history""}",history+error,0.8577277777777779
+REINFORCE,"{""lr"": 0.01, ""state"": ""F1+history""}",F1+history+error,0.8547753333333332
+REINFORCE,"{""lr"": 0.05, ""state"": ""F1+history""}",F1+history+error,0.8599888888888889
+ActorCritic,"{""lr"": 0.01, ""state"": ""history"", ""value_lr"": 0.03}",history+error,0.8641583333333334
+ActorCritic,"{""lr"": 0.05, ""state"": ""history"", ""value_lr"": 0.03}",history+error,0.8664733333333334
+ActorCritic,"{""lr"": 0.01, ""state"": ""F1+history"", ""value_lr"": 0.03}",F1+history+error,0.8582931111111112
+ActorCritic,"{""lr"": 0.05, ""state"": ""F1+history"", ""value_lr"": 0.03}",F1+history+error,0.8555546666666667
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",history+error,0.8619533333333333
+PPO,"{""clip"": 0.2, ""lr"": 0.04, ""state"": ""history"", ""value_lr"": 0.03}",history+error,0.8619533333333333
+PPO,"{""clip"": 0.1, ""lr"": 0.04, ""state"": ""F1+history"", ""value_lr"": 0.03}",F1+history+error,0.8554633333333334
+PPO,"{""clip"": 0.2, ""lr"": 0.04, ""state"": ""F1+history"", ""value_lr"": 0.03}",F1+history+error,0.8635444444444446

@@ -1,0 +1,2413 @@
+{
+  "seed": 2026,
+  "config_data": {
+    "objects": [
+      "class"
+    ],
+    "complexity": [
+      1,
+      2,
+      3
+    ],
+    "scope_rule": "replication on the class problems that the main (function) experiment never used; only the class name is exposed, as in the original CodeEval prompt"
+  },
+  "config_split": {
+    "seed": 2026,
+    "pattern": [
+      "train",
+      "test",
+      "val",
+      "train",
+      "test",
+      "train",
+      "val",
+      "train",
+      "test",
+      "train"
+    ],
+    "pattern_note": "systematic 50/20/30 allocation over tasks sorted by (topic, complexity, seeded random key)",
+    "pilot_size": 40
+  },
+  "source_sha256": {
+    "composition.jsonl": "77e76f38fb8b2b77b4852acfb5d92f11527fb8e1e1450b02f5eaa6c55fc1b3f6",
+    "compound_data_types.jsonl": "8207ad689844721b244d83ff1a4ca4f79c5f6af0743cd318c578f5186199df31",
+    "concurrency.jsonl": "1d4ed805548e8334c9b9fd6bed523d147d7841d7b410a3b5ae2104df4fd503e3",
+    "data_structure.jsonl": "f0eb55e127dbccbb0c544464d50c829fe6d4df9c02f4bf199fa7f760d4796b79",
+    "dataclass.jsonl": "d5b3863a642168ae926425b73c1af834beb967013e30a4de28f1b2ebcd638474",
+    "datetime_module.jsonl": "d8e933a32f90e83cbdb8f4cc4ae22475a70bb91c0e7483b635ebe5ea85b190ff",
+    "decorator.jsonl": "45a8391d79cf250718740169895af6a18167bacb2c0ccbffe5550710464129c3",
+    "design_pattern.jsonl": "b93f6f5551f6c678c420d8c9069562ccedef2abcaee60b3fb9f90d45cb3ce981",
+    "error_handling.jsonl": "d6230609f4bddab35ece2a551e7e2c17fc91d022c3def29b180276c9510b4178",
+    "file_formats.jsonl": "3a0c552563ba525b753b24e15f0fe5c46d56b9b682ae7498403bb41180b15f13",
+    "function_argument.jsonl": "71e125fadf29700fcee14c066a01d65f1c5e349c2e2b7c57473cebc34e6b41a0",
+    "functional_programming.jsonl": "e364c2d6506ed2c08e73476d7d1e931e85a58ddd09fdc4ecae370d82d348bd33",
+    "generators_and_iterators.jsonl": "38760f0140cf8736e5faf399b2550dac2c364625023cd7c0e6c30e17aef33020",
+    "http_web.jsonl": "f7b33050f18fdff5f8941fcf447bc31445addc605caf835db311efe20ef1998e",
+    "inheritance.jsonl": "f2c309a8d13ef44c801013b48b5bf8268006716cc8675ca22687a2c0c301a127",
+    "logging_module.jsonl": "55fc4dc760a13faa34f6c61da2134ab57434b740cd74edc466e163191e172d47",
+    "object_identity.jsonl": "2f50d85e9c3e10a23290e5d77ce341d674c454e1800bb57389ac0dd17306f9d1",
+    "operator_overloading.jsonl": "598afc862ae2a76d20e6784ac778bf4f51dd58fb6f612ee1fd045b3446b770f3",
+    "pathlib_module.jsonl": "d6d8d0d8384cf678be1d50629168f982b49e91da36c1f0a9921d54b3f13514ed",
+    "primitive_data_types.jsonl": "c9080877f29f4c52aa6e6406384dc1879390352e50e9b5b4ebc1d09c96b9e47a",
+    "pythonic_classes.jsonl": "5c83cf59f74ac4aa0846b5d599dc7ae5c4d9bf7e6cff3b811484bc43bba14567",
+    "random_module.jsonl": "3fd33d317528eaa6908ff62bd7c891036eada2a39cf0ed08d7951bbb3c281c07",
+    "sorting_and_slicing.jsonl": "b2f9be2f773fc7236dd3099d8c0390eda69e97a13f9b0aa3ca9844e69b11c872",
+    "typing.jsonl": "c7a753e546130f6219d1483fa2be2f2db32b01dcd0093fc89fd89c666f6a9632"
+  },
+  "source_rows": 602,
+  "unique_ids": 602,
+  "eligible_before_deduplication": 218,
+  "distinct_eligible": 177,
+  "feature_names": {
+    "F1": [
+      "intercept",
+      "log1p_word_count",
+      "parameter_count",
+      "empty_or_single",
+      "ordering",
+      "duplicates",
+      "error_handling"
+    ],
+    "F2": [
+      "intercept",
+      "log1p_word_count",
+      "parameter_count",
+      "empty_or_single",
+      "ordering",
+      "duplicates",
+      "error_handling",
+      "topic=composition",
+      "topic=dataclass",
+      "topic=datetime_module",
+      "topic=design_pattern",
+      "topic=error handling",
+      "topic=file_formats",
+      "topic=functional programming",
+      "topic=generators_and_iterators",
+      "topic=http_web",
+      "topic=inheritance",
+      "topic=logging_module",
+      "topic=object identity",
+      "topic=operator overloading",
+      "topic=pathlib_module",
+      "topic=primitive data types",
+      "topic=pythonic classes",
+      "topic=typing",
+      "complexity=2",
+      "complexity=3",
+      "cue_generator",
+      "cue_async",
+      "cue_file_io",
+      "cue_decorator",
+      "cue_return_collection",
+      "cue_string",
+      "cue_numeric",
+      "cue_example",
+      "interface_annotated",
+      "interface_defaults",
+      "interface_varargs",
+      "interface_async",
+      "quoted_literals",
+      "digits",
+      "sentences"
+    ]
+  },
+  "topics": [
+    "composition",
+    "dataclass",
+    "datetime_module",
+    "design_pattern",
+    "error handling",
+    "file_formats",
+    "functional programming",
+    "generators_and_iterators",
+    "http_web",
+    "inheritance",
+    "logging_module",
+    "object identity",
+    "operator overloading",
+    "pathlib_module",
+    "primitive data types",
+    "pythonic classes",
+    "typing"
+  ],
+  "splits": {
+    "train": [
+      "composition_13",
+      "composition_14",
+      "composition_7",
+      "composition_11",
+      "composition_4",
+      "composition_9",
+      "composition_6",
+      "composition_18",
+      "composition_25",
+      "composition_22",
+      "composition_17",
+      "dataclass_6",
+      "dataclass_10",
+      "dataclass_23",
+      "dataclass_5",
+      "dataclass_7",
+      "dataclass_11",
+      "dataclass_4",
+      "dataclass_3",
+      "datetime_module_21",
+      "datetime_module_18",
+      "design_pattern_11",
+      "design_pattern_12",
+      "design_pattern_33",
+      "design_pattern_31",
+      "design_pattern_18",
+      "design_pattern_16",
+      "design_pattern_14",
+      "design_pattern_13",
+      "design_pattern_25",
+      "error_handling_4",
+      "error_handling_20",
+      "error_handling_8",
+      "error_handling_1",
+      "file_formats_17",
+      "functional_programming_6",
+      "generators_and_iterators_31",
+      "http_web_15",
+      "http_web_7",
+      "http_web_9",
+      "inheritance_15",
+      "inheritance_10",
+      "inheritance_18",
+      "inheritance_2",
+      "inheritance_17",
+      "inheritance_16",
+      "inheritance_19",
+      "logging_module_21",
+      "logging_module_12",
+      "logging_module_16",
+      "logging_module_8",
+      "object_identity_14",
+      "object_identity_12",
+      "operator_overloading_17",
+      "operator_overloading_23",
+      "operator_overloading_45",
+      "operator_overloading_46",
+      "operator_overloading_35",
+      "operator_overloading_40",
+      "operator_overloading_41",
+      "operator_overloading_38",
+      "operator_overloading_42",
+      "operator_overloading_37",
+      "operator_overloading_29",
+      "operator_overloading_44",
+      "operator_overloading_28",
+      "pathlib_module_16",
+      "pathlib_module_17",
+      "pathlib_module_11",
+      "pythonic_classes_27",
+      "pythonic_classes_26",
+      "pythonic_classes_11",
+      "pythonic_classes_31",
+      "pythonic_classes_3",
+      "pythonic_classes_30",
+      "pythonic_classes_29",
+      "pythonic_classes_17",
+      "pythonic_classes_19",
+      "pythonic_classes_6",
+      "pythonic_classes_18",
+      "pythonic_classes_15",
+      "pythonic_classes_23",
+      "pythonic_classes_24",
+      "pythonic_classes_10",
+      "pythonic_classes_36",
+      "pythonic_classes_12",
+      "pythonic_classes_1",
+      "typing_6"
+    ],
+    "val": [
+      "composition_1",
+      "composition_10",
+      "composition_8",
+      "composition_16",
+      "dataclass_1",
+      "dataclass_21",
+      "dataclass_13",
+      "dataclass_15",
+      "datetime_module_19",
+      "design_pattern_3",
+      "design_pattern_26",
+      "design_pattern_4",
+      "error_handling_19",
+      "error_handling_7",
+      "generators_and_iterators_25",
+      "http_web_8",
+      "inheritance_13",
+      "inheritance_4",
+      "inheritance_20",
+      "logging_module_9",
+      "object_identity_1",
+      "object_identity_11",
+      "operator_overloading_24",
+      "operator_overloading_47",
+      "operator_overloading_36",
+      "operator_overloading_26",
+      "pathlib_module_9",
+      "pathlib_module_12",
+      "pythonic_classes_8",
+      "pythonic_classes_35",
+      "pythonic_classes_9",
+      "pythonic_classes_33",
+      "pythonic_classes_32",
+      "pythonic_classes_25",
+      "pythonic_classes_34",
+      "typing_7"
+    ],
+    "test": [
+      "composition_5",
+      "composition_3",
+      "composition_15",
+      "composition_2",
+      "composition_12",
+      "composition_19",
+      "dataclass_2",
+      "dataclass_19",
+      "dataclass_20",
+      "dataclass_14",
+      "dataclass_18",
+      "dataclass_17",
+      "datetime_module_20",
+      "design_pattern_1",
+      "design_pattern_32",
+      "design_pattern_19",
+      "design_pattern_27",
+      "design_pattern_17",
+      "error_handling_15",
+      "error_handling_18",
+      "file_formats_16",
+      "generators_and_iterators_32",
+      "generators_and_iterators_24",
+      "http_web_26",
+      "inheritance_3",
+      "inheritance_1",
+      "inheritance_7",
+      "inheritance_8",
+      "logging_module_5",
+      "logging_module_10",
+      "object_identity_28",
+      "object_identity_13",
+      "operator_overloading_32",
+      "operator_overloading_39",
+      "operator_overloading_25",
+      "operator_overloading_43",
+      "operator_overloading_11",
+      "operator_overloading_31",
+      "operator_overloading_30",
+      "pathlib_module_8",
+      "pathlib_module_10",
+      "primitive_data_types_20",
+      "pythonic_classes_20",
+      "pythonic_classes_21",
+      "pythonic_classes_16",
+      "pythonic_classes_5",
+      "pythonic_classes_4",
+      "pythonic_classes_7",
+      "pythonic_classes_13",
+      "pythonic_classes_2",
+      "pythonic_classes_28",
+      "pythonic_classes_14",
+      "pythonic_classes_22"
+    ]
+  },
+  "pilot": [
+    "composition_14",
+    "composition_25",
+    "composition_22",
+    "composition_17",
+    "dataclass_23",
+    "dataclass_5",
+    "datetime_module_18",
+    "design_pattern_11",
+    "design_pattern_12",
+    "design_pattern_33",
+    "design_pattern_31",
+    "design_pattern_18",
+    "design_pattern_25",
+    "error_handling_8",
+    "functional_programming_6",
+    "generators_and_iterators_31",
+    "http_web_7",
+    "inheritance_10",
+    "inheritance_2",
+    "inheritance_17",
+    "inheritance_19",
+    "logging_module_21",
+    "logging_module_8",
+    "object_identity_14",
+    "operator_overloading_17",
+    "operator_overloading_23",
+    "operator_overloading_45",
+    "operator_overloading_46",
+    "operator_overloading_41",
+    "operator_overloading_29",
+    "operator_overloading_44",
+    "operator_overloading_28",
+    "pathlib_module_11",
+    "pythonic_classes_29",
+    "pythonic_classes_19",
+    "pythonic_classes_18",
+    "pythonic_classes_15",
+    "pythonic_classes_23",
+    "pythonic_classes_10",
+    "pythonic_classes_12"
+  ],
+  "groups": {
+    "composition_1": "composition_1",
+    "composition_10": "composition_10",
+    "composition_11": "composition_11",
+    "composition_12": "composition_12",
+    "composition_13": "composition_13",
+    "composition_14": "composition_14",
+    "composition_15": "composition_15",
+    "composition_16": "composition_16",
+    "composition_17": "composition_17",
+    "composition_18": "composition_18",
+    "composition_19": "composition_19",
+    "composition_2": "composition_2",
+    "composition_20": "composition_19",
+    "composition_21": "composition_19",
+    "composition_22": "composition_22",
+    "composition_23": "composition_22",
+    "composition_24": "composition_22",
+    "composition_25": "composition_25",
+    "composition_26": "composition_25",
+    "composition_27": "composition_25",
+    "composition_3": "composition_3",
+    "composition_4": "composition_4",
+    "composition_5": "composition_5",
+    "composition_6": "composition_6",
+    "composition_7": "composition_7",
+    "composition_8": "composition_8",
+    "composition_9": "composition_9",
+    "dataclass_1": "dataclass_1",
+    "dataclass_10": "dataclass_10",
+    "dataclass_11": "dataclass_11",
+    "dataclass_12": "dataclass_11",
+    "dataclass_13": "dataclass_13",
+    "dataclass_14": "dataclass_14",
+    "dataclass_15": "dataclass_15",
+    "dataclass_16": "dataclass_15",
+    "dataclass_17": "dataclass_17",
+    "dataclass_18": "dataclass_18",
+    "dataclass_19": "dataclass_19",
+    "dataclass_2": "dataclass_2",
+    "dataclass_20": "dataclass_20",
+    "dataclass_21": "dataclass_21",
+    "dataclass_22": "dataclass_21",
+    "dataclass_23": "dataclass_23",
+    "dataclass_24": "dataclass_23",
+    "dataclass_3": "dataclass_3",
+    "dataclass_4": "dataclass_4",
+    "dataclass_5": "dataclass_5",
+    "dataclass_6": "dataclass_6",
+    "dataclass_7": "dataclass_7",
+    "dataclass_8": "dataclass_10",
+    "dataclass_9": "dataclass_10",
+    "datetime_module_18": "datetime_module_18",
+    "datetime_module_19": "datetime_module_19",
+    "datetime_module_20": "datetime_module_20",
+    "datetime_module_21": "datetime_module_21",
+    "design_pattern_1": "design_pattern_1",
+    "design_pattern_11": "design_pattern_11",
+    "design_pattern_12": "design_pattern_12",
+    "design_pattern_13": "design_pattern_13",
+    "design_pattern_14": "design_pattern_14",
+    "design_pattern_16": "design_pattern_16",
+    "design_pattern_17": "design_pattern_17",
+    "design_pattern_18": "design_pattern_18",
+    "design_pattern_19": "design_pattern_19",
+    "design_pattern_25": "design_pattern_25",
+    "design_pattern_26": "design_pattern_26",
+    "design_pattern_27": "design_pattern_27",
+    "design_pattern_3": "design_pattern_3",
+    "design_pattern_31": "design_pattern_31",
+    "design_pattern_32": "design_pattern_32",
+    "design_pattern_33": "design_pattern_33",
+    "design_pattern_4": "design_pattern_4",
+    "error_handling_1": "error_handling_1",
+    "error_handling_15": "error_handling_15",
+    "error_handling_18": "error_handling_18",
+    "error_handling_19": "error_handling_19",
+    "error_handling_20": "error_handling_20",
+    "error_handling_4": "error_handling_4",
+    "error_handling_7": "error_handling_7",
+    "error_handling_8": "error_handling_8",
+    "file_formats_16": "file_formats_16",
+    "file_formats_17": "file_formats_17",
+    "functional_programming_6": "functional_programming_6",
+    "generators_and_iterators_24": "generators_and_iterators_24",
+    "generators_and_iterators_25": "generators_and_iterators_25",
+    "generators_and_iterators_31": "generators_and_iterators_31",
+    "generators_and_iterators_32": "generators_and_iterators_32",
+    "generators_and_iterators_33": "generators_and_iterators_32",
+    "generators_and_iterators_34": "generators_and_iterators_32",
+    "http_web_15": "http_web_15",
+    "http_web_26": "http_web_26",
+    "http_web_7": "http_web_7",
+    "http_web_8": "http_web_8",
+    "http_web_9": "http_web_9",
+    "inheritance_1": "inheritance_1",
+    "inheritance_10": "inheritance_10",
+    "inheritance_11": "inheritance_10",
+    "inheritance_13": "inheritance_13",
+    "inheritance_14": "inheritance_13",
+    "inheritance_15": "inheritance_15",
+    "inheritance_16": "inheritance_16",
+    "inheritance_17": "inheritance_17",
+    "inheritance_18": "inheritance_18",
+    "inheritance_19": "inheritance_19",
+    "inheritance_2": "inheritance_2",
+    "inheritance_20": "inheritance_20",
+    "inheritance_3": "inheritance_3",
+    "inheritance_4": "inheritance_4",
+    "inheritance_5": "inheritance_4",
+    "inheritance_6": "inheritance_4",
+    "inheritance_7": "inheritance_7",
+    "inheritance_8": "inheritance_8",
+    "inheritance_9": "inheritance_10",
+    "logging_module_10": "logging_module_10",
+    "logging_module_12": "logging_module_12",
+    "logging_module_16": "logging_module_16",
+    "logging_module_21": "logging_module_21",
+    "logging_module_5": "logging_module_5",
+    "logging_module_6": "logging_module_5",
+    "logging_module_7": "logging_module_5",
+    "logging_module_8": "logging_module_8",
+    "logging_module_9": "logging_module_9",
+    "object_identity_1": "object_identity_1",
+    "object_identity_11": "object_identity_11",
+    "object_identity_12": "object_identity_12",
+    "object_identity_13": "object_identity_13",
+    "object_identity_14": "object_identity_14",
+    "object_identity_15": "object_identity_14",
+    "object_identity_16": "object_identity_14",
+    "object_identity_17": "object_identity_14",
+    "object_identity_2": "object_identity_1",
+    "object_identity_28": "object_identity_28",
+    "object_identity_3": "object_identity_1",
+    "object_identity_4": "object_identity_1",
+    "operator_overloading_11": "operator_overloading_11",
+    "operator_overloading_12": "operator_overloading_11",
+    "operator_overloading_13": "operator_overloading_11",
+    "operator_overloading_14": "operator_overloading_11",
+    "operator_overloading_15": "operator_overloading_11",
+    "operator_overloading_16": "operator_overloading_11",
+    "operator_overloading_17": "operator_overloading_17",
+    "operator_overloading_18": "operator_overloading_17",
+    "operator_overloading_19": "operator_overloading_17",
+    "operator_overloading_20": "operator_overloading_17",
+    "operator_overloading_21": "operator_overloading_17",
+    "operator_overloading_22": "operator_overloading_17",
+    "operator_overloading_23": "operator_overloading_23",
+    "operator_overloading_24": "operator_overloading_24",
+    "operator_overloading_25": "operator_overloading_25",
+    "operator_overloading_26": "operator_overloading_26",
+    "operator_overloading_27": "operator_overloading_26",
+    "operator_overloading_28": "operator_overloading_28",
+    "operator_overloading_29": "operator_overloading_29",
+    "operator_overloading_30": "operator_overloading_30",
+    "operator_overloading_31": "operator_overloading_31",
+    "operator_overloading_32": "operator_overloading_32",
+    "operator_overloading_33": "operator_overloading_32",
+    "operator_overloading_34": "operator_overloading_32",
+    "operator_overloading_35": "operator_overloading_35",
+    "operator_overloading_36": "operator_overloading_36",
+    "operator_overloading_37": "operator_overloading_37",
+    "operator_overloading_38": "operator_overloading_38",
+    "operator_overloading_39": "operator_overloading_39",
+    "operator_overloading_40": "operator_overloading_40",
+    "operator_overloading_41": "operator_overloading_41",
+    "operator_overloading_42": "operator_overloading_42",
+    "operator_overloading_43": "operator_overloading_43",
+    "operator_overloading_44": "operator_overloading_44",
+    "operator_overloading_45": "operator_overloading_45",
+    "operator_overloading_46": "operator_overloading_46",
+    "operator_overloading_47": "operator_overloading_47",
+    "operator_overloading_48": "operator_overloading_46",
+    "pathlib_module_10": "pathlib_module_10",
+    "pathlib_module_11": "pathlib_module_11",
+    "pathlib_module_12": "pathlib_module_12",
+    "pathlib_module_16": "pathlib_module_16",
+    "pathlib_module_17": "pathlib_module_17",
+    "pathlib_module_8": "pathlib_module_8",
+    "pathlib_module_9": "pathlib_module_9",
+    "primitive_data_types_20": "primitive_data_types_20",
+    "pythonic_classes_1": "pythonic_classes_1",
+    "pythonic_classes_10": "pythonic_classes_10",
+    "pythonic_classes_11": "pythonic_classes_11",
+    "pythonic_classes_12": "pythonic_classes_12",
+    "pythonic_classes_13": "pythonic_classes_13",
+    "pythonic_classes_14": "pythonic_classes_14",
+    "pythonic_classes_15": "pythonic_classes_15",
+    "pythonic_classes_16": "pythonic_classes_16",
+    "pythonic_classes_17": "pythonic_classes_17",
+    "pythonic_classes_18": "pythonic_classes_18",
+    "pythonic_classes_19": "pythonic_classes_19",
+    "pythonic_classes_2": "pythonic_classes_2",
+    "pythonic_classes_20": "pythonic_classes_20",
+    "pythonic_classes_21": "pythonic_classes_21",
+    "pythonic_classes_22": "pythonic_classes_22",
+    "pythonic_classes_23": "pythonic_classes_23",
+    "pythonic_classes_24": "pythonic_classes_24",
+    "pythonic_classes_25": "pythonic_classes_25",
+    "pythonic_classes_26": "pythonic_classes_26",
+    "pythonic_classes_27": "pythonic_classes_27",
+    "pythonic_classes_28": "pythonic_classes_28",
+    "pythonic_classes_29": "pythonic_classes_29",
+    "pythonic_classes_3": "pythonic_classes_3",
+    "pythonic_classes_30": "pythonic_classes_30",
+    "pythonic_classes_31": "pythonic_classes_31",
+    "pythonic_classes_32": "pythonic_classes_32",
+    "pythonic_classes_33": "pythonic_classes_33",
+    "pythonic_classes_34": "pythonic_classes_34",
+    "pythonic_classes_35": "pythonic_classes_35",
+    "pythonic_classes_36": "pythonic_classes_36",
+    "pythonic_classes_4": "pythonic_classes_4",
+    "pythonic_classes_5": "pythonic_classes_5",
+    "pythonic_classes_6": "pythonic_classes_6",
+    "pythonic_classes_7": "pythonic_classes_7",
+    "pythonic_classes_8": "pythonic_classes_8",
+    "pythonic_classes_9": "pythonic_classes_9",
+    "typing_6": "typing_6",
+    "typing_7": "typing_7"
+  },
+  "split_strata": {
+    "train": {
+      "composition|c2": 7,
+      "composition|c3": 4,
+      "dataclass|c2": 5,
+      "dataclass|c3": 3,
+      "datetime_module|c2": 1,
+      "datetime_module|c3": 1,
+      "design_pattern|c2": 2,
+      "design_pattern|c3": 7,
+      "error handling|c1": 1,
+      "error handling|c2": 3,
+      "file_formats|c3": 1,
+      "functional programming|c2": 1,
+      "generators_and_iterators|c3": 1,
+      "http_web|c2": 2,
+      "http_web|c3": 1,
+      "inheritance|c2": 6,
+      "inheritance|c3": 1,
+      "logging_module|c2": 1,
+      "logging_module|c3": 3,
+      "object identity|c2": 1,
+      "object identity|c3": 1,
+      "operator overloading|c1": 1,
+      "operator overloading|c2": 8,
+      "operator overloading|c3": 4,
+      "pathlib_module|c2": 1,
+      "pathlib_module|c3": 2,
+      "pythonic classes|c1": 2,
+      "pythonic classes|c2": 10,
+      "pythonic classes|c3": 6,
+      "typing|c3": 1
+    },
+    "val": {
+      "composition|c2": 3,
+      "composition|c3": 1,
+      "dataclass|c1": 1,
+      "dataclass|c2": 2,
+      "dataclass|c3": 1,
+      "datetime_module|c3": 1,
+      "design_pattern|c3": 3,
+      "error handling|c2": 2,
+      "generators_and_iterators|c3": 1,
+      "http_web|c2": 1,
+      "inheritance|c2": 3,
+      "logging_module|c3": 1,
+      "object identity|c2": 1,
+      "object identity|c3": 1,
+      "operator overloading|c2": 3,
+      "operator overloading|c3": 1,
+      "pathlib_module|c2": 1,
+      "pathlib_module|c3": 1,
+      "pythonic classes|c2": 5,
+      "pythonic classes|c3": 2,
+      "typing|c3": 1
+    },
+    "test": {
+      "composition|c2": 5,
+      "composition|c3": 1,
+      "dataclass|c1": 1,
+      "dataclass|c2": 3,
+      "dataclass|c3": 2,
+      "datetime_module|c3": 1,
+      "design_pattern|c2": 1,
+      "design_pattern|c3": 4,
+      "error handling|c2": 2,
+      "file_formats|c3": 1,
+      "generators_and_iterators|c2": 1,
+      "generators_and_iterators|c3": 1,
+      "http_web|c3": 1,
+      "inheritance|c2": 4,
+      "logging_module|c2": 1,
+      "logging_module|c3": 1,
+      "object identity|c1": 1,
+      "object identity|c3": 1,
+      "operator overloading|c2": 5,
+      "operator overloading|c3": 2,
+      "pathlib_module|c2": 2,
+      "primitive data types|c1": 1,
+      "pythonic classes|c2": 7,
+      "pythonic classes|c3": 4
+    }
+  },
+  "excluded_counts": {
+    "object type 'function' outside scope": 374,
+    "canonical entry point missing or ambiguous": 8,
+    "missing problem": 2,
+    "near-duplicate": 41
+  },
+  "excluded": [
+    {
+      "task_id": "compound_data_types_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_21",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_22",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_23",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_24",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_25",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_26",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "compound_data_types_27",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_21",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "concurrency_22",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_21",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "data_structure_22",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_22",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_23",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "datetime_module_24",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "decorator_21",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_21",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_22",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_23",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_24",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_28",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_29",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "design_pattern_30",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "error_handling_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "error_handling_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "error_handling_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "error_handling_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "error_handling_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "error_handling_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "error_handling_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "error_handling_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "error_handling_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "error_handling_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "error_handling_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "error_handling_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "file_formats_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "function_argument_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_21",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_22",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_23",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "functional_programming_24",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_21",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_22",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_23",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_26",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_27",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_28",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_29",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "generators_and_iterators_30",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_21",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_22",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_23",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_24",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "http_web_25",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "inheritance_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "logging_module_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "logging_module_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "logging_module_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "logging_module_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "logging_module_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "logging_module_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "logging_module_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "logging_module_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "logging_module_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "logging_module_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "logging_module_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "logging_module_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_21",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_22",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_23",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_24",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_25",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_26",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_27",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "object_identity_29",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "operator_overloading_1",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "operator_overloading_2",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "operator_overloading_3",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "operator_overloading_4",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "operator_overloading_5",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "operator_overloading_6",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "operator_overloading_7",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "operator_overloading_8",
+      "reason": "canonical entry point missing or ambiguous"
+    },
+    {
+      "task_id": "operator_overloading_9",
+      "reason": "missing problem"
+    },
+    {
+      "task_id": "operator_overloading_10",
+      "reason": "missing problem"
+    },
+    {
+      "task_id": "pathlib_module_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "pathlib_module_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_21",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_22",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "primitive_data_types_23",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "random_module_21",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_6",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_7",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "sorting_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_1",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_2",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_3",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_4",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_5",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_8",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_9",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_10",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_11",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_12",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_13",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_14",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_15",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_16",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_17",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_18",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_19",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "typing_20",
+      "reason": "object type 'function' outside scope"
+    },
+    {
+      "task_id": "composition_20",
+      "reason": "near-duplicate",
+      "representative": "composition_19"
+    },
+    {
+      "task_id": "composition_21",
+      "reason": "near-duplicate",
+      "representative": "composition_19"
+    },
+    {
+      "task_id": "composition_23",
+      "reason": "near-duplicate",
+      "representative": "composition_22"
+    },
+    {
+      "task_id": "composition_24",
+      "reason": "near-duplicate",
+      "representative": "composition_22"
+    },
+    {
+      "task_id": "composition_26",
+      "reason": "near-duplicate",
+      "representative": "composition_25"
+    },
+    {
+      "task_id": "composition_27",
+      "reason": "near-duplicate",
+      "representative": "composition_25"
+    },
+    {
+      "task_id": "dataclass_12",
+      "reason": "near-duplicate",
+      "representative": "dataclass_11"
+    },
+    {
+      "task_id": "dataclass_16",
+      "reason": "near-duplicate",
+      "representative": "dataclass_15"
+    },
+    {
+      "task_id": "dataclass_22",
+      "reason": "near-duplicate",
+      "representative": "dataclass_21"
+    },
+    {
+      "task_id": "dataclass_24",
+      "reason": "near-duplicate",
+      "representative": "dataclass_23"
+    },
+    {
+      "task_id": "dataclass_8",
+      "reason": "near-duplicate",
+      "representative": "dataclass_10"
+    },
+    {
+      "task_id": "dataclass_9",
+      "reason": "near-duplicate",
+      "representative": "dataclass_10"
+    },
+    {
+      "task_id": "generators_and_iterators_33",
+      "reason": "near-duplicate",
+      "representative": "generators_and_iterators_32"
+    },
+    {
+      "task_id": "generators_and_iterators_34",
+      "reason": "near-duplicate",
+      "representative": "generators_and_iterators_32"
+    },
+    {
+      "task_id": "inheritance_11",
+      "reason": "near-duplicate",
+      "representative": "inheritance_10"
+    },
+    {
+      "task_id": "inheritance_14",
+      "reason": "near-duplicate",
+      "representative": "inheritance_13"
+    },
+    {
+      "task_id": "inheritance_5",
+      "reason": "near-duplicate",
+      "representative": "inheritance_4"
+    },
+    {
+      "task_id": "inheritance_6",
+      "reason": "near-duplicate",
+      "representative": "inheritance_4"
+    },
+    {
+      "task_id": "inheritance_9",
+      "reason": "near-duplicate",
+      "representative": "inheritance_10"
+    },
+    {
+      "task_id": "logging_module_6",
+      "reason": "near-duplicate",
+      "representative": "logging_module_5"
+    },
+    {
+      "task_id": "logging_module_7",
+      "reason": "near-duplicate",
+      "representative": "logging_module_5"
+    },
+    {
+      "task_id": "object_identity_15",
+      "reason": "near-duplicate",
+      "representative": "object_identity_14"
+    },
+    {
+      "task_id": "object_identity_16",
+      "reason": "near-duplicate",
+      "representative": "object_identity_14"
+    },
+    {
+      "task_id": "object_identity_17",
+      "reason": "near-duplicate",
+      "representative": "object_identity_14"
+    },
+    {
+      "task_id": "object_identity_2",
+      "reason": "near-duplicate",
+      "representative": "object_identity_1"
+    },
+    {
+      "task_id": "object_identity_3",
+      "reason": "near-duplicate",
+      "representative": "object_identity_1"
+    },
+    {
+      "task_id": "object_identity_4",
+      "reason": "near-duplicate",
+      "representative": "object_identity_1"
+    },
+    {
+      "task_id": "operator_overloading_12",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_11"
+    },
+    {
+      "task_id": "operator_overloading_13",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_11"
+    },
+    {
+      "task_id": "operator_overloading_14",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_11"
+    },
+    {
+      "task_id": "operator_overloading_15",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_11"
+    },
+    {
+      "task_id": "operator_overloading_16",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_11"
+    },
+    {
+      "task_id": "operator_overloading_18",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_17"
+    },
+    {
+      "task_id": "operator_overloading_19",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_17"
+    },
+    {
+      "task_id": "operator_overloading_20",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_17"
+    },
+    {
+      "task_id": "operator_overloading_21",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_17"
+    },
+    {
+      "task_id": "operator_overloading_22",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_17"
+    },
+    {
+      "task_id": "operator_overloading_27",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_26"
+    },
+    {
+      "task_id": "operator_overloading_33",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_32"
+    },
+    {
+      "task_id": "operator_overloading_34",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_32"
+    },
+    {
+      "task_id": "operator_overloading_48",
+      "reason": "near-duplicate",
+      "representative": "operator_overloading_46"
+    }
+  ]
+}

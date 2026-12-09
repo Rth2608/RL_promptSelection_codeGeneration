@@ -1,0 +1,250 @@
+{
+  "note": "added after seeing the main results; design fixed in config_repair.json before any repair was generated",
+  "horizon": 3,
+  "gamma": 0.9,
+  "epochs": 50,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "actions": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "R"
+  ],
+  "references": {
+    "best_plan": "PlanCBB",
+    "repeat": "RepeatCCC",
+    "always_repair": "PlanARR",
+    "hand_rule": "HandRuleA",
+    "uniform": "Uniform"
+  },
+  "validation_return": {
+    "best_plan": 0.9119868852459018,
+    "repeat": 0.8735081967213115,
+    "always_repair": 0.8596065573770493
+  },
+  "selected": {
+    "QLearning": {
+      "epsilon": 0.2,
+      "lr": 0.01,
+      "state": "history"
+    },
+    "REINFORCE": {
+      "lr": 0.1,
+      "state": "history"
+    },
+    "ActorCritic": {
+      "lr": 0.1,
+      "value_lr": 0.01,
+      "state": "history"
+    },
+    "PPO": {
+      "lr": 0.1,
+      "clip": 0.2,
+      "value_lr": 0.03,
+      "state": "history"
+    }
+  },
+  "validation": {
+    "QLearning": 0.898708262295082,
+    "REINFORCE": 0.8818950819672132,
+    "ActorCritic": 0.8994579672131149,
+    "PPO": 0.8928192786885246
+  },
+  "representative": "ActorCritic",
+  "primary": {
+    "method": "ActorCritic",
+    "reference": "PlanCBB",
+    "difference": 0.006874725274725278,
+    "ci_low": -0.007547582417582423,
+    "ci_high": 0.021260989010989002
+  },
+  "action_after_failure": {
+    "QLearning": {
+      "wrong_output": [
+        0.0,
+        0.3876337693222356,
+        0.3793103448275863,
+        0.22116527942925063,
+        0.011890606420927471
+      ],
+      "exception": [
+        0.0,
+        0.5535911602209945,
+        0.11491712707182321,
+        0.3281767955801104,
+        0.003314917127071822
+      ],
+      "required_construct_missing": [
+        0.0,
+        0.8333333333333334,
+        0.16666666666666666,
+        0.0,
+        0.0
+      ]
+    },
+    "REINFORCE": {
+      "wrong_output": [
+        0.0,
+        0.055731284832052926,
+        0.6437716523572826,
+        0.3004970628106644,
+        0.0
+      ],
+      "exception": [
+        0.0,
+        0.1927835051546392,
+        0.5752577319587631,
+        0.23195876288659778,
+        0.0
+      ],
+      "required_construct_missing": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "ActorCritic": {
+      "wrong_output": [
+        0.0,
+        0.1750176429075513,
+        0.7177134791813689,
+        0.10726887791107988,
+        0.0
+      ],
+      "exception": [
+        0.0,
+        0.6722113502935421,
+        0.3277886497064579,
+        0.0,
+        0.0
+      ],
+      "required_construct_missing": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "PPO": {
+      "wrong_output": [
+        0.0,
+        0.1727556702431074,
+        0.4420752410702162,
+        0.38516908868667643,
+        0.0
+      ],
+      "exception": [
+        0.0,
+        0.36506935687263564,
+        0.6349306431273644,
+        0.0,
+        0.0
+      ],
+      "required_construct_missing": [
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    "PlanCBB": {
+      "wrong_output": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exception": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "repair_pass_rates": [
+    {
+      "level": 1,
+      "verdict": "all",
+      "parents": 1148,
+      "repair_pass_rate": 0.22909407665505227,
+      "fresh_pass_rate": 0.2926829268292683
+    },
+    {
+      "level": 1,
+      "verdict": "wrong_output",
+      "parents": 626,
+      "repair_pass_rate": 0.19755058572949946,
+      "fresh_pass_rate": 0.2571884984025559
+    },
+    {
+      "level": 1,
+      "verdict": "exception",
+      "parents": 490,
+      "repair_pass_rate": 0.2755102040816326,
+      "fresh_pass_rate": 0.34030612244897956
+    },
+    {
+      "level": 1,
+      "verdict": "timeout_or_resource",
+      "parents": 3,
+      "repair_pass_rate": 0.0,
+      "fresh_pass_rate": 0.25
+    },
+    {
+      "level": 1,
+      "verdict": "required_construct_missing",
+      "parents": 29,
+      "repair_pass_rate": 0.14942528735632182,
+      "fresh_pass_rate": 0.25862068965517243
+    },
+    {
+      "level": 2,
+      "verdict": "all",
+      "parents": 2655,
+      "repair_pass_rate": 0.0921531701192718,
+      "fresh_pass_rate": null
+    },
+    {
+      "level": 2,
+      "verdict": "wrong_output",
+      "parents": 1513,
+      "repair_pass_rate": 0.09671733862084159,
+      "fresh_pass_rate": null
+    },
+    {
+      "level": 2,
+      "verdict": "exception",
+      "parents": 1057,
+      "repair_pass_rate": 0.08483128350678018,
+      "fresh_pass_rate": null
+    },
+    {
+      "level": 2,
+      "verdict": "timeout_or_resource",
+      "parents": 9,
+      "repair_pass_rate": 0.037037037037037035,
+      "fresh_pass_rate": null
+    },
+    {
+      "level": 2,
+      "verdict": "required_construct_missing",
+      "parents": 76,
+      "repair_pass_rate": 0.10964912280701752,
+      "fresh_pass_rate": null
+    }
+  ]
+}

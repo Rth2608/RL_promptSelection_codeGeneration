@@ -1,0 +1,1024 @@
+{"task_id": "composition_5", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Lamp.__init__() missing 1 required positional argument: 'lightbulb'"}
+{"task_id": "composition_3", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.stop_equalizer() == 'Equalizer stop'"}
+{"task_id": "composition_3", "arm": "B", "sample": 1, "error_type": "RuntimeError", "cache_rerun_passed": false, "message": "Equalizer is not set"}
+{"task_id": "composition_7", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Fan.__init__() missing 1 required positional argument: 'motor'"}
+{"task_id": "composition_7", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Fan.__init__() missing 1 required positional argument: 'motor'"}
+{"task_id": "composition_10", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: A Gripper object is required"}
+{"task_id": "composition_10", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Gripper' is not defined"}
+{"task_id": "composition_9", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Controller.__init__() missing 1 required positional argument: 'sensor'"}
+{"task_id": "composition_9", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Controller.__init__() missing 1 required positional argument: 'sensor'"}
+{"task_id": "composition_9", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.switch_on() == 'Sensor on'"}
+{"task_id": "composition_9", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Controller.__init__() missing 1 required positional argument: 'sensor'"}
+{"task_id": "composition_9", "arm": "B", "sample": 4, "error_type": "ValueError", "cache_rerun_passed": false, "message": "Sensor is not initialized"}
+{"task_id": "composition_9", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Controller.__init__() missing 1 required positional argument: 'sensor'"}
+{"task_id": "composition_9", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Controller.__init__() missing 1 required positional argument: 'sensor'"}
+{"task_id": "composition_9", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Controller.__init__() missing 1 required positional argument: 'sensor'"}
+{"task_id": "composition_9", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Controller.__init__() missing 1 required positional argument: 'sensor'"}
+{"task_id": "composition_2", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Car.__init__() missing 2 required positional arguments: 'engine' and 'radio'"}
+{"task_id": "composition_2", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Car.__init__() missing 2 required positional arguments: 'engine' and 'radio'"}
+{"task_id": "composition_8", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Monitor.__init__() missing 1 required positional argument: 'panel'"}
+{"task_id": "composition_6", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Screen.__init__() missing 1 required positional argument: 'display'"}
+{"task_id": "composition_6", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Screen.__init__() missing 1 required positional argument: 'display'"}
+{"task_id": "composition_6", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Screen.__init__() missing 1 required positional argument: 'display'"}
+{"task_id": "composition_6", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Screen.__init__() missing 1 required positional argument: 'display'"}
+{"task_id": "composition_6", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Screen.__init__() missing 1 required positional argument: 'display'"}
+{"task_id": "composition_6", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Screen.__init__() missing 1 required positional argument: 'display'"}
+{"task_id": "composition_18", "arm": "A", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "A", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "C", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "C", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "C", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_18", "arm": "D", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Dispatcher' is not defined"}
+{"task_id": "composition_16", "arm": "A", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Logger' is not defined"}
+{"task_id": "composition_16", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Logger' is not defined"}
+{"task_id": "composition_16", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Logger' is not defined"}
+{"task_id": "composition_16", "arm": "A", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Logger' is not defined"}
+{"task_id": "composition_16", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Logger' is not defined"}
+{"task_id": "composition_16", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Logger' is not defined"}
+{"task_id": "composition_16", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Logger' is not defined"}
+{"task_id": "composition_16", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Logger' is not defined"}
+{"task_id": "composition_16", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Logger' is not defined"}
+{"task_id": "composition_16", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Logger' is not defined"}
+{"task_id": "composition_16", "arm": "C", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Logger' is not defined"}
+{"task_id": "composition_16", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Logger' is not defined"}
+{"task_id": "composition_25", "arm": "B", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "composition_25", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: ThermostatController.update() missing 1 required positional argument: 'sensor'"}
+{"task_id": "composition_19", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Widget' is not defined"}
+{"task_id": "composition_19", "arm": "C", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Widget' is not defined"}
+{"task_id": "composition_19", "arm": "D", "sample": 0, "error_type": "TypeError", "cache_rerun_passed": false, "message": "'str' object is not callable"}
+{"task_id": "composition_17", "arm": "A", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "composition_17", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "composition_17", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "composition_17", "arm": "A", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "composition_17", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "composition_17", "arm": "B", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "composition_17", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "composition_17", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "composition_17", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "composition_17", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "composition_17", "arm": "C", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "composition_17", "arm": "C", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "composition_17", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "composition_17", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "composition_17", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Validator' is not defined"}
+{"task_id": "dataclass_6", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and x.created_by == 'unknown'"}
+{"task_id": "dataclass_6", "arm": "A", "sample": 1, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "dataclass_6", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and x.created_by == 'unknown'"}
+{"task_id": "dataclass_6", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and x.created_by == 'unknown'"}
+{"task_id": "dataclass_6", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and x.created_by == 'unknown'"}
+{"task_id": "dataclass_6", "arm": "B", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and x.created_by == 'unknown'"}
+{"task_id": "dataclass_6", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and x.created_by == 'unknown'"}
+{"task_id": "dataclass_6", "arm": "D", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and x.created_by == 'unknown'"}
+{"task_id": "dataclass_19", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'alice@example.com'"}
+{"task_id": "dataclass_19", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'alice@example.com'"}
+{"task_id": "dataclass_19", "arm": "B", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'alice@example.com'"}
+{"task_id": "dataclass_19", "arm": "C", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "dataclass_19", "arm": "C", "sample": 1, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "dataclass_10", "arm": "A", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "dataclass_10", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Instance and class checks can only be used with @runtime_checkable protocols"}
+{"task_id": "dataclass_10", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and (p1 == p2) == True"}
+{"task_id": "dataclass_10", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and (p1 == p2) == True"}
+{"task_id": "dataclass_10", "arm": "B", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and (p1 == p2) == True"}
+{"task_id": "dataclass_10", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and (p1 == p2) == True"}
+{"task_id": "dataclass_10", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and (p1 == p2) == True"}
+{"task_id": "dataclass_23", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "B", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "dataclass_23", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "B", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "D", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "D", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_23", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and hasattr(cls, '__slots__') and obj.active == False"}
+{"task_id": "dataclass_20", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_20", "arm": "C", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'ValidatedUser' object has no attribute 'metadata'"}
+{"task_id": "dataclass_20", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_20", "arm": "C", "sample": 4, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "dataclass_5", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and isinstance(y.groups, list)"}
+{"task_id": "dataclass_5", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and isinstance(y.groups, list)"}
+{"task_id": "dataclass_5", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and isinstance(y.groups, list)"}
+{"task_id": "dataclass_5", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and isinstance(y.groups, list)"}
+{"task_id": "dataclass_5", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and x.location == 'unknown'"}
+{"task_id": "dataclass_5", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and x.location == 'unknown'"}
+{"task_id": "dataclass_5", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and x.location == 'unknown'"}
+{"task_id": "dataclass_5", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and isinstance(y.groups, list)"}
+{"task_id": "dataclass_5", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and isinstance(y.groups, list)"}
+{"task_id": "dataclass_5", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and isinstance(y.groups, list)"}
+{"task_id": "dataclass_5", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and isinstance(y.groups, list)"}
+{"task_id": "dataclass_5", "arm": "D", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "dataclass_5", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and isinstance(y.groups, list)"}
+{"task_id": "dataclass_7", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and 'Point' in repr(p1)"}
+{"task_id": "dataclass_7", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and 'Point' in repr(p1)"}
+{"task_id": "dataclass_7", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and 'Point' in repr(p1)"}
+{"task_id": "dataclass_14", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "B", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "D", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "D", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_14", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.email == 'default'"}
+{"task_id": "dataclass_13", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.nickname is None"}
+{"task_id": "dataclass_13", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u.nickname is None"}
+{"task_id": "dataclass_11", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "B", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "dataclass_11", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: CSV must contain 'name' and 'age' columns."}
+{"task_id": "dataclass_11", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'list' object has no attribute 'name'"}
+{"task_id": "dataclass_11", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "D", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "D", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_11", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and p.name is not None"}
+{"task_id": "dataclass_4", "arm": "A", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "dataclass_4", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_4", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_4", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_4", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_4", "arm": "B", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "dataclass_4", "arm": "B", "sample": 1, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "dataclass_4", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_4", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u1.name == 'Alice'"}
+{"task_id": "dataclass_4", "arm": "B", "sample": 4, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "dataclass_4", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'singledispatchmethod' object is not callable"}
+{"task_id": "dataclass_4", "arm": "C", "sample": 1, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "dataclass_4", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u1.name == 'Alice'"}
+{"task_id": "dataclass_4", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u1.name == 'Alice'"}
+{"task_id": "dataclass_4", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_4", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u1.name == 'Alice'"}
+{"task_id": "dataclass_15", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Info must be a dictionary"}
+{"task_id": "dataclass_3", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_3", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_3", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u1.name == 'Alice'"}
+{"task_id": "dataclass_3", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_3", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u1.name == 'Alice'"}
+{"task_id": "dataclass_3", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_3", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u1.name == 'Alice'"}
+{"task_id": "dataclass_3", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u1.name == 'Alice'"}
+{"task_id": "dataclass_3", "arm": "B", "sample": 4, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "dataclass_3", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u1.name == 'Alice'"}
+{"task_id": "dataclass_3", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_3", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u1.name == 'Alice'"}
+{"task_id": "dataclass_3", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_3", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_3", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u1.name == 'Alice'"}
+{"task_id": "dataclass_3", "arm": "D", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and u1.name == 'Alice'"}
+{"task_id": "dataclass_3", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: cannot assign to field '_handles'"}
+{"task_id": "dataclass_3", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and error == True"}
+{"task_id": "dataclass_17", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: dataclasses.is_dataclass(cls) and r.fullname == 'John Doe'"}
+{"task_id": "datetime_module_21", "arm": "A", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: time data 'invalid-date' does not match format '%Y-%m-%d'"}
+{"task_id": "datetime_module_21", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == True"}
+{"task_id": "datetime_module_21", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == True"}
+{"task_id": "datetime_module_21", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: time data 'invalid-date' does not match format '%Y-%m-%d'"}
+{"task_id": "datetime_module_21", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: time data 'invalid-date' does not match format '%Y-%m-%d'"}
+{"task_id": "datetime_module_21", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: time data 'invalid-date' does not match format '%Y-%m-%d'"}
+{"task_id": "datetime_module_21", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: time data 'invalid-date' does not match format '%Y-%m-%d'"}
+{"task_id": "datetime_module_21", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: time data 'invalid-date' does not match format '%Y-%m-%d'"}
+{"task_id": "datetime_module_18", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_18", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_18", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_18", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_18", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_18", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_18", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_18", "arm": "B", "sample": 4, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "datetime_module_18", "arm": "C", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "datetime_module_18", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_18", "arm": "C", "sample": 2, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "datetime_module_18", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_18", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_18", "arm": "D", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "datetime_module_18", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_18", "arm": "D", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_18", "arm": "D", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_18", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: handler.current_tz == timezone.utc"}
+{"task_id": "datetime_module_20", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: next_event == datetime(2023, 6, 15)"}
+{"task_id": "datetime_module_20", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Execution timed out"}
+{"task_id": "datetime_module_20", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: next_event == datetime(2023, 6, 17)"}
+{"task_id": "datetime_module_20", "arm": "B", "sample": 0, "error_type": "KilledByResourceLimit", "cache_rerun_passed": false, "message": ""}
+{"task_id": "datetime_module_20", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: next_event == datetime(2023, 6, 22)"}
+{"task_id": "datetime_module_20", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: next_event == datetime(2023, 6, 17)"}
+{"task_id": "datetime_module_20", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: next_event == datetime(2023, 6, 22)"}
+{"task_id": "datetime_module_20", "arm": "B", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: next_event == datetime(2023, 6, 17)"}
+{"task_id": "datetime_module_20", "arm": "C", "sample": 0, "error_type": "KilledByResourceLimit", "cache_rerun_passed": false, "message": ""}
+{"task_id": "datetime_module_20", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: next_event == datetime(2023, 7, 15)"}
+{"task_id": "datetime_module_20", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: next_event == datetime(2023, 6, 17)"}
+{"task_id": "datetime_module_20", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: next_event == datetime(2023, 7, 15)"}
+{"task_id": "datetime_module_20", "arm": "D", "sample": 0, "error_type": "KilledByResourceLimit", "cache_rerun_passed": false, "message": ""}
+{"task_id": "datetime_module_20", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: can't compare offset-naive and offset-aware datetimes"}
+{"task_id": "datetime_module_20", "arm": "D", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: next_event == datetime(2023, 7, 15)"}
+{"task_id": "datetime_module_20", "arm": "D", "sample": 3, "error_type": "KilledByResourceLimit", "cache_rerun_passed": false, "message": ""}
+{"task_id": "datetime_module_20", "arm": "D", "sample": 4, "error_type": "KilledByResourceLimit", "cache_rerun_passed": false, "message": ""}
+{"task_id": "datetime_module_19", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == date(2023, 6, 16)"}
+{"task_id": "datetime_module_19", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == date(2023, 6, 16)"}
+{"task_id": "datetime_module_19", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == date(2023, 6, 16)"}
+{"task_id": "datetime_module_19", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == date(2023, 6, 16)"}
+{"task_id": "datetime_module_19", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == date(2023, 6, 16)"}
+{"task_id": "datetime_module_19", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: strptime() argument 1 must be str, not datetime.date"}
+{"task_id": "datetime_module_19", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == date(2023, 6, 16)"}
+{"task_id": "datetime_module_19", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'str' object has no attribute 'fromisoformat'"}
+{"task_id": "datetime_module_19", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Invalid date type"}
+{"task_id": "datetime_module_19", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == date(2023, 6, 16)"}
+{"task_id": "datetime_module_19", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == date(2023, 6, 16)"}
+{"task_id": "datetime_module_19", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unsupported date type"}
+{"task_id": "datetime_module_19", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == date(2023, 6, 16)"}
+{"task_id": "datetime_module_19", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == date(2023, 6, 16)"}
+{"task_id": "datetime_module_19", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == date(2023, 6, 16)"}
+{"task_id": "datetime_module_19", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: strptime() argument 1 must be str, not datetime.date"}
+{"task_id": "datetime_module_19", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Invalid date format"}
+{"task_id": "datetime_module_19", "arm": "D", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == date(2023, 6, 16)"}
+{"task_id": "datetime_module_19", "arm": "D", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: strptime() argument 1 must be str, not datetime.date"}
+{"task_id": "design_pattern_1", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'json' is not defined"}
+{"task_id": "design_pattern_1", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'json' is not defined"}
+{"task_id": "design_pattern_12", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Dictionary must contain exactly 'x', 'y', and 'z'"}
+{"task_id": "design_pattern_12", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Dictionary must contain keys 'x', 'y', and 'z'."}
+{"task_id": "design_pattern_12", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Dictionary must contain exactly three items."}
+{"task_id": "design_pattern_12", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Input data must be a dictionary with keys 'x', 'y', and 'z'"}
+{"task_id": "design_pattern_12", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'DataRecord' object has no attribute 'x'"}
+{"task_id": "design_pattern_12", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Dictionary must contain keys 'x', 'y', and 'z'"}
+{"task_id": "design_pattern_12", "arm": "C", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Input must be a dictionary with keys 'x', 'y', and 'z'"}
+{"task_id": "design_pattern_12", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'DataRecord' object has no attribute 'x'"}
+{"task_id": "design_pattern_3", "arm": "A", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'setcontext' is not defined"}
+{"task_id": "design_pattern_3", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'decimal.Context' object has no attribute 'restore'"}
+{"task_id": "design_pattern_3", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'setcontext' is not defined"}
+{"task_id": "design_pattern_3", "arm": "A", "sample": 4, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "design_pattern_3", "arm": "B", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "design_pattern_3", "arm": "B", "sample": 3, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "design_pattern_3", "arm": "B", "sample": 4, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "design_pattern_3", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'setcontext' is not defined"}
+{"task_id": "design_pattern_3", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'DecimalContext' object is not an iterator"}
+{"task_id": "design_pattern_3", "arm": "C", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Context.copy() takes no arguments (1 given)"}
+{"task_id": "design_pattern_3", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'setcontext' is not defined"}
+{"task_id": "design_pattern_3", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'decimal.Context' object has no attribute 'restore'"}
+{"task_id": "design_pattern_3", "arm": "D", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'decimal.Context' object has no attribute 'copy_from'"}
+{"task_id": "design_pattern_33", "arm": "A", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "A", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "C", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: adapted.speak() == 'I AM LOUD!'"}
+{"task_id": "design_pattern_33", "arm": "C", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: adapted.speak() == 'I AM LOUD!'"}
+{"task_id": "design_pattern_33", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'LoudSpeaker' is not defined"}
+{"task_id": "design_pattern_33", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: adapted.speak() == 'I AM LOUD!'"}
+{"task_id": "design_pattern_32", "arm": "B", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Order' object has no attribute 'state'"}
+{"task_id": "design_pattern_32", "arm": "B", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Order' object has no attribute 'state'"}
+{"task_id": "design_pattern_32", "arm": "B", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Order' object has no attribute 'state'"}
+{"task_id": "design_pattern_32", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Order' object has no attribute 'state'"}
+{"task_id": "design_pattern_32", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Order' object has no attribute 'state'"}
+{"task_id": "design_pattern_32", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Order' object has no attribute 'state'"}
+{"task_id": "design_pattern_32", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Order' object has no attribute 'state'"}
+{"task_id": "design_pattern_31", "arm": "A", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'str' object has no attribute 'execute'"}
+{"task_id": "design_pattern_31", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'str' object has no attribute 'execute'"}
+{"task_id": "design_pattern_31", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'str' object has no attribute 'execute'"}
+{"task_id": "design_pattern_31", "arm": "A", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'str' object has no attribute 'execute'"}
+{"task_id": "design_pattern_31", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'str' object has no attribute 'execute'"}
+{"task_id": "design_pattern_31", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Action must be a callable function."}
+{"task_id": "design_pattern_31", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Action must be a callable function"}
+{"task_id": "design_pattern_31", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Action must be callable"}
+{"task_id": "design_pattern_31", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Action must be callable"}
+{"task_id": "design_pattern_31", "arm": "C", "sample": 0, "error_type": "Exception", "cache_rerun_passed": false, "message": "Nothing to redo"}
+{"task_id": "design_pattern_31", "arm": "C", "sample": 2, "error_type": "Exception", "cache_rerun_passed": false, "message": "No actions to redo."}
+{"task_id": "design_pattern_31", "arm": "C", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'str' object has no attribute 'execute'"}
+{"task_id": "design_pattern_31", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'str' object is not callable"}
+{"task_id": "design_pattern_31", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'str' object is not callable"}
+{"task_id": "design_pattern_31", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'str' object is not callable"}
+{"task_id": "design_pattern_31", "arm": "D", "sample": 3, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "design_pattern_31", "arm": "D", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'str' object is not callable"}
+{"task_id": "design_pattern_18", "arm": "A", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "A", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "A", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "A", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "A", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "B", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "B", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "B", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "B", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "D", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "D", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "D", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_18", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: generator didn't stop"}
+{"task_id": "design_pattern_18", "arm": "D", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'TimerContext' object has no attribute 'elapsed'"}
+{"task_id": "design_pattern_19", "arm": "A", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "A", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "A", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "A", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "A", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "B", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Transaction' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "B", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "B", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Transaction' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "B", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "C", "sample": 4, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "design_pattern_19", "arm": "D", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Transaction' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "D", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "D", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "D", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Transaction' object has no attribute 'committed'"}
+{"task_id": "design_pattern_19", "arm": "D", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Transaction' object has no attribute 'committed'"}
+{"task_id": "design_pattern_26", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: <lambda>() takes 1 positional argument but 2 were given"}
+{"task_id": "design_pattern_16", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: type object 'SafeSingleton' has no attribute '_initialized'"}
+{"task_id": "design_pattern_16", "arm": "C", "sample": 1, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "design_pattern_16", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: a is b"}
+{"task_id": "design_pattern_27", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: observer() missing 1 required positional argument: 'price'"}
+{"task_id": "design_pattern_14", "arm": "A", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: object.__new__() takes exactly one argument (the type to instantiate)"}
+{"task_id": "design_pattern_14", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: object.__new__() takes exactly one argument (the type to instantiate)"}
+{"task_id": "design_pattern_14", "arm": "A", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "A", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "B", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "B", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: config must be a dictionary"}
+{"task_id": "design_pattern_14", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Config.__new__() takes 1 positional argument but 2 were given"}
+{"task_id": "design_pattern_14", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "D", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "D", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "D", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Config' object has no attribute 'value'"}
+{"task_id": "design_pattern_14", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: object.__new__() takes exactly one argument (the type to instantiate)"}
+{"task_id": "design_pattern_14", "arm": "D", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: object.__new__() takes exactly one argument (the type to instantiate)"}
+{"task_id": "design_pattern_4", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Dog() takes no arguments"}
+{"task_id": "design_pattern_4", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Invalid pet type"}
+{"task_id": "design_pattern_4", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Invalid pet type: unknown"}
+{"task_id": "design_pattern_4", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Invalid pet type. Must be 'Dog' or 'Cat'"}
+{"task_id": "design_pattern_4", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unsupported pet type: dog"}
+{"task_id": "design_pattern_4", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Invalid pet type"}
+{"task_id": "design_pattern_4", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Dog() takes no arguments"}
+{"task_id": "design_pattern_4", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Dog() takes no arguments"}
+{"task_id": "design_pattern_4", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Invalid pet type: dog"}
+{"task_id": "design_pattern_4", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unknown pet type"}
+{"task_id": "design_pattern_4", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unknown pet type"}
+{"task_id": "design_pattern_4", "arm": "D", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Invalid pet type: dog"}
+{"task_id": "design_pattern_13", "arm": "A", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unknown animal type: Alpha"}
+{"task_id": "design_pattern_13", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unknown animal type: Alpha"}
+{"task_id": "design_pattern_13", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unknown animal type: Alpha"}
+{"task_id": "design_pattern_13", "arm": "A", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unknown animal type: Alpha"}
+{"task_id": "design_pattern_13", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unknown animal type: Alpha"}
+{"task_id": "design_pattern_13", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'No such animal: Alpha'"}
+{"task_id": "design_pattern_13", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'No such animal type: Alpha'"}
+{"task_id": "design_pattern_13", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unknown animal type: Alpha"}
+{"task_id": "design_pattern_13", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: \"No class registered with the name 'Alpha'\""}
+{"task_id": "design_pattern_13", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Animal' object has no attribute 'label'"}
+{"task_id": "design_pattern_13", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Alpha' object has no attribute 'label'"}
+{"task_id": "design_pattern_13", "arm": "C", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unknown class name: Alpha"}
+{"task_id": "design_pattern_13", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'Alpha'"}
+{"task_id": "design_pattern_13", "arm": "C", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unknown animal type: Alpha"}
+{"task_id": "design_pattern_13", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Alpha' object has no attribute 'label'"}
+{"task_id": "design_pattern_13", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unknown type: Alpha"}
+{"task_id": "design_pattern_13", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'Alpha'"}
+{"task_id": "design_pattern_13", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: No such animal type: Alpha"}
+{"task_id": "design_pattern_13", "arm": "D", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Alpha' object has no attribute 'label'"}
+{"task_id": "design_pattern_13", "arm": "D", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Alpha' object has no attribute 'label'"}
+{"task_id": "design_pattern_17", "arm": "A", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Failed to release lock"}
+{"task_id": "design_pattern_17", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: File 'myfile.txt' does not exist."}
+{"task_id": "error_handling_4", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Invalid character '@' in email"}
+{"task_id": "error_handling_4", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'EmailField' object has no attribute 'email'"}
+{"task_id": "error_handling_19", "arm": "A", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'InstantiationError' is not defined"}
+{"task_id": "error_handling_19", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'InstantiationError' is not defined"}
+{"task_id": "error_handling_19", "arm": "A", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'InstantiationError' is not defined"}
+{"task_id": "error_handling_19", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'InstantiationError' is not defined"}
+{"task_id": "error_handling_19", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'InstantiationError' is not defined"}
+{"task_id": "error_handling_19", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'InstantiationError' is not defined"}
+{"task_id": "error_handling_19", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'InstantiationError' is not defined"}
+{"task_id": "error_handling_19", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'InstantiationError' is not defined"}
+{"task_id": "error_handling_19", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'InstantiationError' is not defined"}
+{"task_id": "error_handling_19", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'InstantiationError' is not defined"}
+{"task_id": "error_handling_19", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'InstantiationError' is not defined"}
+{"task_id": "error_handling_19", "arm": "D", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'InstantiationError' is not defined"}
+{"task_id": "error_handling_20", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: '_GeneratorContextManager' object has no attribute 'use_resource'"}
+{"task_id": "error_handling_8", "arm": "A", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'UniqueDict' object has no attribute 'data'"}
+{"task_id": "error_handling_8", "arm": "A", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'UniqueDict' object has no attribute 'data'"}
+{"task_id": "error_handling_8", "arm": "A", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'UniqueDict' object has no attribute 'data'"}
+{"task_id": "error_handling_8", "arm": "A", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'UniqueDict' object has no attribute 'data'"}
+{"task_id": "error_handling_8", "arm": "B", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'UniqueDict' object has no attribute 'data'"}
+{"task_id": "error_handling_8", "arm": "B", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'UniqueDict' object has no attribute 'data'"}
+{"task_id": "error_handling_8", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'UniqueDict' object has no attribute 'data'"}
+{"task_id": "error_handling_8", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'UniqueDict' object has no attribute 'data'"}
+{"task_id": "error_handling_8", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'UniqueDict' object has no attribute 'data'"}
+{"task_id": "error_handling_8", "arm": "D", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'UniqueDict' object has no attribute 'data'"}
+{"task_id": "error_handling_8", "arm": "D", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'UniqueDict' object has no attribute 'data'"}
+{"task_id": "error_handling_8", "arm": "D", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'UniqueDict' object has no attribute 'data'"}
+{"task_id": "error_handling_1", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Stack overflow"}
+{"task_id": "functional_programming_6", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Input iterable cannot be empty"}
+{"task_id": "functional_programming_6", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Iterable' is not defined"}
+{"task_id": "http_web_8", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'json' is not defined"}
+{"task_id": "http_web_8", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "B", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'json' is not defined"}
+{"task_id": "http_web_8", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "D", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "D", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_8", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: b'received' in output and b'ok' in output"}
+{"task_id": "http_web_7", "arm": "A", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "A", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "C", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'request_version'"}
+{"task_id": "http_web_7", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "C", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "C", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_7", "arm": "D", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'GetRequestHandler' object has no attribute 'client_address'"}
+{"task_id": "http_web_26", "arm": "A", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'SimpleWebServer' object has no attribute 'server'"}
+{"task_id": "http_web_26", "arm": "A", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'SimpleWebServer' object has no attribute 'server'"}
+{"task_id": "http_web_26", "arm": "A", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'SimpleWebServer' object has no attribute 'server'"}
+{"task_id": "http_web_26", "arm": "B", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'SimpleWebServer' object has no attribute 'server'"}
+{"task_id": "http_web_26", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: server.server is not None"}
+{"task_id": "http_web_26", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: server.server is not None"}
+{"task_id": "http_web_26", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'SimpleWebServer' object has no attribute 'server'"}
+{"task_id": "http_web_26", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'SimpleWebServer' object has no attribute 'server'"}
+{"task_id": "http_web_26", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'SimpleWebServer' object has no attribute 'server'"}
+{"task_id": "http_web_26", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'SimpleWebServer' object has no attribute 'server'"}
+{"task_id": "http_web_26", "arm": "D", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'SimpleWebServer' object has no attribute 'server'"}
+{"task_id": "inheritance_15", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "B", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "D", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "D", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_15", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj._process() == 'processing secure'"}
+{"task_id": "inheritance_13", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: PointMixin.__init__() takes 1 positional argument but 3 were given"}
+{"task_id": "inheritance_13", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: PointMixin.__init__() takes 1 positional argument but 3 were given"}
+{"task_id": "inheritance_13", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: PointMixin.__init__() takes 1 positional argument but 3 were given"}
+{"task_id": "inheritance_13", "arm": "B", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'name'"}
+{"task_id": "inheritance_13", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: PointMixin.__init__() takes 1 positional argument but 3 were given"}
+{"task_id": "inheritance_13", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'name'"}
+{"task_id": "inheritance_13", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: DictMixin.__init__() takes 1 positional argument but 3 were given"}
+{"task_id": "inheritance_13", "arm": "C", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: DictMixin.__init__() takes 1 positional argument but 3 were given"}
+{"task_id": "inheritance_13", "arm": "C", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: DictMixin.__init__() takes 1 positional argument but 3 were given"}
+{"task_id": "inheritance_13", "arm": "D", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'name'"}
+{"task_id": "inheritance_10", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: issubclass(JSONWriter, Serializer) == True"}
+{"task_id": "inheritance_10", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: 'Serializer' not in mro"}
+{"task_id": "inheritance_10", "arm": "A", "sample": 2, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "inheritance_10", "arm": "A", "sample": 3, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'JSONWriter' is not defined"}
+{"task_id": "inheritance_10", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: 'Serializer' not in mro"}
+{"task_id": "inheritance_10", "arm": "B", "sample": 0, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'Serializer' is not defined"}
+{"task_id": "inheritance_10", "arm": "B", "sample": 1, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "inheritance_10", "arm": "B", "sample": 2, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "inheritance_10", "arm": "B", "sample": 3, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "inheritance_10", "arm": "B", "sample": 4, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "inheritance_10", "arm": "C", "sample": 1, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'JSONWriter' is not defined"}
+{"task_id": "inheritance_10", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: issubclass(JSONWriter, Serializer) == True"}
+{"task_id": "inheritance_10", "arm": "D", "sample": 2, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "inheritance_10", "arm": "D", "sample": 3, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "inheritance_10", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: 'Serializer' not in mro"}
+{"task_id": "inheritance_18", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "B", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "D", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "D", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_18", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: m[1] == \"AMixin\""}
+{"task_id": "inheritance_4", "arm": "C", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "inheritance_4", "arm": "C", "sample": 3, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "inheritance_17", "arm": "A", "sample": 0, "error_type": "IndexError", "cache_rerun_passed": false, "message": "List contains less than two elements"}
+{"task_id": "inheritance_17", "arm": "A", "sample": 1, "error_type": "IndexError", "cache_rerun_passed": false, "message": "List has less than two elements"}
+{"task_id": "inheritance_17", "arm": "A", "sample": 2, "error_type": "IndexError", "cache_rerun_passed": false, "message": "List too short"}
+{"task_id": "inheritance_17", "arm": "A", "sample": 3, "error_type": "IndexError", "cache_rerun_passed": false, "message": "List too short"}
+{"task_id": "inheritance_17", "arm": "A", "sample": 4, "error_type": "IndexError", "cache_rerun_passed": false, "message": "List too short"}
+{"task_id": "inheritance_17", "arm": "B", "sample": 1, "error_type": "IndexError", "cache_rerun_passed": false, "message": "List too short to find second last element"}
+{"task_id": "inheritance_17", "arm": "B", "sample": 2, "error_type": "IndexError", "cache_rerun_passed": false, "message": "The list does not have a second last element."}
+{"task_id": "inheritance_17", "arm": "B", "sample": 3, "error_type": "IndexError", "cache_rerun_passed": false, "message": "The list must have at least two elements."}
+{"task_id": "inheritance_17", "arm": "B", "sample": 4, "error_type": "IndexError", "cache_rerun_passed": false, "message": "The list does not have a second-to-last element."}
+{"task_id": "inheritance_17", "arm": "C", "sample": 0, "error_type": "IndexError", "cache_rerun_passed": false, "message": "The list does not have a second last element."}
+{"task_id": "inheritance_17", "arm": "C", "sample": 1, "error_type": "IndexError", "cache_rerun_passed": false, "message": "The list is too short to have a second-to-last element."}
+{"task_id": "inheritance_17", "arm": "C", "sample": 2, "error_type": "IndexError", "cache_rerun_passed": false, "message": "List too short"}
+{"task_id": "inheritance_17", "arm": "C", "sample": 3, "error_type": "IndexError", "cache_rerun_passed": false, "message": "The list does not have a second last element."}
+{"task_id": "inheritance_17", "arm": "C", "sample": 4, "error_type": "IndexError", "cache_rerun_passed": false, "message": "List contains less than two elements"}
+{"task_id": "inheritance_17", "arm": "D", "sample": 0, "error_type": "IndexError", "cache_rerun_passed": false, "message": "List has less than 2 elements"}
+{"task_id": "inheritance_17", "arm": "D", "sample": 1, "error_type": "IndexError", "cache_rerun_passed": false, "message": "The list does not have enough elements."}
+{"task_id": "inheritance_17", "arm": "D", "sample": 2, "error_type": "IndexError", "cache_rerun_passed": false, "message": "The list has less than two elements"}
+{"task_id": "inheritance_17", "arm": "D", "sample": 3, "error_type": "IndexError", "cache_rerun_passed": false, "message": "List too short"}
+{"task_id": "inheritance_17", "arm": "D", "sample": 4, "error_type": "IndexError", "cache_rerun_passed": false, "message": "List contains fewer than two elements"}
+{"task_id": "inheritance_16", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.a() == 'A' and obj.b() == 'B' and obj.c() == 'C' and obj.d() == 'D'"}
+{"task_id": "inheritance_16", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.a() == 'A' and obj.b() == 'B' and obj.c() == 'C' and obj.d() == 'D'"}
+{"task_id": "inheritance_16", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.a() == 'A' and obj.b() == 'B' and obj.c() == 'C' and obj.d() == 'D'"}
+{"task_id": "inheritance_16", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.a() == 'A' and obj.b() == 'B' and obj.c() == 'C' and obj.d() == 'D'"}
+{"task_id": "inheritance_16", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.a() == 'A' and obj.b() == 'B' and obj.c() == 'C' and obj.d() == 'D'"}
+{"task_id": "inheritance_16", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.a() == 'A' and obj.b() == 'B' and obj.c() == 'C' and obj.d() == 'D'"}
+{"task_id": "inheritance_16", "arm": "B", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'D' object has no attribute 'd'"}
+{"task_id": "inheritance_16", "arm": "D", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'D' object has no attribute 'd'"}
+{"task_id": "inheritance_16", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.a() == 'A' and obj.b() == 'B' and obj.c() == 'C' and obj.d() == 'D'"}
+{"task_id": "inheritance_16", "arm": "D", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'D' object has no attribute 'a'"}
+{"task_id": "inheritance_16", "arm": "D", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'D' object has no attribute 'd'"}
+{"task_id": "inheritance_16", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.a() == 'A' and obj.b() == 'B' and obj.c() == 'C' and obj.d() == 'D'"}
+{"task_id": "inheritance_8", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: mro == ['D', 'B', 'C', 'A', 'object']"}
+{"task_id": "inheritance_8", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: mro == ['D', 'B', 'C', 'A', 'object']"}
+{"task_id": "inheritance_8", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: mro == ['D', 'B', 'C', 'A', 'object']"}
+{"task_id": "inheritance_19", "arm": "A", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Person.__init__() missing 2 required positional arguments: 'name' and 'age'"}
+{"task_id": "inheritance_19", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Person.__init__() missing 2 required positional arguments: 'name' and 'age'"}
+{"task_id": "inheritance_19", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Person.__init__() missing 2 required positional arguments: 'name' and 'age'"}
+{"task_id": "inheritance_19", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Person.__init__() missing 2 required positional arguments: 'name' and 'age'"}
+{"task_id": "inheritance_19", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Input data must be a dictionary"}
+{"task_id": "inheritance_19", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Person.__init__() missing 2 required positional arguments: 'name' and 'age'"}
+{"task_id": "inheritance_19", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Person.__init__() missing 2 required positional arguments: 'name' and 'age'"}
+{"task_id": "inheritance_19", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Input data must be a dictionary."}
+{"task_id": "inheritance_19", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Person.__init__() missing 2 required positional arguments: 'name' and 'age'"}
+{"task_id": "logging_module_5", "arm": "D", "sample": 0, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_5", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: logging.LogRecord() argument after ** must be a mapping, not LogRecord"}
+{"task_id": "logging_module_21", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'logging' is not defined"}
+{"task_id": "logging_module_21", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'logging' is not defined"}
+{"task_id": "logging_module_21", "arm": "D", "sample": 1, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "logging_module_21", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'logging' is not defined"}
+{"task_id": "logging_module_21", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'int' object has no attribute 'upper'"}
+{"task_id": "logging_module_21", "arm": "D", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'int' object has no attribute 'upper'"}
+{"task_id": "logging_module_9", "arm": "A", "sample": 0, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "A", "sample": 1, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "A", "sample": 3, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "B", "sample": 0, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "B", "sample": 1, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "B", "sample": 2, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "B", "sample": 3, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "B", "sample": 4, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "C", "sample": 1, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "C", "sample": 2, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "C", "sample": 3, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "C", "sample": 4, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "D", "sample": 0, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "D", "sample": 1, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "D", "sample": 2, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "D", "sample": 3, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_9", "arm": "D", "sample": 4, "error_type": "NameError", "cache_rerun_passed": false, "message": "name 'logging' is not defined"}
+{"task_id": "logging_module_12", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Invalid logging level: 20"}
+{"task_id": "logging_module_12", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == logging.DEBUG"}
+{"task_id": "logging_module_12", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: attribute name must be string, not 'int'"}
+{"task_id": "logging_module_10", "arm": "A", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "A", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "A", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "A", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "A", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "B", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "B", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "B", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "B", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "D", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "D", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "D", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_10", "arm": "D", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'NoneType' object has no attribute 'name'"}
+{"task_id": "logging_module_16", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Invalid log level: info"}
+{"task_id": "logging_module_16", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: level must be an integer"}
+{"task_id": "logging_module_16", "arm": "D", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_16", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: logger.logger.level == logging.INFO"}
+{"task_id": "logging_module_8", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: manager.max_size == 100"}
+{"task_id": "object_identity_12", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: type object 'Singleton' has no attribute '_lock'"}
+{"task_id": "operator_overloading_32", "arm": "B", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Temperature' object has no attribute 'value'"}
+{"task_id": "operator_overloading_32", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Temperature' object has no attribute 'value'"}
+{"task_id": "operator_overloading_32", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_32", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_32", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_32", "arm": "D", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Temperature' object has no attribute 'value'"}
+{"task_id": "operator_overloading_39", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'math' is not defined"}
+{"task_id": "operator_overloading_39", "arm": "C", "sample": 4, "error_type": "TypeError", "cache_rerun_passed": false, "message": "Rational.__init__() missing 1 required positional argument: 'denominator'"}
+{"task_id": "operator_overloading_46", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Vector2d' object has no attribute 'x'"}
+{"task_id": "operator_overloading_25", "arm": "B", "sample": 1, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "operator_overloading_25", "arm": "B", "sample": 4, "error_type": "TypeError", "cache_rerun_passed": false, "message": "__bool__ should return bool, returned str"}
+{"task_id": "operator_overloading_35", "arm": "A", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "A", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "A", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "A", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "A", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "B", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "B", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "B", "sample": 2, "error_type": "ValueError", "cache_rerun_passed": false, "message": "Negative distance values are not allowed."}
+{"task_id": "operator_overloading_35", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Distance cannot be negative."}
+{"task_id": "operator_overloading_35", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "D", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "D", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "D", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "D", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_35", "arm": "D", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'int' object has no attribute 'value'"}
+{"task_id": "operator_overloading_47", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for @: 'Vector2d' and 'tuple'"}
+{"task_id": "operator_overloading_47", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for @: 'Vector2d' and 'tuple'"}
+{"task_id": "operator_overloading_47", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for @: 'Vector2d' and 'tuple'"}
+{"task_id": "operator_overloading_47", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for @: 'Vector2d' and 'tuple'"}
+{"task_id": "operator_overloading_47", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for @: 'Vector2d' and 'tuple'"}
+{"task_id": "operator_overloading_47", "arm": "C", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for @: 'Vector2d' and 'tuple'"}
+{"task_id": "operator_overloading_47", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for @: 'Vector2d' and 'tuple'"}
+{"task_id": "operator_overloading_47", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for @: 'Vector2d' and 'tuple'"}
+{"task_id": "operator_overloading_47", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for @: 'Vector2d' and 'tuple'"}
+{"task_id": "operator_overloading_47", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for @: 'Vector2d' and 'tuple'"}
+{"task_id": "operator_overloading_47", "arm": "D", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for @: 'Vector2d' and 'tuple'"}
+{"task_id": "operator_overloading_43", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_43", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_43", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_43", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_43", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_43", "arm": "C", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_43", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_43", "arm": "C", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_43", "arm": "C", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_43", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_43", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_43", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_43", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_43", "arm": "D", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_38", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Matrix.__init__() missing 1 required positional argument: 'row2'"}
+{"task_id": "operator_overloading_38", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Each argument must be a number or a list/tuple of four numbers."}
+{"task_id": "operator_overloading_38", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Matrix.__init__() missing 1 required positional argument: 'row2'"}
+{"task_id": "operator_overloading_38", "arm": "C", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Matrix.__init__() missing 1 required positional argument: 'row2'"}
+{"task_id": "operator_overloading_38", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Matrix' object has no attribute 'data'"}
+{"task_id": "operator_overloading_36", "arm": "A", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "A", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "A", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "A", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "C", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "C", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "C", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "D", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_36", "arm": "D", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +: 'int' and 'Vector'"}
+{"task_id": "operator_overloading_42", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "B", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "D", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "D", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_42", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == 'x=1.23, y=2.35'"}
+{"task_id": "operator_overloading_30", "arm": "B", "sample": 3, "error_type": "TypeError", "cache_rerun_passed": false, "message": "'>' not supported between instances of 'NoneType' and 'int'"}
+{"task_id": "operator_overloading_30", "arm": "C", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "operator_overloading_30", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj[1:3] == [2, 3]"}
+{"task_id": "operator_overloading_30", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj[1:3] == [2, 3]"}
+{"task_id": "operator_overloading_44", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: c[0] == 1 and len(c) == 3"}
+{"task_id": "operator_overloading_44", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: c[0] == 1 and len(c) == 3"}
+{"task_id": "operator_overloading_44", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: c[0] == 1 and len(c) == 3"}
+{"task_id": "operator_overloading_44", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: c[0] == 1 and len(c) == 3"}
+{"task_id": "operator_overloading_44", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: c[0] == 1 and len(c) == 3"}
+{"task_id": "operator_overloading_44", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: freeze() takes 1 positional argument but 3 were given"}
+{"task_id": "operator_overloading_44", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: c[0] == 1 and len(c) == 3"}
+{"task_id": "operator_overloading_28", "arm": "A", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "A", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "A", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "A", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "A", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "B", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "B", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "B", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "B", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "D", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "D", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "D", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "D", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "operator_overloading_28", "arm": "D", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ItemContainer' object has no attribute '_data'"}
+{"task_id": "pathlib_module_8", "arm": "A", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "A", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "A", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "A", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "A", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "B", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: len(valid) == 2 and 'a.py' in valid and 'c.py' in valid"}
+{"task_id": "pathlib_module_8", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "D", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "D", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_8", "arm": "D", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'suffix'"}
+{"task_id": "pathlib_module_9", "arm": "A", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'parts'"}
+{"task_id": "pathlib_module_9", "arm": "A", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'parts'"}
+{"task_id": "pathlib_module_9", "arm": "B", "sample": 1, "error_type": "TypeError", "cache_rerun_passed": false, "message": "Path must be a pathlib.Path object."}
+{"task_id": "pathlib_module_9", "arm": "B", "sample": 2, "error_type": "TypeError", "cache_rerun_passed": false, "message": "Path must be a pathlib.Path object"}
+{"task_id": "pathlib_module_9", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'parts'"}
+{"task_id": "pathlib_module_9", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'parts'"}
+{"task_id": "pathlib_module_9", "arm": "D", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'parts'"}
+{"task_id": "pathlib_module_16", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result[0] == 'user/file.txt' or result[0] == 'user\\\\file.txt'"}
+{"task_id": "pathlib_module_16", "arm": "A", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result[0] == 'user/file.txt' or result[0] == 'user\\\\file.txt'"}
+{"task_id": "pathlib_module_16", "arm": "A", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "A", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "B", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "B", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "B", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Base must be a valid directory"}
+{"task_id": "pathlib_module_16", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result[0] == 'user/file.txt' or result[0] == 'user\\\\file.txt'"}
+{"task_id": "pathlib_module_16", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'PosixPath' object has no attribute 'relativize'"}
+{"task_id": "pathlib_module_16", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "D", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "D", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "D", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "D", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_16", "arm": "D", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'str' object has no attribute 'is_absolute'"}
+{"task_id": "pathlib_module_10", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: myproject is not a valid directory."}
+{"task_id": "pathlib_module_10", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Invalid directory path"}
+{"task_id": "pathlib_module_10", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: The provided path does not exist or is not a directory."}
+{"task_id": "pathlib_module_10", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: str(manager.get_source_dir()) == 'myproject/src' or str(manager.get_source_dir()) == 'myproject\\\\src'"}
+{"task_id": "pathlib_module_17", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "B", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home\\\\user\\\\file.txt' or result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "C", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "C", "sample": 2, "error_type": "SyntaxError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "pathlib_module_17", "arm": "C", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home\\\\user\\\\file.txt' or result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "D", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_17", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: result == 'home/user/file.txt'"}
+{"task_id": "pathlib_module_12", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Directory must be a Path object"}
+{"task_id": "pathlib_module_12", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Directory must be a Path object"}
+{"task_id": "pathlib_module_12", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Directory must be a Path object."}
+{"task_id": "pathlib_module_11", "arm": "A", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'BackupManager' object has no attribute 'source'"}
+{"task_id": "pathlib_module_11", "arm": "A", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'BackupManager' object has no attribute 'source'"}
+{"task_id": "pathlib_module_11", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Backup directory path backups does not exist or is not a directory"}
+{"task_id": "pathlib_module_11", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Backup directory backups does not exist"}
+{"task_id": "pathlib_module_11", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Backup directory backups does not exist"}
+{"task_id": "pathlib_module_11", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Backup directory backups does not exist"}
+{"task_id": "pathlib_module_11", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'BackupManager' object has no attribute 'source'"}
+{"task_id": "pathlib_module_11", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'BackupManager' object has no attribute 'source'"}
+{"task_id": "pathlib_module_11", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'BackupManager' object has no attribute 'source'"}
+{"task_id": "pathlib_module_11", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'BackupManager' object has no attribute 'source'"}
+{"task_id": "pathlib_module_11", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'BackupManager' object has no attribute 'source'"}
+{"task_id": "pathlib_module_11", "arm": "D", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'BackupManager' object has no attribute 'source'"}
+{"task_id": "pathlib_module_11", "arm": "D", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'BackupManager' object has no attribute 'source'"}
+{"task_id": "pythonic_classes_27", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: (a >= b) == True"}
+{"task_id": "pythonic_classes_27", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: (a <= b) == True"}
+{"task_id": "pythonic_classes_20", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: 'list' object has no attribute 'lower'"}
+{"task_id": "pythonic_classes_11", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: error == True"}
+{"task_id": "pythonic_classes_11", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Invalid number of arguments"}
+{"task_id": "pythonic_classes_11", "arm": "C", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: s == \"(1.23:2.35:-3.46)\""}
+{"task_id": "pythonic_classes_21", "arm": "D", "sample": 3, "error_type": "TypeError", "cache_rerun_passed": false, "message": "'MyClass' object is not reversible"}
+{"task_id": "pythonic_classes_31", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: isinstance() arg 2 must be a type, a tuple of types, or a union"}
+{"task_id": "pythonic_classes_35", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: len(v) == 3 and v[1] == 2"}
+{"task_id": "pythonic_classes_35", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: len(v) == 3 and v[1] == 2"}
+{"task_id": "pythonic_classes_35", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: len(v) == 3 and v[1] == 2"}
+{"task_id": "pythonic_classes_35", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: len(v) == 3 and v[1] == 2"}
+{"task_id": "pythonic_classes_35", "arm": "A", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: len(v) == 3 and v[1] == 2"}
+{"task_id": "pythonic_classes_35", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: len(v) == 3 and v[1] == 2"}
+{"task_id": "pythonic_classes_35", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: float() argument must be a string or a real number, not 'list'"}
+{"task_id": "pythonic_classes_35", "arm": "B", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: len(v) == 3 and v[1] == 2"}
+{"task_id": "pythonic_classes_35", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: len(v) == 3 and v[1] == 2"}
+{"task_id": "pythonic_classes_29", "arm": "A", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unsupported operand type for +="}
+{"task_id": "pythonic_classes_29", "arm": "A", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: a.value == 8"}
+{"task_id": "pythonic_classes_29", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: a.value == 8"}
+{"task_id": "pythonic_classes_29", "arm": "A", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unsupported operand type for +="}
+{"task_id": "pythonic_classes_29", "arm": "A", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unsupported operand type for +=: 'Counter' and 'Counter'"}
+{"task_id": "pythonic_classes_29", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Operand must be a number"}
+{"task_id": "pythonic_classes_29", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Right-hand side must be a number"}
+{"task_id": "pythonic_classes_29", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Operand must be a number"}
+{"task_id": "pythonic_classes_29", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Operand must be a number"}
+{"task_id": "pythonic_classes_29", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unsupported operand type for +="}
+{"task_id": "pythonic_classes_29", "arm": "C", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unsupported operand type for +=: 'Counter' and 'Counter'"}
+{"task_id": "pythonic_classes_29", "arm": "C", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unsupported operand type(s) for +=: 'Counter' and 'Counter'"}
+{"task_id": "pythonic_classes_29", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +=: 'int' and 'Counter'"}
+{"task_id": "pythonic_classes_29", "arm": "C", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unsupported operand type(s) for +=: 'Counter' and 'Counter'"}
+{"task_id": "pythonic_classes_29", "arm": "C", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unsupported operand type for +="}
+{"task_id": "pythonic_classes_29", "arm": "D", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: a.value == 8"}
+{"task_id": "pythonic_classes_29", "arm": "D", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: unsupported operand type(s) for +=: 'int' and 'Counter'"}
+{"task_id": "pythonic_classes_29", "arm": "D", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: a.value == 8"}
+{"task_id": "pythonic_classes_29", "arm": "D", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unsupported operand type for +="}
+{"task_id": "pythonic_classes_29", "arm": "D", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Unsupported operand type for +="}
+{"task_id": "pythonic_classes_9", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: error == True"}
+{"task_id": "pythonic_classes_9", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Input must be a string"}
+{"task_id": "pythonic_classes_4", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Vector3d' object has no attribute 'x'"}
+{"task_id": "pythonic_classes_4", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Vector3d' object has no attribute 'x'"}
+{"task_id": "pythonic_classes_19", "arm": "A", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "A", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "A", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "A", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "B", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "B", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "B", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Iterable' is not defined"}
+{"task_id": "pythonic_classes_19", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "C", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "C", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "D", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "D", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "D", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_19", "arm": "D", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'MyClass' object has no attribute 'data'"}
+{"task_id": "pythonic_classes_33", "arm": "C", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'BankAccount' object has no attribute 'balance'"}
+{"task_id": "pythonic_classes_6", "arm": "D", "sample": 4, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "pythonic_classes_7", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Vector2D.__init__() takes 2 positional arguments but 3 were given"}
+{"task_id": "pythonic_classes_7", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Vector2D' object has no attribute 'x'"}
+{"task_id": "pythonic_classes_23", "arm": "A", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.attr == 42"}
+{"task_id": "pythonic_classes_23", "arm": "A", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ReadOnly' object has no attribute '__name__'"}
+{"task_id": "pythonic_classes_23", "arm": "A", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.attr == 42"}
+{"task_id": "pythonic_classes_23", "arm": "A", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.attr == 42"}
+{"task_id": "pythonic_classes_23", "arm": "A", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ReadOnlyField' object has no attribute '_attr'"}
+{"task_id": "pythonic_classes_23", "arm": "B", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.attr == 42"}
+{"task_id": "pythonic_classes_23", "arm": "B", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.attr == 42"}
+{"task_id": "pythonic_classes_23", "arm": "B", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.attr == 42"}
+{"task_id": "pythonic_classes_23", "arm": "B", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.attr == 42"}
+{"task_id": "pythonic_classes_23", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ReadOnlyField' object has no attribute 'attr'"}
+{"task_id": "pythonic_classes_23", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.attr == 42"}
+{"task_id": "pythonic_classes_23", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ReadOnlyField' object has no attribute '_attr'"}
+{"task_id": "pythonic_classes_23", "arm": "C", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: ReadOnlyField.__init__() missing 1 required positional argument: 'value'"}
+{"task_id": "pythonic_classes_23", "arm": "C", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ReadOnlyField' object has no attribute '_attr'"}
+{"task_id": "pythonic_classes_23", "arm": "C", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.attr == 42"}
+{"task_id": "pythonic_classes_23", "arm": "D", "sample": 0, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ReadOnlyField' object has no attribute '_attr'"}
+{"task_id": "pythonic_classes_23", "arm": "D", "sample": 1, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.attr == 42"}
+{"task_id": "pythonic_classes_23", "arm": "D", "sample": 2, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.attr == 42"}
+{"task_id": "pythonic_classes_23", "arm": "D", "sample": 3, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.attr == 42"}
+{"task_id": "pythonic_classes_23", "arm": "D", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'ReadOnlyField' object has no attribute '_attr'"}
+{"task_id": "pythonic_classes_2", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'Iterable' is not defined"}
+{"task_id": "pythonic_classes_2", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: var1 must be a list, tuple, or None"}
+{"task_id": "pythonic_classes_2", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Both variables must be sequences."}
+{"task_id": "pythonic_classes_2", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: Both variables must be lists, tuples, or None"}
+{"task_id": "pythonic_classes_10", "arm": "B", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: invalid literal for int() with base 10: 'omponents'"}
+{"task_id": "pythonic_classes_10", "arm": "B", "sample": 2, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Vector' object has no attribute 'x'"}
+{"task_id": "pythonic_classes_10", "arm": "B", "sample": 4, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "pythonic_classes_10", "arm": "C", "sample": 0, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: obj.x == 1 and obj.y == 2 and obj.z == 3"}
+{"task_id": "pythonic_classes_10", "arm": "C", "sample": 1, "error_type": "TypeError", "cache_rerun_passed": false, "message": "ord() expected a character, but string of length 0 found"}
+{"task_id": "pythonic_classes_10", "arm": "D", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: list index out of range"}
+{"task_id": "pythonic_classes_10", "arm": "D", "sample": 3, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Vector' object has no attribute 'x'"}
+{"task_id": "pythonic_classes_28", "arm": "C", "sample": 4, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "pythonic_classes_36", "arm": "C", "sample": 4, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "pythonic_classes_12", "arm": "C", "sample": 1, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Vector3d' object has no attribute 'x'"}
+{"task_id": "pythonic_classes_14", "arm": "B", "sample": 4, "error_type": "AttributeError", "cache_rerun_passed": false, "message": "'Temperature' object has no attribute '_fahrenheit'"}
+{"task_id": "pythonic_classes_14", "arm": "D", "sample": 2, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "pythonic_classes_34", "arm": "D", "sample": 4, "error_type": "AssertionError", "cache_rerun_passed": false, "message": "Assertion failed: sensor() == 26"}
+{"task_id": "pythonic_classes_1", "arm": "B", "sample": 0, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'hashable' is not defined"}
+{"task_id": "pythonic_classes_1", "arm": "B", "sample": 1, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "pythonic_classes_1", "arm": "B", "sample": 2, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: name 'hashable' is not defined"}
+{"task_id": "pythonic_classes_1", "arm": "B", "sample": 3, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: cannot unpack non-iterable int object"}
+{"task_id": "pythonic_classes_1", "arm": "C", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: MyClass.__init__() takes 1 positional argument but 3 were given"}
+{"task_id": "pythonic_classes_22", "arm": "A", "sample": 1, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "pythonic_classes_22", "arm": "A", "sample": 4, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "pythonic_classes_22", "arm": "B", "sample": 0, "error_type": "ExecutionError", "cache_rerun_passed": false, "message": ""}
+{"task_id": "pythonic_classes_22", "arm": "D", "sample": 2, "error_type": "TypeError", "cache_rerun_passed": false, "message": "string indices must be integers, not 'MyClass'"}
+{"task_id": "typing_6", "arm": "D", "sample": 4, "error_type": "TypeError", "cache_rerun_passed": false, "message": "'Sentence' object is not subscriptable"}
+{"task_id": "typing_7", "arm": "A", "sample": 0, "error_type": "IndexError", "cache_rerun_passed": false, "message": "Index out of bounds"}
+{"task_id": "typing_7", "arm": "B", "sample": 4, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: CircularList.__init__() takes 1 positional argument but 2 were given"}
+{"task_id": "typing_7", "arm": "C", "sample": 1, "error_type": "Error", "cache_rerun_passed": false, "message": "Test execution error: CircularList.__init__() takes 1 positional argument but 2 were given"}
+{"task_id": "typing_7", "arm": "C", "sample": 3, "error_type": "TypeError", "cache_rerun_passed": false, "message": "object of type 'CircularList' has no len()"}
+{"task_id": "typing_7", "arm": "D", "sample": 1, "error_type": "TypeError", "cache_rerun_passed": false, "message": "object of type 'CircularList' has no len()"}
