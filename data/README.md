@@ -1,6 +1,6 @@
 # CodeEval data (redistributed)
 
-`codeeval/*.jsonl` is the unmodified content of `codeeval.zip` (MD5 `3f1946c1bd1f3078a01330a3dd8d31d5`,
+`codeeval/codeeval/*.jsonl` (i.e. `data/codeeval/codeeval/*.jsonl` from the repository root) is the unmodified content of `codeeval.zip` (MD5 `3f1946c1bd1f3078a01330a3dd8d31d5`,
 the checksum listed in the official `dataset/croissant.json`), published by Danny Brahman and
 Mohammad Mahoor on Zenodo: https://doi.org/10.5281/zenodo.17495202 (CC BY 4.0).
 It is included here because Zenodo may refuse automated downloads from some networks.

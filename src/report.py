@@ -1399,7 +1399,7 @@ def make_report(args):
     # 2 요약: 미리 정한 주 비교를 먼저. 신뢰구간은 미리 정한 두 비교(본실험, 수정 MDP)에만 적는다
     b2_all = (abl.get(("all", "B2")) if abl else None)
     summary_rows = [
-        ("주 비교", f"대표 {name_of(rep)}는 기준선('{base_arm}' 고정) 대비 {pp(prim['difference'])} {ci_s(prim)}. "
+        ("주 비교", f"대표 {josa(rep, ('은', '는'))} 기준선('{base_arm}' 고정) 대비 {pp(prim['difference'])} {ci_s(prim)}. "
                    + (f"{n_alg}종 모두 유의하지 않음" if n_sig == 0 else f"{n_alg}종 중 {n_sig}종 유의")
                    + (", 단순 규칙('{0}'만 빼고 무작위)보다 유의하게 높은 방법도 없음".format(worst_ko) if rule and not rule_up
                       else "")),
@@ -1421,7 +1421,7 @@ def make_report(args):
         summary_rows.append(("수정 MDP", f"실패 판정을 보고 고칠 수 있는 3단계 문제(설계를 생성 전에 고정). 수정본은 같은 전략으로 새로 낼 때보다 "
                                         f"{abs(r1['repair_pass_rate'] - r1['fresh_pass_rate']) * 100:.0f}%p "
                                         + ("덜" if r1["repair_pass_rate"] < r1["fresh_pass_rate"] else "더")
-                                        + f" 통과했고, 대표 {METHOD_KO[rp['method']]}는 최선 고정 계획 대비 {pp(rp['difference'])} "
+                                        + f" 통과했고, 대표 {josa(rp['method'], ('은', '는'))} 최선 고정 계획 대비 {pp(rp['difference'])} "
                                         f"[{rp['ci_low'] * 100:+.1f}, {rp['ci_high'] * 100:+.1f}]"))
     if probe:
         summary_rows.append(("상태 정보", "정답 정보가 섞인 진단용 상태에서는 같은 알고리즘이 규칙을 넘었지만 지문 특징은 문제를 "
@@ -1820,7 +1820,7 @@ def make_report(args):
         deck.figure(s, extra["selfcheck"], [
             ("상태", "생성기가 지문만 보고 쓴 입력 스크립트로 전략별 응답 0·1번(초안 8개)을 실행해, 두 초안끼리, 다른 전략 "
                     "초안과 동작이 같은 비율을 상태로 줌. 테스트는 쓰지 않음"),
-            ("결과", f"대표 {name_of(sc_rep)}는 규칙 대비 {pp(sc_prim['difference'])} {ci_s(sc_prim)}. "
+            ("결과", f"대표 {josa(sc_rep, ('은', '는'))} 규칙 대비 {pp(sc_prim['difference'])} {ci_s(sc_prim)}. "
                     f"{n_alg}종 모두 {rng_pp(sc_vals)}로 "
                     + ("유의하지 않음" if not sc_up else f"{len(sc_up)}종만 유의(보정 전)")
                     + f". 같은 환경의 진단용 상태는 대표 {name_of(p2_rep['method'])} {pp(p2_rep['diff_vs_rule'])}"
@@ -1931,7 +1931,7 @@ def make_report(args):
             diag_blocks.append(("초안 코드를 상태에 추가 (결과를 본 뒤 추가)",
                                 f"'{arm_ko(dj['draft'].split(',')[0].split()[-1])}' 응답 하나의 AST 특징 "
                                 f"{len(dj['feature_names'])}개. 교차검증 R² {d_r2:.2f} 이하, 대표 "
-                                f"{name_of(dr['method'])}는 단순 규칙 대비 {pp(dr['diff_vs_rule'])} "
+                                f"{josa(dr['method'], ('은', '는'))} 단순 규칙 대비 {pp(dr['diff_vs_rule'])} "
                                 f"{span(dr, 'diff_vs_rule_ci_low', 'diff_vs_rule_ci_high')}"))
         diag_blocks.append(("교훈", "결과는 알고리즘 선택보다 상태 정보 부족과 일치. 특징이 전략 차이를 예측하는지 파일럿에서 "
                                    "먼저 확인했어야 함"))
@@ -2028,7 +2028,7 @@ def make_report(args):
                                    f"[{rep_rs['p2.5'] * 100:+.1f}, {rep_rs['p97.5'] * 100:+.1f}], 이 분할의 값 이상은 "
                                    f"{reach}개"))
         if rp_probe:                         # 결과를 본 뒤 추가한 병목 진단을 클래스형에도 적용한 결과
-            rep_blocks.append(("", f"상태 정보 대조(진단용 상태)의 대표 {name_of(rp_probe['method'])}는 단순 규칙 대비 "
+            rep_blocks.append(("", f"상태 정보 대조(진단용 상태)의 대표 {josa(rp_probe['method'], ('은', '는'))} 단순 규칙 대비 "
                                    f"{pp(rp_probe['diff_vs_rule'])} "
                                    f"{span(rp_probe, 'diff_vs_rule_ci_low', 'diff_vs_rule_ci_high')}로 재현 안 됨"))
         deck.figure(s, extra["replication"], rep_blocks, size=SIZE["table"], gap=0.28,
